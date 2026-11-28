@@ -11544,6 +11544,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-28T21:23:34+00:00,2026-11-28T02:28Z,13,Las Vegas Raiders,LV,4875295,Jackson Powers-Johnson,G,Injured Reserve,IR,Achilles,2027-01-03,"Powers-Johnson (Achiles) has been ruled out for Sunday's game against the Browns, Sam Warren of The Athletic reports."
 2026-11-28T02:53:45+00:00,2026-11-28T02:29Z,17,New England Patriots,NE,4428394,Walter Rouse,OL,Questionable,QUESTIONABLE,Concussion Concussion,2026-11-29,Rouse (concussion) is officially listed as questionable for Sunday's game against the Chargers.
 2026-11-28T02:38:26+00:00,2026-11-28T02:31Z,13,Las Vegas Raiders,LV,4431414,Tim Keenan III,DT,Out,OUT,Knee,2026-12-13,"Keenan (knee) has been ruled out for Sunday's game against the Browns, Scott Petrak of the Elyria Chronicle-Telegram reports."
+2026-11-28T21:38:29+00:00,2026-11-28T02:31Z,13,Las Vegas Raiders,LV,4431414,Tim Keenan III,DT,Injured Reserve,IR,Knee,2027-01-03,"Keenan (knee) has been ruled out for Sunday's game against the Browns, Scott Petrak of the Elyria Chronicle-Telegram reports."
 2026-11-28T02:38:26+00:00,2026-11-28T02:32Z,24,Los Angeles Chargers,LAC,4360745,Kendall Williamson,S,Questionable,QUESTIONABLE,Calf,2026-11-29,Williamson (calf) is questionable for Sunday's game against the Patriots.
 2026-11-28T02:53:45+00:00,2026-11-28T02:34Z,25,San Francisco 49ers,SF,3920814,Austen Pleasants,OT,Injured Reserve,IR-R,Knee,2026-11-29,Pleasants (knee) is questionable for Sunday's game against Seattle.
 2026-11-28T02:53:45+00:00,2026-11-28T02:34Z,26,Seattle Seahawks,SEA,4429211,Anthony Bradford,G,Active,,,,Bradford (knee) does not carry an official injury designation ahead of Sunday's game at San Francisco.
@@ -11595,4 +11596,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-28T21:23:34+00:00,2026-11-28T21:08Z,17,New England Patriots,NE,4259646,Alijah Vera-Tucker,G,Questionable,QUESTIONABLE,Hamstring,2026-11-29,questionable
 2026-11-28T21:23:34+00:00,2026-11-28T21:08Z,27,Tampa Bay Buccaneers,TB,4816107,Benjamin Morrison,CB,Injured Reserve,IR,Hamstring,2026-12-27,ir
 2026-11-28T21:23:34+00:00,2026-11-28T21:10Z,17,New England Patriots,NE,4047646,A.J. Brown,WR,Injured Reserve,IR,Hamstring,2026-12-27,ir
+2026-11-28T21:38:29+00:00,2026-11-28T21:12Z,17,New England Patriots,NE,4047646,A.J. Brown,WR,Injured Reserve,IR,Hamstring,2026-12-27,"The Patriots placed Brown (hamstring) on injured reserve Saturday, Mike Reiss of ESPN.com reports."
 2026-11-28T21:23:34+00:00,2026-11-28T21:14Z,13,Las Vegas Raiders,LV,4243916,Patrick Johnson,DE,Questionable,QUESTIONABLE,Neck Stinger,2026-11-29,questionable
+2026-11-28T21:38:29+00:00,2026-11-28T21:25Z,15,Miami Dolphins,MIA,3051909,Daniel Carlson,PK,Active,,,,The Dolphins elevated Carlson from the practice squad to the active roster Saturday.
+2026-11-28T21:38:29+00:00,2026-11-28T21:28Z,4,Cincinnati Bengals,CIN,4368003,Andrei Iosivas,WR,Questionable,QUESTIONABLE,Left Thumb Surgery,2026-11-29,"The Bengals activated from Iosivas (thumb) from injured reserve Saturday, but he is still listed as questionable for Sunday's game against the Saints, Charlie G"
