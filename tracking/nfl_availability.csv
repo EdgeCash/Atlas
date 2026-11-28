@@ -11331,6 +11331,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-27T21:08:44+00:00,2026-11-27T20:25Z,20,New York Jets,NYJ,4243375,Dylan Parham,G,Active,,,,
 2026-11-27T21:08:44+00:00,2026-11-27T20:25Z,20,New York Jets,NYJ,4362094,Joseph Ossai,DE,Active,,,,
 2026-11-27T21:08:44+00:00,2026-11-27T20:26Z,29,Carolina Panthers,CAR,2576925,Darren Waller,TE,Questionable,QUESTIONABLE,Knee,2026-11-30,Waller (knee) practiced in a limited fashion Friday.
+2026-11-28T17:53:32+00:00,2026-11-27T20:26Z,29,Carolina Panthers,CAR,2576925,Darren Waller,TE,Active,,,,Waller (knee) practiced in a limited fashion Friday.
 2026-11-27T21:08:44+00:00,2026-11-27T20:27Z,16,Minnesota Vikings,MIN,4565185,Tai Felton,WR,Active,,,,"Felton is poised to maintain an expanded role Sunday against the Falcons, as Craig Peters of the Vikings' official site reports that Jordan Addison (thumb) will"
 2026-11-27T21:08:44+00:00,2026-11-27T20:30Z,18,New Orleans Saints,NO,3917660,David Edwards,G,Active,,,,
 2026-11-27T21:08:44+00:00,2026-11-27T20:31Z,18,New Orleans Saints,NO,4429568,Martin Emerson Jr.,CB,Active,,,,
@@ -11344,6 +11345,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-27T21:08:44+00:00,2026-11-27T20:47Z,13,Las Vegas Raiders,LV,4432665,Brock Bowers,TE,Questionable,QUESTIONABLE,Ankle,2026-11-29,"Bowers (ankle) will be listed as questionable for Sunday night's game against the Browns, Adam Hill of the Las Vegas Review-Journal reports."
 2026-11-27T21:08:44+00:00,2026-11-27T20:49Z,29,Carolina Panthers,CAR,4678008,Jonathon Brooks,RB,Injured Reserve,IR-R,Groin Surgery,2026-11-30,Brooks (groin) practiced without limitations Friday.
 2026-11-27T21:08:44+00:00,2026-11-27T20:51Z,29,Carolina Panthers,CAR,4372780,Tommy Tremble,TE,Questionable,QUESTIONABLE,Knee,2026-11-30,Tremble (knee) remained a limited participant at practice Friday.
+2026-11-28T17:53:32+00:00,2026-11-27T20:51Z,29,Carolina Panthers,CAR,4372780,Tommy Tremble,TE,Active,,,,Tremble (knee) remained a limited participant at practice Friday.
 2026-11-27T21:08:44+00:00,2026-11-27T20:51Z,27,Tampa Bay Buccaneers,TB,4430834,Jalen McMillan,WR,Injured Reserve,IR-R,Left Knee - PCL Sprain,2026-11-30,McMillan (knee/calf) was limited at Friday's practice.
 2026-11-27T21:08:44+00:00,2026-11-27T20:52Z,34,Houston Texans,HOU,4429059,Woody Marks,RB,Active,,,,
 2026-11-27T21:08:44+00:00,2026-11-27T20:55Z,34,Houston Texans,HOU,2976560,Danielle Hunter,DE,Out,OUT,Hamstring Strain,2026-12-06,out
@@ -11352,6 +11354,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-27T21:08:44+00:00,2026-11-27T20:56Z,34,Houston Texans,HOU,4241250,Jake Hummel,LB,Questionable,QUESTIONABLE,Abdomen,2026-11-29,questionable
 2026-11-27T21:08:44+00:00,2026-11-27T20:56Z,34,Houston Texans,HOU,4839498,Keylan Rutledge,G,Out,OUT,Undisclosed Stinger,2026-12-06,out
 2026-11-27T22:08:35+00:00,2026-11-27T20:57Z,29,Carolina Panthers,CAR,4683243,Mitchell Evans,TE,Questionable,QUESTIONABLE,Achilles,2026-11-30,Evans (Achilles) was a limited participant at practice Friday.
+2026-11-28T17:53:32+00:00,2026-11-27T20:57Z,29,Carolina Panthers,CAR,4683243,Mitchell Evans,TE,Active,,,,Evans (Achilles) was a limited participant at practice Friday.
 2026-11-27T21:08:44+00:00,2026-11-27T20:58Z,33,Baltimore Ravens,BAL,3043078,Derrick Henry,RB,Active,,,,
 2026-11-27T22:08:35+00:00,2026-11-27T21:01Z,33,Baltimore Ravens,BAL,3043078,Derrick Henry,RB,Active,,,,"Henry (concussion) doesn't have an injury designation for Sunday's game against the Texans, per Adam Caplan of SiriusXM NFL Radio."
 2026-11-27T21:08:44+00:00,2026-11-27T21:02Z,30,Jacksonville Jaguars,JAX,4882093,Bhayshul Tuten,RB,Out,OUT,Right Ankle,2026-12-06,"Tuten (ankle) has been ruled out for Sunday's game against the Titans, Ryan O'Halloran of The Florida Times-Union reports."
@@ -11455,6 +11458,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-28T00:23:40+00:00,2026-11-28T00:04Z,33,Baltimore Ravens,BAL,3126356,Marlon Humphrey,CB,Active,,,,"Head coach Jesse Minter told reporters Friday that Humphrey (personal) will be available for Sunday's game against the Texans, Jeff Zrebiec of The Athletic repo"
 2026-11-28T00:23:40+00:00,2026-11-28T00:07Z,16,Minnesota Vikings,MIN,4044540,Isaiah Rodgers,CB,Out,OUT,Quadriceps,2026-12-06,Rodgers (quadriceps) is officially out for Sunday's game versus Atlanta.
 2026-11-28T00:38:34+00:00,2026-11-28T00:11Z,29,Carolina Panthers,CAR,3117253,Bobby Okereke,LB,Questionable,QUESTIONABLE,Foot,2026-11-30,Okereke (foot) did not participate at practice Friday.
+2026-11-28T17:53:32+00:00,2026-11-28T00:11Z,29,Carolina Panthers,CAR,3117253,Bobby Okereke,LB,Out,OUT,Foot,2026-12-06,Okereke (foot) did not participate at practice Friday.
 2026-11-28T00:23:40+00:00,2026-11-28T00:12Z,23,Pittsburgh Steelers,PIT,3116407,Mason Rudolph,QB,Active,,,,Rudolph completed nine of 15 passes for 142 yards and a touchdown in Friday's 27-5 win over the Broncos.
 2026-11-28T00:38:34+00:00,2026-11-28T00:14Z,29,Carolina Panthers,CAR,4034948,Feleipe Franks,TE,Questionable,QUESTIONABLE,Wrist,2026-11-30,Franks (wrist) was a limited participant at practice Friday.
 2026-11-28T00:38:34+00:00,2026-11-28T00:18Z,23,Pittsburgh Steelers,PIT,4569987,Jaylen Warren,RB,Active,,,,Warren carried the ball 20 times for 46 yards and caught one of two targets for zero yards in Friday's 27-5 win over the Broncos.
@@ -11470,6 +11474,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-28T00:53:38+00:00,2026-11-28T00:35Z,11,Indianapolis Colts,IND,4722908,Drew Ogletree,TE,Questionable,QUESTIONABLE,Knee,2026-11-29,Ogletree (knee) is officially listed as questionable for Sunday's game versus the Giants.
 2026-11-28T00:53:38+00:00,2026-11-28T00:36Z,27,Tampa Bay Buccaneers,TB,4912847,Jacob Parrish,CB,Active,,,,Parrish (back) was a full participant in Friday's practice.
 2026-11-28T00:53:38+00:00,2026-11-28T00:37Z,20,New York Jets,NYJ,4428617,T'Vondre Sweat,DT,Injured Reserve,IR-R,Knee,2026-11-29,Sweat (knee) is questionable for Sunday's game against the Dolphins.
+2026-11-28T17:53:32+00:00,2026-11-28T00:37Z,20,New York Jets,NYJ,4428617,T'Vondre Sweat,DT,Questionable,QUESTIONABLE,Knee,2026-11-29,Sweat (knee) is questionable for Sunday's game against the Dolphins.
 2026-11-28T00:53:38+00:00,2026-11-28T00:38Z,27,Tampa Bay Buccaneers,TB,4816107,Benjamin Morrison,CB,Questionable,QUESTIONABLE,Hamstring,2026-11-30,Morrison (hamstring) did not practice Friday.
 2026-11-28T01:08:29+00:00,2026-11-28T00:40Z,11,Indianapolis Colts,IND,4361196,Cam Taylor-Britt,CB,Injured Reserve,IR-R,Groin,2026-11-29,Taylor-Britt (groin) is questionable for Sunday's game against the Giants.
 2026-11-28T17:08:26+00:00,2026-11-28T00:40Z,11,Indianapolis Colts,IND,4361196,Cam Taylor-Britt,CB,Questionable,QUESTIONABLE,Groin,2026-11-29,Taylor-Britt (groin) is questionable for Sunday's game against the Giants.
@@ -11566,3 +11571,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-28T17:23:45+00:00,2026-11-28T16:58Z,14,Los Angeles Rams,LAR,4426553,Davis Allen,TE,Out,OUT,Ankle Sprain,2027-01-03,"Allen (ankle) will be placed on injured reserve, Greg Beacham of the Associated Press reports."
 2026-11-28T17:38:30+00:00,2026-11-28T17:13Z,27,Tampa Bay Buccaneers,TB,4034790,Antoine Winfield Jr.,S,Out,OUT,Ankle,2026-12-06,out
 2026-11-28T17:38:30+00:00,2026-11-28T17:13Z,27,Tampa Bay Buccaneers,TB,4816107,Benjamin Morrison,CB,Out,OUT,Hamstring,2026-12-06,out
+2026-11-28T17:53:32+00:00,2026-11-28T17:32Z,29,Carolina Panthers,CAR,4685472,Tetairoa McMillan,WR,Active,,,,"McMillan (foot) doesn't have an injury designation for Monday's game against Tampa Bay, Joe Person of The Athletic reports."
+2026-11-28T17:53:32+00:00,2026-11-28T17:37Z,29,Carolina Panthers,CAR,4036063,Patrick Jones II,LB,Out,OUT,Ankle,2026-12-06,out
+2026-11-28T17:53:32+00:00,2026-11-28T17:38Z,29,Carolina Panthers,CAR,4242975,Jaelan Phillips,LB,Active,,,,
+2026-11-28T17:53:32+00:00,2026-11-28T17:43Z,29,Carolina Panthers,CAR,4678008,Jonathon Brooks,RB,Injured Reserve,IR-R,Groin Surgery,2026-11-30,"Brooks (groin) is listed as questionable for Monday's game against the Buccaneers, Sheena Quick of Fox Sports Radio 1340 reports."
