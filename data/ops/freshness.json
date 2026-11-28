@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-11-28T19:10:17.538860+00:00",
+      "detail": "market in 21s",
+      "mode": "NCAAF Saturday",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-11-28T19:10:17.372694+00:00",
+      "detail": "33 cards, 12 NFL cards, 61 NHL cards, 62 teams, 24 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-11-28T18:55:07.947509+00:00",
       "detail": "market in 20s",
       "mode": "NCAAF Saturday",
@@ -1280,25 +1293,12 @@
       "detail": "68 cards, 13 NFL cards, 60 NHL cards, 132 teams, 26 NFL teams",
       "name": "build",
       "ok": true
-    },
-    {
-      "at": "2026-11-27T01:54:45.982499+00:00",
-      "detail": "market in 14s",
-      "mode": "Thursday night",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-11-27T01:54:45.834234+00:00",
-      "detail": "68 cards, 13 NFL cards, 60 NHL cards, 132 teams, 26 NFL teams",
-      "name": "build",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-11-28T18:55:07.791504+00:00",
-      "detail": "41 cards, 12 NFL cards, 61 NHL cards, 77 teams, 24 NFL teams",
+      "at": "2026-11-28T19:10:17.372694+00:00",
+      "detail": "33 cards, 12 NFL cards, 61 NHL cards, 62 teams, 24 NFL teams",
       "name": "build",
       "ok": true
     },
@@ -1309,8 +1309,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-11-28T18:55:07.947509+00:00",
-      "detail": "market in 20s",
+      "at": "2026-11-28T19:10:17.538860+00:00",
+      "detail": "market in 21s",
       "mode": "NCAAF Saturday",
       "name": "poll",
       "ok": true
@@ -1324,8 +1324,8 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-11-28T18:55:07.791504+00:00",
-      "detail": "41 cards, 12 NFL cards, 61 NHL cards, 77 teams, 24 NFL teams",
+      "at": "2026-11-28T19:10:17.372694+00:00",
+      "detail": "33 cards, 12 NFL cards, 61 NHL cards, 62 teams, 24 NFL teams",
       "name": "build",
       "ok": true
     },
@@ -1336,8 +1336,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-11-28T18:55:07.947509+00:00",
-      "detail": "market in 20s",
+      "at": "2026-11-28T19:10:17.538860+00:00",
+      "detail": "market in 21s",
       "mode": "NCAAF Saturday",
       "name": "poll",
       "ok": true
