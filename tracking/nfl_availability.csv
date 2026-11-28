@@ -11476,6 +11476,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-28T00:53:38+00:00,2026-11-28T00:36Z,27,Tampa Bay Buccaneers,TB,4912847,Jacob Parrish,CB,Active,,,,Parrish (back) was a full participant in Friday's practice.
 2026-11-28T00:53:38+00:00,2026-11-28T00:37Z,20,New York Jets,NYJ,4428617,T'Vondre Sweat,DT,Injured Reserve,IR-R,Knee,2026-11-29,Sweat (knee) is questionable for Sunday's game against the Dolphins.
 2026-11-28T17:53:32+00:00,2026-11-28T00:37Z,20,New York Jets,NYJ,4428617,T'Vondre Sweat,DT,Questionable,QUESTIONABLE,Knee,2026-11-29,Sweat (knee) is questionable for Sunday's game against the Dolphins.
+2026-11-28T21:53:48+00:00,2026-11-28T00:37Z,20,New York Jets,NYJ,4428617,T'Vondre Sweat,DT,Active,,,,Sweat (knee) is questionable for Sunday's game against the Dolphins.
 2026-11-28T00:53:38+00:00,2026-11-28T00:38Z,27,Tampa Bay Buccaneers,TB,4816107,Benjamin Morrison,CB,Questionable,QUESTIONABLE,Hamstring,2026-11-30,Morrison (hamstring) did not practice Friday.
 2026-11-28T01:08:29+00:00,2026-11-28T00:40Z,11,Indianapolis Colts,IND,4361196,Cam Taylor-Britt,CB,Injured Reserve,IR-R,Groin,2026-11-29,Taylor-Britt (groin) is questionable for Sunday's game against the Giants.
 2026-11-28T17:08:26+00:00,2026-11-28T00:40Z,11,Indianapolis Colts,IND,4361196,Cam Taylor-Britt,CB,Questionable,QUESTIONABLE,Groin,2026-11-29,Taylor-Britt (groin) is questionable for Sunday's game against the Giants.
@@ -11547,6 +11548,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-28T21:38:29+00:00,2026-11-28T02:31Z,13,Las Vegas Raiders,LV,4431414,Tim Keenan III,DT,Injured Reserve,IR,Knee,2027-01-03,"Keenan (knee) has been ruled out for Sunday's game against the Browns, Scott Petrak of the Elyria Chronicle-Telegram reports."
 2026-11-28T02:38:26+00:00,2026-11-28T02:32Z,24,Los Angeles Chargers,LAC,4360745,Kendall Williamson,S,Questionable,QUESTIONABLE,Calf,2026-11-29,Williamson (calf) is questionable for Sunday's game against the Patriots.
 2026-11-28T02:53:45+00:00,2026-11-28T02:34Z,25,San Francisco 49ers,SF,3920814,Austen Pleasants,OT,Injured Reserve,IR-R,Knee,2026-11-29,Pleasants (knee) is questionable for Sunday's game against Seattle.
+2026-11-28T21:53:48+00:00,2026-11-28T02:34Z,25,San Francisco 49ers,SF,3920814,Austen Pleasants,OT,Active,,,,Pleasants (knee) is questionable for Sunday's game against Seattle.
 2026-11-28T02:53:45+00:00,2026-11-28T02:34Z,26,Seattle Seahawks,SEA,4429211,Anthony Bradford,G,Active,,,,Bradford (knee) does not carry an official injury designation ahead of Sunday's game at San Francisco.
 2026-11-28T02:53:45+00:00,2026-11-28T02:35Z,14,Los Angeles Rams,LAR,3912189,Bill Murray,G,Out,OUT,Achilles,2027-02-15,"Murray suffered a torn Achilles in Wednesday's win over the Packers, Jeremy Fowler of ESPN.com reports."
 2026-11-28T20:53:39+00:00,2026-11-28T02:35Z,14,Los Angeles Rams,LAR,3912189,Bill Murray,G,Injured Reserve,IR,Achilles,2027-02-15,"Murray suffered a torn Achilles in Wednesday's win over the Packers, Jeremy Fowler of ESPN.com reports."
@@ -11600,3 +11602,4 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-28T21:23:34+00:00,2026-11-28T21:14Z,13,Las Vegas Raiders,LV,4243916,Patrick Johnson,DE,Questionable,QUESTIONABLE,Neck Stinger,2026-11-29,questionable
 2026-11-28T21:38:29+00:00,2026-11-28T21:25Z,15,Miami Dolphins,MIA,3051909,Daniel Carlson,PK,Active,,,,The Dolphins elevated Carlson from the practice squad to the active roster Saturday.
 2026-11-28T21:38:29+00:00,2026-11-28T21:28Z,4,Cincinnati Bengals,CIN,4368003,Andrei Iosivas,WR,Questionable,QUESTIONABLE,Left Thumb Surgery,2026-11-29,"The Bengals activated from Iosivas (thumb) from injured reserve Saturday, but he is still listed as questionable for Sunday's game against the Saints, Charlie G"
+2026-11-28T21:53:48+00:00,2026-11-28T21:38Z,13,Las Vegas Raiders,LV,4685978,Darrell Luter Jr.,CB,Out,OUT,Knee,2026-12-13,out
