@@ -1,6 +1,6 @@
 # Atlas Live CLV Tracking
 
-*Generated 2026-11-28 23:08 UTC by `python -m atlas.live report`. Updated on every run
+*Generated 2026-11-28 23:23 UTC by `python -m atlas.live report`. Updated on every run
 of the tracker. Source tables are the CSVs in `tracking/`, which are committed
 alongside this file so the record can be audited row by row.*
 
@@ -17,12 +17,12 @@ alongside this file so the record can be audited row by row.*
 |---|---|
 | Signals recorded | 1,088 |
 | Primary signals | 8 |
-| Graded (decided) | 5 |
-| Awaiting kickoff | 30 |
+| Graded (decided) | 6 |
+| Awaiting kickoff | 28 |
 | Seasons of tracking | 1 of 2 required |
 | Verdict possible at | 124 graded primary signals |
 
-**The record is too short to decide anything.** 5 graded signals against the 124 needed to separate the beat rate from a coin flip. Numbers below are reported because they are the record, not because they mean anything yet.
+**The record is too short to decide anything.** 6 graded signals against the 124 needed to separate the beat rate from a coin flip. Numbers below are reported because they are the record, not because they mean anything yet.
 
 ---
 
@@ -33,9 +33,9 @@ signal existed. They are checked, never tuned.
 
 | Criterion | Observed | Threshold | Graded | Status | Requirement |
 |---|---|---|---|---|---|
-| CLV beat rate | 1.0000 | 0.55 | 5 | collecting | must stay at or above 55% |
-| Mean CLV | 0.8571 | 0.49 | 5 | collecting | must stay at or above 0.49 points |
-| Execution window | 0.1429 | 0.5 | 5 | collecting | share of signals where the line had already moved 0.5+ points toward Atlas before it spoke |
+| CLV beat rate | 1.0000 | 0.55 | 6 | collecting | must stay at or above 55% |
+| Mean CLV | 1.0000 | 0.49 | 6 | collecting | must stay at or above 0.49 points |
+| Execution window | 0.1250 | 0.5 | 6 | collecting | share of signals where the line had already moved 0.5+ points toward Atlas before it spoke |
 
 ---
 
@@ -45,7 +45,7 @@ signal existed. They are checked, never tuned.
 
 | Season | Signals | Graded | Pushes | Beat rate | 95% low | 95% high | p vs 50% | Mean CLV | Median CLV | Mean CLV (prob) | Flagged |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026 | 7 | 5 | 2 | 1.0000 | 0.5655 | 1.0000 | 0.0312 | 0.8571 | 1 | 0.0280 | 1 |
+| 2026 | 8 | 6 | 2 | 1.0000 | 0.6097 | 1.0000 | 0.0156 | 1.0000 | 1 | 0.0308 | 1 |
 
 ### By week
 
@@ -55,6 +55,7 @@ signal existed. They are checked, never tuned.
 | 2026 | 6.0000 | 4 | 4 | 0 | 1.0000 | 1.2500 | 1 | 0.0393 | 0 |
 | 2026 | 10.0000 | 1 | 0 | 1 | n/a | 0.0000 | 0 | 0.0040 | 0 |
 | 2026 | 11.0000 | 1 | 0 | 1 | n/a | 0.0000 | 0 | -0.0110 | 0 |
+| 2026 | 13.0000 | 1 | 1 | 0 | 1.0000 | 2.0000 | 2 | 0.0500 | 0 |
 
 ### By day
 
@@ -64,21 +65,22 @@ signal existed. They are checked, never tuned.
 | 2026-10-22 | 4 | 4 | 0 | 1.0000 | 1.2500 | 1 | 0.0393 | 0 |
 | 2026-11-07 | 1 | 0 | 1 | n/a | 0.0000 | 0 | 0.0040 | 0 |
 | 2026-11-15 | 1 | 0 | 1 | n/a | 0.0000 | 0 | -0.0110 | 0 |
+| 2026-11-28 | 1 | 1 | 0 | 1.0000 | 2.0000 | 2 | 0.0500 | 0 |
 
 ### By book
 
 | Book | Signals | Graded | Pushes | Beat rate | Mean CLV | Median CLV | Mean CLV (prob) | Flagged |
 |---|---|---|---|---|---|---|---|---|
-| DraftKings | 7 | 5 | 2 | 1.0000 | 0.8571 | 1 | 0.0280 | 1 |
+| DraftKings | 8 | 6 | 2 | 1.0000 | 1.0000 | 1 | 0.0308 | 1 |
 
 ### Every population, including the ones the criteria ignore
 
 | Population | Signals | Graded | Pushes | Beat rate | 95% low | 95% high | p vs 50% | Mean CLV | Median CLV | Mean CLV (prob) | Flagged |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| observed | 1,029 | 837 | 192 | 0.5639 | 0.5301 | 0.5971 | 0.0001 | 0.2847 | 0 | 0.0071 | 121 |
-| primary | 7 | 5 | 2 | 1.0000 | 0.5655 | 1.0000 | 0.0312 | 0.8571 | 1 | 0.0280 | 1 |
+| observed | 1,030 | 838 | 192 | 0.5644 | 0.5306 | 0.5976 | 0.0001 | 0.2850 | 0 | 0.0071 | 121 |
+| primary | 8 | 6 | 2 | 1.0000 | 0.6097 | 1.0000 | 0.0156 | 1.0000 | 1 | 0.0308 | 1 |
 | secondary | 22 | 18 | 4 | 0.6667 | 0.4375 | 0.8372 | 0.1189 | 0.6364 | 0.5 | 0.0156 | 5 |
-| all | 1,058 | 860 | 198 | 0.5686 | 0.5353 | 0.6013 | 0.0000 | 0.2958 | 0 | 0.0075 | 127 |
+| all | 1,060 | 862 | 198 | 0.5696 | 0.5363 | 0.6023 | 0.0000 | 0.2976 | 0 | 0.0075 | 127 |
 
 `primary` is the population the criteria are evaluated on: totals at or above
 the historical 90th percentile of disagreement. `secondary` is the same cut on
@@ -110,9 +112,9 @@ beat rate and reported separately.
 | Table | Rows | What it holds |
 |---|---|---|
 | `tracking/games.csv` | 1,411 | every game seen, with kickoff and status |
-| `tracking/snapshots.csv` | 23,947 | append-on-change line observations, timestamped |
+| `tracking/snapshots.csv` | 23,954 | append-on-change line observations, timestamped |
 | `tracking/signals.csv` | 1,088 | immutable opinions |
-| `tracking/grades.csv` | 1,058 | one row per graded signal |
+| `tracking/grades.csv` | 1,060 | one row per graded signal |
 
 ---
 
