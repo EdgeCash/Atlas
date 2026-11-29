@@ -11785,6 +11785,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-29T17:38:36+00:00,2026-11-29T17:14Z,10,Tennessee Titans,TEN,4240920,Dan Moore Jr.,OT,Active,,,,Moore (knee) is active for Sunday's game against the Jaguars.
 2026-11-29T17:23:47+00:00,2026-11-29T17:15Z,30,Jacksonville Jaguars,JAX,4242391,Robert Hainsey,C,Active,,,,"Hainsey (knee) is active for Sunday's game against the Titans, John Oehser reports."
 2026-11-29T17:38:36+00:00,2026-11-29T17:15Z,28,Washington Commanders,WSH,2576736,Lucas Patrick,G,Questionable,QUESTIONABLE,Back,2026-11-29,Patrick (back) is listed as questionable for Sunday's matchup against the Cardinals.
+2026-11-29T20:23:50+00:00,2026-11-29T17:15Z,28,Washington Commanders,WSH,2576736,Lucas Patrick,G,Active,,,,Patrick (back) is listed as questionable for Sunday's matchup against the Cardinals.
 2026-11-29T17:53:26+00:00,2026-11-29T17:41Z,33,Baltimore Ravens,BAL,3126356,Marlon Humphrey,CB,Active,,,,"Humphrey is warming up with Ravens' starters at cornerback ahead of Sunday's matchup against the Texans, Jamison Hensley of ESPN.com reports."
 2026-11-29T18:08:31+00:00,2026-11-29T17:52Z,12,Kansas City Chiefs,KC,5082630,Jalen Royals,WR,Questionable,QUESTIONABLE,Ankle Sprain,2026-12-03,"Head coach Andy Reid told reporters that Royals (ankle) will not participate in Sunday's practice, Sam McDowell of The Kansas City Star reports."
 2026-11-29T18:08:31+00:00,2026-11-29T17:54Z,12,Kansas City Chiefs,KC,3055899,Harrison Butker,PK,Active,,,,"Butker will not be the starting kicker for the Chiefs in Thursday night's game against the Rams, Matt McMullen of the Chiefs' official site reports."
@@ -11808,6 +11809,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-29T18:53:43+00:00,2026-11-29T18:36Z,6,Dallas Cowboys,DAL,4870706,Caleb Downs,S,Active,,,,Downs logged four tackles (two solo) and one pass defense during the Cowboys' 39-38 loss to the Eagles on Thursday.
 2026-11-29T18:53:43+00:00,2026-11-29T18:37Z,30,Jacksonville Jaguars,JAX,4360502,Kaevon Merriweather,S,Questionable,QUESTIONABLE,Foot,2026-11-29,questionable
 2026-11-29T19:08:30+00:00,2026-11-29T18:37Z,15,Miami Dolphins,MIA,4569603,Malik Washington,WR,Questionable,QUESTIONABLE,Knee,2026-11-29,Washington sustained a knee injury during Sunday's game against the Jets.
+2026-11-29T20:23:50+00:00,2026-11-29T18:37Z,15,Miami Dolphins,MIA,4569603,Malik Washington,WR,Out,OUT,Knee,2026-12-06,Washington sustained a knee injury during Sunday's game against the Jets.
 2026-11-29T19:08:30+00:00,2026-11-29T18:39Z,30,Jacksonville Jaguars,JAX,4360502,Kaevon Merriweather,S,Questionable,QUESTIONABLE,Foot,2026-11-29,Merriweather (foot) is questionable to return to Sunday's game against the Titans.
 2026-11-29T18:53:43+00:00,2026-11-29T18:40Z,34,Houston Texans,HOU,4242227,Ed Ingram,G,Active,,,,"Ingram (shoulder) returned to Sunday's matchup against the Ravens, Aaron Wilson of KPRC 2 Houston reports."
 2026-11-29T18:53:43+00:00,2026-11-29T18:40Z,34,Houston Texans,HOU,4685724,Will Anderson Jr.,DE,Questionable,QUESTIONABLE,Eye,2026-11-29,Anderson (eye) is questionable to return to Sunday's game against the Ravens.
@@ -11859,6 +11861,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-29T20:08:26+00:00,2026-11-29T19:53Z,10,Tennessee Titans,TEN,4710661,Chandler Zavala,G,Questionable,QUESTIONABLE,Hamstring,2026-11-29,Zavala (hamstring) is questionable to return to Sunday's game against Jacksonville.
 2026-11-29T20:08:26+00:00,2026-11-29T19:54Z,24,Los Angeles Chargers,LAC,4429190,Akheem Mesidor,LB,Out,INACTIVE,Ankle,2026-12-06,Mesidor (ankle) is inactive for Sunday's game against the Patriots.
 2026-11-29T20:08:26+00:00,2026-11-29T19:56Z,30,Jacksonville Jaguars,JAX,4360502,Kaevon Merriweather,S,Questionable,QUESTIONABLE,Foot,2026-12-06,Merriweather (foot) has been ruled out for the rest of Sunday's game against the Titans.
+2026-11-29T20:23:50+00:00,2026-11-29T19:57Z,24,Los Angeles Chargers,LAC,4431442,Tuli Tuipulotu,LB,Active,,,,Tuipulotu (ankle) is active for Sunday's game against the Bengals.
 2026-11-29T20:08:26+00:00,2026-11-29T19:58Z,25,San Francisco 49ers,SF,16737,Mike Evans,WR,Active,,,,Evans (Achilles) is listed as active Sunday against the Seahawks.
 2026-11-29T20:08:26+00:00,2026-11-29T19:59Z,28,Washington Commanders,WSH,4239694,Amik Robertson,CB,Out,INACTIVE,Ankle,2026-12-06,inactive
 2026-11-29T20:08:26+00:00,2026-11-29T19:59Z,28,Washington Commanders,WSH,4432722,Athan Kaliakmanis,QB,Out,INACTIVE,Coach's Decision,,inactive
@@ -11866,12 +11869,37 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-29T20:08:26+00:00,2026-11-29T19:59Z,28,Washington Commanders,WSH,4428343,Ricky Barber,DT,Out,INACTIVE,Coach's Decision,,inactive
 2026-11-29T20:08:26+00:00,2026-11-29T19:59Z,28,Washington Commanders,WSH,5151317,Robert Henry Jr.,RB,Out,INACTIVE,Coach's Decision,,inactive
 2026-11-29T20:08:26+00:00,2026-11-29T19:59Z,28,Washington Commanders,WSH,4605488,Tanoa Togiai,G,Out,INACTIVE,Coach's Decision,,inactive
+2026-11-29T20:23:50+00:00,2026-11-29T20:00Z,30,Jacksonville Jaguars,JAX,4431463,Wyatt Milum,G,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-06,Milum has entered the league's concussion protocol and will not return to Sunday's game against the Titans.
 2026-11-29T20:08:26+00:00,2026-11-29T20:00Z,25,San Francisco 49ers,SF,4691556,Enrique Cruz Jr.,OT,Out,INACTIVE,Coach's Decision,,inactive
 2026-11-29T20:08:26+00:00,2026-11-29T20:00Z,25,San Francisco 49ers,SF,4685523,Ephesians Prysock,CB,Out,INACTIVE,Coach's Decision,,inactive
 2026-11-29T20:08:26+00:00,2026-11-29T20:00Z,25,San Francisco 49ers,SF,4431466,Jordan Watkins,WR,Out,INACTIVE,Groin,2026-12-06,inactive
 2026-11-29T20:08:26+00:00,2026-11-29T20:00Z,25,San Francisco 49ers,SF,4039029,Khalid Kareem,DE,Out,INACTIVE,Coach's Decision,,inactive
+2026-11-29T20:23:50+00:00,2026-11-29T20:01Z,22,Arizona Cardinals,ARI,3051775,Andrew Billings,DT,Out,INACTIVE,Coach's Decision,2026-12-06,inactive
+2026-11-29T20:23:50+00:00,2026-11-29T20:01Z,22,Arizona Cardinals,ARI,4430841,Carson Beck,QB,Out,INACTIVE,Back Spasms,2026-12-06,inactive
+2026-11-29T20:23:50+00:00,2026-11-29T20:01Z,22,Arizona Cardinals,ARI,4429071,Cody Simon,LB,Active,,,,
+2026-11-29T20:23:50+00:00,2026-11-29T20:01Z,22,Arizona Cardinals,ARI,4239944,Hunter Long,TE,Active,,,,
+2026-11-29T20:23:50+00:00,2026-11-29T20:01Z,22,Arizona Cardinals,ARI,5151948,Joey Aguilar,QB,Out,INACTIVE,Coach's Decision,2026-12-06,inactive
+2026-11-29T20:23:50+00:00,2026-11-29T20:01Z,22,Arizona Cardinals,ARI,4367199,Jon Gaines II,G,Out,INACTIVE,Ankle,2026-12-06,inactive
+2026-11-29T20:23:50+00:00,2026-11-29T20:01Z,22,Arizona Cardinals,ARI,4709695,Karson Sharar,LB,Active,,,,
+2026-11-29T20:23:50+00:00,2026-11-29T20:01Z,22,Arizona Cardinals,ARI,4567410,Kingsley Eguakun,C,Out,INACTIVE,Coach's Decision,2026-12-06,inactive
+2026-11-29T20:23:50+00:00,2026-11-29T20:01Z,22,Arizona Cardinals,ARI,4363408,Starling Thomas V,CB,Out,INACTIVE,Coach's Decision,2026-12-06,inactive
 2026-11-29T20:08:26+00:00,2026-11-29T20:01Z,25,San Francisco 49ers,SF,3916903,Dre Greenlaw,LB,Active,,,,
 2026-11-29T20:08:26+00:00,2026-11-29T20:01Z,25,San Francisco 49ers,SF,3057524,Siran Neal,S,Active,,,,
 2026-11-29T20:08:26+00:00,2026-11-29T20:01Z,25,San Francisco 49ers,SF,4565200,Upton Stout,CB,Active,,,,
 2026-11-29T20:08:26+00:00,2026-11-29T20:02Z,15,Miami Dolphins,MIA,4271632,Austin Jackson,OT,Questionable,QUESTIONABLE,Knee,2026-11-29,questionable
 2026-11-29T20:08:26+00:00,2026-11-29T20:02Z,15,Miami Dolphins,MIA,4569603,Malik Washington,WR,Out,OUT,Knee,2026-12-06,out
+2026-11-29T20:23:50+00:00,2026-11-29T20:02Z,17,New England Patriots,NE,4372030,Christian Barmore,DT,Active,,,,Barmore (knee) is active for Sunday's game against the Chargers.
+2026-11-29T20:23:50+00:00,2026-11-29T20:03Z,17,New England Patriots,NE,3915525,Dre'Mont Jones,DE,Active,,,,Jones is active for Sunday's game against the Chargers.
+2026-11-29T20:23:50+00:00,2026-11-29T20:03Z,26,Seattle Seahawks,SEA,4245171,Abraham Lucas,OT,Out,INACTIVE,Ankle Sprain,2026-12-07,inactive
+2026-11-29T20:23:50+00:00,2026-11-29T20:03Z,26,Seattle Seahawks,SEA,4427843,Chase Lundt,OT,Out,INACTIVE,Coach's Decision,2026-12-07,inactive
+2026-11-29T20:23:50+00:00,2026-11-29T20:03Z,26,Seattle Seahawks,SEA,4432734,Jalen Milroe,QB,Out,INACTIVE,Coach's Decision,2026-12-07,inactive
+2026-11-29T20:23:50+00:00,2026-11-29T20:03Z,26,Seattle Seahawks,SEA,3115312,Jarran Reed,DT,Out,INACTIVE,Toe,2026-12-07,inactive
+2026-11-29T20:23:50+00:00,2026-11-29T20:03Z,26,Seattle Seahawks,SEA,3129308,Quenton Nelson,G,Out,INACTIVE,Knee Surgery,2026-12-07,inactive
+2026-11-29T20:23:50+00:00,2026-11-29T20:04Z,15,Miami Dolphins,MIA,4271632,Austin Jackson,OT,Questionable,QUESTIONABLE,Knee,2026-11-29,Jackson (knee) is questionable to return to Sunday's game against the Jets.
+2026-11-29T20:23:50+00:00,2026-11-29T20:07Z,17,New England Patriots,NE,4039505,Reggie Gilliam,FB,Active,,,,Gilliam (knee) is active for Sunday's game against the Chargers.
+2026-11-29T20:23:50+00:00,2026-11-29T20:07Z,26,Seattle Seahawks,SEA,4887558,Emanuel Wilson,RB,Out,INACTIVE,Coach's Decision,2026-12-07,"Wilson (coach's decision) is inactive for Sunday's Week 12 matchup against the 49ers, Brady Henderson of ESPN.com reports."
+2026-11-29T20:23:50+00:00,2026-11-29T20:07Z,28,Washington Commanders,WSH,4432722,Athan Kaliakmanis,QB,Out,INACTIVE,Coach's Decision,2026-12-06,Kaliakmanis (coach's decision) is inactive but will serve as the Commanders' emergency third quarterback against the Cardinals on Sunday.
+2026-11-29T20:23:50+00:00,2026-11-29T20:09Z,25,San Francisco 49ers,SF,3916903,Dre Greenlaw,LB,Active,,,,"Greenlaw (neck) is active for Sunday's game against the Seahawks, Brooke Evans of the 49ers' official site reports."
+2026-11-29T20:23:50+00:00,2026-11-29T20:10Z,12,Kansas City Chiefs,KC,4567048,Kenneth Walker III,RB,Out,INACTIVE,Groin Soreness,2026-12-03,"Walker (groin) participated in Sunday's practice, according to Pete Sweeney of the Kansas City Star."
+2026-11-29T20:23:50+00:00,2026-11-29T20:13Z,18,New Orleans Saints,NO,4360689,Tyler Shough,QB,Active,,,,"Shough (right shoulder) returned to Sunday's game in Cincinnati, Jay Morrison of SI.com reports."
+2026-11-29T20:23:50+00:00,2026-11-29T20:15Z,33,Baltimore Ravens,BAL,4683188,Mike Green,LB,Questionable,QUESTIONABLE,Undisclosed Stinger,2026-11-29,questionable
