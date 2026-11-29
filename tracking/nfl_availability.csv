@@ -11642,6 +11642,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-29T01:53:40+00:00,2026-11-29T01:41Z,15,Miami Dolphins,MIA,3859006,Ronnie Harrison Jr.,LB,Questionable,QUESTIONABLE,Hamstring,2026-11-29,The Dolphins activated Harrison (hamstring) from injured reserve Saturday.
 2026-11-29T16:53:41+00:00,2026-11-29T01:41Z,15,Miami Dolphins,MIA,3859006,Ronnie Harrison Jr.,LB,Active,,,,The Dolphins activated Harrison (hamstring) from injured reserve Saturday.
 2026-11-29T02:08:43+00:00,2026-11-29T01:43Z,17,New England Patriots,NE,4259646,Alijah Vera-Tucker,G,Questionable,QUESTIONABLE,Hamstring,2026-11-29,The Patriots activated Vera-Tucker (hamstring) from injured reserve Saturday.
+2026-11-29T19:53:29+00:00,2026-11-29T01:43Z,17,New England Patriots,NE,4259646,Alijah Vera-Tucker,G,Active,,,,The Patriots activated Vera-Tucker (hamstring) from injured reserve Saturday.
 2026-11-29T02:08:43+00:00,2026-11-29T01:45Z,13,Las Vegas Raiders,LV,4243916,Patrick Johnson,DE,Questionable,QUESTIONABLE,Neck Stinger,2026-11-29,The Raiders activated Johnson (neck) from injured reserve Saturday.
 2026-11-29T02:08:43+00:00,2026-11-29T01:46Z,13,Las Vegas Raiders,LV,4431414,Tim Keenan III,DT,Injured Reserve,IR,Knee,2027-01-03,The Raiders placed Keenan (knee) on injured reserve Saturday.
 2026-11-29T02:08:43+00:00,2026-11-29T01:48Z,13,Las Vegas Raiders,LV,4875295,Jackson Powers-Johnson,G,Injured Reserve,IR,Achilles,2027-01-03,The Raiders placed Powers-Johnson (Achilles) on injured reserve Saturday.
@@ -11822,3 +11823,26 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-29T19:38:35+00:00,2026-11-29T19:14Z,24,Los Angeles Chargers,LAC,4574105,Isas Waxter,CB,Out,OUT,Personal,2026-12-06,Waxter (personal) has been ruled out for Sunday's game against the Patriots.
 2026-11-29T19:38:35+00:00,2026-11-29T19:21Z,9,Green Bay Packers,GB,4567406,Ty'Ron Hopper,LB,Active,,,,Hopper logged nine tackles (four solo) and one pass defensed for an interception in the Packers' 26-13 loss to the Rams on Wednesday.
 2026-11-29T19:38:35+00:00,2026-11-29T19:23Z,9,Green Bay Packers,GB,4428863,Evan Williams,S,Active,,,,Williams made nine tackles (eight solo) in the Packers' 26-13 loss to the Rams on Wednesday.
+2026-11-29T19:53:29+00:00,2026-11-29T19:27Z,9,Green Bay Packers,GB,4239947,Isaiah McDuffie,LB,Active,,,,McDuffie logged nine tackles (four solo) in the Packers' 26-13 loss to the Rams on Wednesday.
+2026-11-29T19:53:29+00:00,2026-11-29T19:37Z,24,Los Angeles Chargers,LAC,4429190,Akheem Mesidor,LB,Out,INACTIVE,Ankle,2026-11-29,inactive
+2026-11-29T19:53:29+00:00,2026-11-29T19:37Z,24,Los Angeles Chargers,LAC,4685553,Brenen Thompson,WR,Out,INACTIVE,Hamstring,2026-11-29,inactive
+2026-11-29T19:53:29+00:00,2026-11-29T19:37Z,24,Los Angeles Chargers,LAC,4241597,Daiyan Henley,LB,Out,INACTIVE,Knee Soreness,2026-12-06,inactive
+2026-11-29T19:53:29+00:00,2026-11-29T19:37Z,24,Los Angeles Chargers,LAC,2979860,Dalvin Tomlinson,DT,Active,,,,
+2026-11-29T19:53:29+00:00,2026-11-29T19:37Z,24,Los Angeles Chargers,LAC,4038941,Justin Herbert,QB,Out,INACTIVE,Concussion Concussion,2026-12-06,inactive
+2026-11-29T19:53:29+00:00,2026-11-29T19:37Z,24,Los Angeles Chargers,LAC,4596334,Keaton Mitchell,RB,Out,INACTIVE,Knee,2026-12-06,inactive
+2026-11-29T19:53:29+00:00,2026-11-29T19:37Z,24,Los Angeles Chargers,LAC,4360745,Kendall Williamson,S,Active,,,,
+2026-11-29T19:53:29+00:00,2026-11-29T19:37Z,24,Los Angeles Chargers,LAC,4432571,Tarheeb Still,CB,Out,INACTIVE,Ankle,2026-11-29,inactive
+2026-11-29T19:53:29+00:00,2026-11-29T19:37Z,24,Los Angeles Chargers,LAC,4431442,Tuli Tuipulotu,LB,Active,,,,
+2026-11-29T19:53:29+00:00,2026-11-29T19:39Z,24,Los Angeles Chargers,LAC,3123076,David Njoku,TE,Active,,,,Njoku (shoulder) is listed as active for Sunday's game against the Patriots.
+2026-11-29T19:53:29+00:00,2026-11-29T19:42Z,17,New England Patriots,NE,3916923,Carlton Davis III,CB,Out,INACTIVE,Knee,2026-12-06,inactive
+2026-11-29T19:53:29+00:00,2026-11-29T19:42Z,17,New England Patriots,NE,4372030,Christian Barmore,DT,Active,,,,
+2026-11-29T19:53:29+00:00,2026-11-29T19:42Z,17,New England Patriots,NE,4431526,Dametrious Crownover,OT,Out,INACTIVE,Coach's Decision,,inactive
+2026-11-29T19:53:29+00:00,2026-11-29T19:42Z,17,New England Patriots,NE,4431452,Drake Maye,QB,Out,INACTIVE,Right Lower Leg Fracture,2026-12-27,inactive
+2026-11-29T19:53:29+00:00,2026-11-29T19:42Z,17,New England Patriots,NE,3915525,Dre'Mont Jones,DE,Active,,,,
+2026-11-29T19:53:29+00:00,2026-11-29T19:42Z,17,New England Patriots,NE,4611993,Joshua Farmer,DT,Out,INACTIVE,Coach's Decision,,inactive
+2026-11-29T19:53:29+00:00,2026-11-29T19:42Z,17,New England Patriots,NE,4565293,Marcus Bryant,OT,Out,INACTIVE,Coach's Decision,,inactive
+2026-11-29T19:53:29+00:00,2026-11-29T19:42Z,17,New England Patriots,NE,4039505,Reggie Gilliam,FB,Active,,,,
+2026-11-29T19:53:29+00:00,2026-11-29T19:42Z,17,New England Patriots,NE,4428394,Walter Rouse,OL,Out,INACTIVE,Concussion Concussion,2026-11-29,inactive
+2026-11-29T19:53:29+00:00,2026-11-29T19:44Z,20,New York Jets,NYJ,4361331,Jamien Sherwood,LB,Questionable,QUESTIONABLE,Foot,2026-11-29,questionable
+2026-11-29T19:53:29+00:00,2026-11-29T19:46Z,10,Tennessee Titans,TEN,4369835,Alontae Taylor,CB,Questionable,QUESTIONABLE,Neck,2026-11-29,questionable
+2026-11-29T19:53:29+00:00,2026-11-29T19:46Z,10,Tennessee Titans,TEN,4710661,Chandler Zavala,G,Questionable,QUESTIONABLE,Hamstring,2026-11-29,questionable
