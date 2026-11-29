@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-11-29T16:24:46.083049+00:00",
+      "detail": "market in 25s",
+      "mode": "NFL Sunday",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-11-29T16:24:45.901245+00:00",
+      "detail": "5 cards, 24 NFL cards, 54 NHL cards, 10 teams, 31 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-11-29T16:09:33.507940+00:00",
       "detail": "market in 19s",
       "mode": "NFL Sunday",
@@ -1280,24 +1293,11 @@
       "detail": "12 files",
       "name": "social",
       "ok": true
-    },
-    {
-      "at": "2026-11-28T08:54:36.641564+00:00",
-      "detail": "market in 13s",
-      "mode": "ordinary",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-11-28T08:54:36.510118+00:00",
-      "detail": "56 cards, 12 NFL cards, 49 NHL cards, 106 teams, 24 NFL teams",
-      "name": "build",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-11-29T16:09:33.374201+00:00",
+      "at": "2026-11-29T16:24:45.901245+00:00",
       "detail": "5 cards, 24 NFL cards, 54 NHL cards, 10 teams, 31 NFL teams",
       "name": "build",
       "ok": true
@@ -1309,8 +1309,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-11-29T16:09:33.507940+00:00",
-      "detail": "market in 19s",
+      "at": "2026-11-29T16:24:46.083049+00:00",
+      "detail": "market in 25s",
       "mode": "NFL Sunday",
       "name": "poll",
       "ok": true
@@ -1324,7 +1324,7 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-11-29T16:09:33.374201+00:00",
+      "at": "2026-11-29T16:24:45.901245+00:00",
       "detail": "5 cards, 24 NFL cards, 54 NHL cards, 10 teams, 31 NFL teams",
       "name": "build",
       "ok": true
@@ -1336,8 +1336,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-11-29T16:09:33.507940+00:00",
-      "detail": "market in 19s",
+      "at": "2026-11-29T16:24:46.083049+00:00",
+      "detail": "market in 25s",
       "mode": "NFL Sunday",
       "name": "poll",
       "ok": true
