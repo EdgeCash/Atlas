@@ -11672,6 +11672,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-29T16:08:38+00:00,2026-11-29T15:58Z,13,Las Vegas Raiders,LV,4432665,Brock Bowers,TE,Questionable,QUESTIONABLE,Ankle,2026-11-29,"Bowers (ankle) is ""unlikely"" to play Sunday against the Browns, according to Ian Rapoport of NFL Network and ESPN."
 2026-11-29T16:08:38+00:00,2026-11-29T16:02Z,9,Green Bay Packers,GB,4047365,Josh Jacobs,RB,Out,INACTIVE,Right Finger Surgery,2026-12-06,"Jacobs (finger) ""is expected to play"" next Sunday in New Orleans, Ian Rapoport of NFL Network reports."
 2026-11-29T16:23:45+00:00,2026-11-29T16:21Z,4,Cincinnati Bengals,CIN,4239993,Tee Higgins,WR,Questionable,QUESTIONABLE,Hamstring,2026-11-29,"Higgins (hamstring) wasn't spotted warming up with the rest of the Bengals offense ahead of Sunday's game against the Saints, Kelsey Conway of ESPN reports."
+2026-11-29T17:08:33+00:00,2026-11-29T16:21Z,4,Cincinnati Bengals,CIN,4239993,Tee Higgins,WR,Out,INACTIVE,Hamstring,2026-12-06,"Higgins (hamstring) wasn't spotted warming up with the rest of the Bengals offense ahead of Sunday's game against the Saints, Kelsey Conway of ESPN reports."
 2026-11-29T16:53:41+00:00,2026-11-29T16:32Z,33,Baltimore Ravens,BAL,4685526,Adam Randall,RB,Out,INACTIVE,Coach's Decision,2026-12-13,inactive
 2026-11-29T16:53:41+00:00,2026-11-29T16:32Z,33,Baltimore Ravens,BAL,4565311,Aeneas Peebles,DT,Out,INACTIVE,Coach's Decision,2026-12-13,inactive
 2026-11-29T16:53:41+00:00,2026-11-29T16:32Z,33,Baltimore Ravens,BAL,4702918,Chandler Rivers,CB,Out,INACTIVE,Coach's Decision,2026-12-13,inactive
@@ -11732,6 +11733,8 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-29T16:53:41+00:00,2026-11-29T16:37Z,34,Houston Texans,HOU,4839498,Keylan Rutledge,G,Out,INACTIVE,Neck Stinger,2026-12-06,inactive
 2026-11-29T16:53:41+00:00,2026-11-29T16:37Z,34,Houston Texans,HOU,4428656,Nate Thomas,OT,Out,INACTIVE,Coach's Decision,,inactive
 2026-11-29T16:53:41+00:00,2026-11-29T16:37Z,18,New Orleans Saints,NO,4036131,Noah Fant,TE,Active,,,,Fant (calf) is listed as active Sunday at Cincinnati.
+2026-11-29T17:08:33+00:00,2026-11-29T16:37Z,10,Tennessee Titans,TEN,3124084,Joey Slye,PK,Active,,,,Slye (personal) is active for Sunday's game against the Jaguars.
+2026-11-29T17:08:33+00:00,2026-11-29T16:37Z,10,Tennessee Titans,TEN,3128444,Matthew Wright,PK,Out,INACTIVE,Coach's Decision,2026-12-06,Wright (coach's decision) is inactive for Sunday's game against the Jaguars.
 2026-11-29T16:53:41+00:00,2026-11-29T16:38Z,19,New York Giants,NYG,4431321,Dru Phillips,CB,Out,INACTIVE,Neck,2026-12-06,inactive
 2026-11-29T16:53:41+00:00,2026-11-29T16:38Z,19,New York Giants,NYG,3932901,Elijah Campbell,S,Out,INACTIVE,Hamstring,2026-12-06,inactive
 2026-11-29T16:53:41+00:00,2026-11-29T16:38Z,19,New York Giants,NYG,5082353,J.C. Davis,OT,Out,INACTIVE,Coach's Decision,2026-12-06,inactive
@@ -11754,7 +11757,23 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-29T16:53:41+00:00,2026-11-29T16:41Z,15,Miami Dolphins,MIA,4360488,JuJu Brents,CB,Out,INACTIVE,Neck,2026-12-06,inactive
 2026-11-29T16:53:41+00:00,2026-11-29T16:41Z,15,Miami Dolphins,MIA,4912052,Justin Joly,TE,Out,INACTIVE,Coach's Decision,,inactive
 2026-11-29T16:53:41+00:00,2026-11-29T16:41Z,18,New Orleans Saints,NO,5081999,CJ Donaldson,RB,Out,INACTIVE,Coach's Decision,,inactive
+2026-11-29T17:08:33+00:00,2026-11-29T16:42Z,4,Cincinnati Bengals,CIN,4368003,Andrei Iosivas,WR,Active,,,,Iosivas (thumb) is listed as active for Sunday's game against the Saints.
+2026-11-29T17:08:33+00:00,2026-11-29T16:42Z,10,Tennessee Titans,TEN,4685555,Nicholas Singleton,RB,Active,,,,"Singleton is active for Sunday's game against the Jaguars, Jim Wyatt of the Titans' official site reports."
 2026-11-29T16:53:41+00:00,2026-11-29T16:43Z,18,New Orleans Saints,NO,4775268,Mike Reid,CB,Active,,,,
+2026-11-29T17:08:33+00:00,2026-11-29T16:44Z,16,Minnesota Vikings,MIN,14945,Harrison Smith,S,Active,,,,Smith (thigh) is active for Sunday's game against the Falcons.
 2026-11-29T16:53:41+00:00,2026-11-29T16:45Z,11,Indianapolis Colts,IND,4361196,Cam Taylor-Britt,CB,Active,,,,Taylor-Britt (groin) is active for Sunday's game against the Giants.
 2026-11-29T16:53:41+00:00,2026-11-29T16:46Z,20,New York Jets,NYJ,4569371,Isaiah Williams,WR,Active,,,,Williams is set to operate as the Jets' No. 3 receiver in Sunday's Week 12 matchup against the Dolphins due to Omar Cooper (ankle/groin) being declared inactive
+2026-11-29T17:08:33+00:00,2026-11-29T16:47Z,16,Minnesota Vikings,MIN,2573079,Carson Wentz,QB,Out,INACTIVE,Coach's Decision,2026-12-06,Wentz (coach's decision) is inactive as the emergency third quarterback for Sunday's game against the Falcons.
+2026-11-29T17:08:33+00:00,2026-11-29T16:47Z,19,New York Giants,NYG,4429148,Theo Johnson,TE,Out,INACTIVE,Coach's Decision,2026-12-06,"Johnson (coach's decision) is a healthy inactive for Sunday's game against the Colts, Dan Salomone of the Giants' official site reports."
+2026-11-29T17:08:33+00:00,2026-11-29T16:47Z,28,Washington Commanders,WSH,2576736,Lucas Patrick,G,Questionable,QUESTIONABLE,Back,2026-11-29,questionable
 2026-11-29T16:53:41+00:00,2026-11-29T16:49Z,11,Indianapolis Colts,IND,4039034,Shane Buechele,QB,Out,INACTIVE,Coach's Decision,2026-12-13,Buechele (coach's decision) is inactive but will serve as the Colts' emergency third quarterback against the Giants on Sunday.
+2026-11-29T17:08:33+00:00,2026-11-29T16:50Z,34,Houston Texans,HOU,4241250,Jake Hummel,LB,Active,,,,Hummel (groin) is active for Sunday's game against the Ravens.
+2026-11-29T17:08:33+00:00,2026-11-29T16:52Z,18,New Orleans Saints,NO,4361259,Zach Wilson,QB,Out,INACTIVE,Coach's Decision,2026-12-06,Wilson (coach's decision) is inactive but will operate as the Saints' emergency third quarterback against the Bengals on Sunday.
+2026-11-29T17:08:33+00:00,2026-11-29T16:54Z,18,New Orleans Saints,NO,5081999,CJ Donaldson,RB,Out,INACTIVE,Coach's Decision,2026-12-06,Donaldson (coach's decision) is inactive for Sunday's game against the Bengals.
+2026-11-29T17:08:33+00:00,2026-11-29T16:54Z,19,New York Giants,NYG,4431321,Dru Phillips,CB,Out,INACTIVE,Neck,2026-12-06,"Phillips (neck) is inactive for Sunday's game against the Colts, Dan Salomone of the Giants' official site reports."
+2026-11-29T17:08:33+00:00,2026-11-29T16:56Z,30,Jacksonville Jaguars,JAX,4686361,Cam Little,PK,Active,,,,Little (illness) is active for Sunday's game against the Titans.
+2026-11-29T17:08:33+00:00,2026-11-29T16:59Z,18,New Orleans Saints,NO,4569682,Audric Estime,RB,Active,,,,"Estime is active for Sunday's game against the Bengals, Jeff Nowak of WWL Radio reports."
+2026-11-29T17:08:33+00:00,2026-11-29T16:59Z,10,Tennessee Titans,TEN,4240920,Dan Moore Jr.,OT,Active,,,,
+2026-11-29T17:08:33+00:00,2026-11-29T17:00Z,33,Baltimore Ravens,BAL,5088338,Elijah Sarratt,WR,Out,INACTIVE,Coach's Decision,2026-12-13,Sarratt (coach's decision) is inactive for Sunday's game against the Texans.
+2026-11-29T17:08:33+00:00,2026-11-29T17:02Z,1,Atlanta Falcons,ATL,5344782,Jack Strand,QB,Out,INACTIVE,Coach's Decision,2026-12-06,Strand (coach's decision) is inactive as the emergency third quarterback for Sunday's game against the Vikings.
+2026-11-29T17:08:33+00:00,2026-11-29T17:06Z,18,New Orleans Saints,NO,4606711,Taliese Fuaga,OT,Out,INACTIVE,Left Knee Sprain,2026-12-06,Fuaga (knee) is inactive for Sunday's game against the Bengals.
