@@ -11802,6 +11802,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-29T18:38:35+00:00,2026-11-29T18:25Z,34,Houston Texans,HOU,4242227,Ed Ingram,G,Questionable,QUESTIONABLE,Shoulder,2026-11-29,questionable
 2026-11-29T18:38:35+00:00,2026-11-29T18:25Z,21,Philadelphia Eagles,PHI,4567123,Byron Young,DT,Active,,,,Young registered nine tackles (five solo) during the Eagles' 39-38 win over the Cowboys on Thursday.
 2026-11-29T18:53:43+00:00,2026-11-29T18:27Z,1,Atlanta Falcons,ATL,4360287,Delarrin Turner-Yell,S,Questionable,QUESTIONABLE,Wrist,2026-12-06,"Turner-Yell (wrist) will not return to Sunday's matchup against the Vikings, Tori McElhaney of the Falcons' official site reports."
+2026-11-29T21:38:31+00:00,2026-11-29T18:27Z,1,Atlanta Falcons,ATL,4360287,Delarrin Turner-Yell,S,Doubtful,DOUBTFUL,Wrist Surgery,2026-12-06,"Turner-Yell (wrist) will not return to Sunday's matchup against the Vikings, Tori McElhaney of the Falcons' official site reports."
 2026-11-29T18:53:43+00:00,2026-11-29T18:30Z,6,Dallas Cowboys,DAL,4384549,Cobie Durant,CB,Active,,,,Durant posted five solo tackles and an interception during the Cowboys' 39-38 loss to the Eagles on Thursday.
 2026-11-29T18:53:43+00:00,2026-11-29T18:32Z,15,Miami Dolphins,MIA,4569603,Malik Washington,WR,Questionable,QUESTIONABLE,Knee,2026-11-29,questionable
 2026-11-29T18:38:35+00:00,2026-11-29T18:33Z,18,New Orleans Saints,NO,4428350,Quincy Riley,CB,Questionable,QUESTIONABLE,Back,2026-11-29,"Riley (back) is questionable to return to Sunday's game against the Bengals, Jay Morrison of SI.com reports."
@@ -11935,3 +11936,6 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-29T21:08:41+00:00,2026-11-29T20:59Z,30,Jacksonville Jaguars,JAX,4430539,Brenton Strange,TE,Out,OUT,Concussion Concussion,2026-12-06,out
 2026-11-29T21:23:44+00:00,2026-11-29T21:02Z,30,Jacksonville Jaguars,JAX,4430539,Brenton Strange,TE,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-06,Strange (concussion) has been ruled out for the rest of Sunday's game against the Titans.
 2026-11-29T21:23:44+00:00,2026-11-29T21:15Z,15,Miami Dolphins,MIA,3859006,Ronnie Harrison Jr.,LB,Questionable,QUESTIONABLE,Right Wrist,2026-12-06,Harrison (wrist) has been ruled out for the rest of Sunday's game against the Jets.
+2026-11-29T21:38:31+00:00,2026-11-29T21:21Z,15,Miami Dolphins,MIA,4259804,Willie Gay Jr.,LB,Questionable,QUESTIONABLE,Neck,2026-12-06,Gay (neck) is questionable to return to Sunday's game against the Jets.
+2026-11-29T21:38:31+00:00,2026-11-29T21:23Z,20,New York Jets,NYJ,4685248,David Bailey,LB,Questionable,QUESTIONABLE,Knee,2026-12-13,Bailey (knee) is questionable to return for Sunday's game against the Dolphins.
+2026-11-29T21:38:31+00:00,2026-11-29T21:31Z,24,Los Angeles Chargers,LAC,16195,Tony Jefferson,S,Questionable,QUESTIONABLE,Head,2026-11-29,questionable
