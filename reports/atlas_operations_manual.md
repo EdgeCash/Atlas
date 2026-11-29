@@ -1,6 +1,6 @@
 # Atlas Operations Manual
 
-*Generated 2026-11-29 02:23 UTC by `python -m atlas.live check`. Atlas research is
+*Generated 2026-11-29 02:38 UTC by `python -m atlas.live check`. Atlas research is
 complete; this document is about keeping the live tracker alive and honest for
 two seasons.*
 
@@ -16,12 +16,12 @@ two seasons.*
 | | |
 |---|---|
 | Signals recorded | 1,090 |
-| Grades recorded | 1,076 |
-| Line snapshots | 24,048 |
-| Tracker runs logged | 2,531 |
+| Grades recorded | 1,080 |
+| Line snapshots | 24,054 |
+| Tracker runs logged | 2,532 |
 | Blocking data-quality exceptions | 0 |
 | Monitor alerts firing | 3 |
-| Replays clean | 9 of 9 |
+| Replays clean | 8 of 9 |
 
 ---
 
@@ -100,27 +100,27 @@ trace(Store.open(), "<signal_id>")   # signal, grade, full line history, run
 
 | Table | Rows | Columns | Primary key |
 |---|---|---|---|
-| runs | 2,531 | 14 | run_id |
+| runs | 2,532 | 14 | run_id |
 | numbers | 3,426 | 8 | game_id, market, model_version, refreshed_at |
 | projections | 12,584 | 49 | sport, game_id, model_version |
 | nhl_projections | 395 | 42 | game_id, model_version |
 | calibration | 50,129 | 10 | sport, game_id, market |
 | card_grades | 672 | 17 | sport, game_id |
 | other_models | 1,757 | 9 | sport, game_id, model |
-| polymarket_quotes | 196,154 | 26 | token_id, captured_at |
-| polymarket_props | 118,608 | 29 | token_id, captured_at |
-| nba_availability | 2,351 | 13 | player_id, reported_at, status |
-| nfl_availability | 11,647 | 13 | player_id, reported_at, status |
-| nhl_availability | 1,038 | 13 | player_id, reported_at, status |
+| polymarket_quotes | 196,330 | 26 | token_id, captured_at |
+| polymarket_props | 119,500 | 29 | token_id, captured_at |
+| nba_availability | 2,352 | 13 | player_id, reported_at, status |
+| nfl_availability | 11,653 | 13 | player_id, reported_at, status |
+| nhl_availability | 1,039 | 13 | player_id, reported_at, status |
 | favorites | 4,339 | 30 | token_id, threshold |
 | finish | 0 | 28 | token_id |
 | metals | 267 | 28 | market_slug, side, threshold |
 | prop_record | 70,996 | 13 | token_id |
 | availability | 4,036 | 13 | conference, report_id, team, player |
 | games | 1,411 | 17 | game_id |
-| snapshots | 24,048 | 11 | game_id, book, market, captured_at |
+| snapshots | 24,054 | 11 | game_id, book, market, captured_at |
 | signals | 1,090 | 17 | signal_id |
-| grades | 1,076 | 14 | signal_id |
+| grades | 1,080 | 14 | signal_id |
 | market_shape | 486 | 5 | sport, market, point |
 
 Storage is CSV, not a database file: it survives the container, a scheduled
