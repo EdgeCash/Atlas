@@ -11833,7 +11833,9 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-29T19:53:29+00:00,2026-11-29T19:37Z,24,Los Angeles Chargers,LAC,4360745,Kendall Williamson,S,Active,,,,
 2026-11-29T19:53:29+00:00,2026-11-29T19:37Z,24,Los Angeles Chargers,LAC,4432571,Tarheeb Still,CB,Out,INACTIVE,Ankle,2026-11-29,inactive
 2026-11-29T19:53:29+00:00,2026-11-29T19:37Z,24,Los Angeles Chargers,LAC,4431442,Tuli Tuipulotu,LB,Active,,,,
+2026-11-29T20:08:26+00:00,2026-11-29T19:39Z,34,Houston Texans,HOU,4685724,Will Anderson Jr.,DE,Questionable,QUESTIONABLE,Eye,2026-12-06,Anderson (eye) has been ruled out for the rest of Sunday's game against the Ravens.
 2026-11-29T19:53:29+00:00,2026-11-29T19:39Z,24,Los Angeles Chargers,LAC,3123076,David Njoku,TE,Active,,,,Njoku (shoulder) is listed as active for Sunday's game against the Patriots.
+2026-11-29T20:08:26+00:00,2026-11-29T19:41Z,34,Houston Texans,HOU,4837286,Wade Woodaz,LB,Questionable,QUESTIONABLE,Ankle,2026-12-06,Woodaz (ankle) has been ruled out for the rest of Sunday's game against the Ravens.
 2026-11-29T19:53:29+00:00,2026-11-29T19:42Z,17,New England Patriots,NE,3916923,Carlton Davis III,CB,Out,INACTIVE,Knee,2026-12-06,inactive
 2026-11-29T19:53:29+00:00,2026-11-29T19:42Z,17,New England Patriots,NE,4372030,Christian Barmore,DT,Active,,,,
 2026-11-29T19:53:29+00:00,2026-11-29T19:42Z,17,New England Patriots,NE,4431526,Dametrious Crownover,OT,Out,INACTIVE,Coach's Decision,,inactive
@@ -11843,6 +11845,33 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-29T19:53:29+00:00,2026-11-29T19:42Z,17,New England Patriots,NE,4565293,Marcus Bryant,OT,Out,INACTIVE,Coach's Decision,,inactive
 2026-11-29T19:53:29+00:00,2026-11-29T19:42Z,17,New England Patriots,NE,4039505,Reggie Gilliam,FB,Active,,,,
 2026-11-29T19:53:29+00:00,2026-11-29T19:42Z,17,New England Patriots,NE,4428394,Walter Rouse,OL,Out,INACTIVE,Concussion Concussion,2026-11-29,inactive
+2026-11-29T20:08:26+00:00,2026-11-29T19:43Z,34,Houston Texans,HOU,4033812,Jake Hansen,LB,Questionable,QUESTIONABLE,Back,2026-12-06,Hansen (back) has been ruled out for the remainder of Sunday's game against the Ravens.
 2026-11-29T19:53:29+00:00,2026-11-29T19:44Z,20,New York Jets,NYJ,4361331,Jamien Sherwood,LB,Questionable,QUESTIONABLE,Foot,2026-11-29,questionable
+2026-11-29T20:08:26+00:00,2026-11-29T19:45Z,24,Los Angeles Chargers,LAC,4685553,Brenen Thompson,WR,Out,INACTIVE,Hamstring,2026-12-06,Thompson (hamstring) is inactive for Sunday's game against New England.
+2026-11-29T20:08:26+00:00,2026-11-29T19:45Z,18,New Orleans Saints,NO,4360689,Tyler Shough,QB,Questionable,QUESTIONABLE,Right Shoulder,2026-11-29,"Shough exited Sunday's game at Cincinnati and went to the medical tent after landing awkwardly on his right throwing shoulder during a scramble, Luke Johnson of"
 2026-11-29T19:53:29+00:00,2026-11-29T19:46Z,10,Tennessee Titans,TEN,4369835,Alontae Taylor,CB,Questionable,QUESTIONABLE,Neck,2026-11-29,questionable
 2026-11-29T19:53:29+00:00,2026-11-29T19:46Z,10,Tennessee Titans,TEN,4710661,Chandler Zavala,G,Questionable,QUESTIONABLE,Hamstring,2026-11-29,questionable
+2026-11-29T20:08:26+00:00,2026-11-29T19:48Z,18,New Orleans Saints,NO,4428350,Quincy Riley,CB,Questionable,QUESTIONABLE,Back,2026-12-06,"Riley (back) has been ruled out for the remainder of Sunday's game against the Bengals, Matthew Paras of The New Orleans Times-Picayune reports."
+2026-11-29T20:08:26+00:00,2026-11-29T19:48Z,20,New York Jets,NYJ,4361331,Jamien Sherwood,LB,Questionable,QUESTIONABLE,Foot,2026-11-29,Sherwood (foot) is questionable to return to Sunday's game against the Dolphins.
+2026-11-29T20:08:26+00:00,2026-11-29T19:50Z,24,Los Angeles Chargers,LAC,4432571,Tarheeb Still,CB,Out,INACTIVE,Ankle,2026-12-06,Still (ankle) is inactive for Sunday's game against the Patriots.
+2026-11-29T20:08:26+00:00,2026-11-29T19:51Z,10,Tennessee Titans,TEN,4369835,Alontae Taylor,CB,Questionable,QUESTIONABLE,Neck,2026-11-29,Taylor (neck) is questionable to return to Sunday's game against the Jaguars.
+2026-11-29T20:08:26+00:00,2026-11-29T19:53Z,30,Jacksonville Jaguars,JAX,4431463,Wyatt Milum,G,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-06,questionable
+2026-11-29T20:08:26+00:00,2026-11-29T19:53Z,10,Tennessee Titans,TEN,4710661,Chandler Zavala,G,Questionable,QUESTIONABLE,Hamstring,2026-11-29,Zavala (hamstring) is questionable to return to Sunday's game against Jacksonville.
+2026-11-29T20:08:26+00:00,2026-11-29T19:54Z,24,Los Angeles Chargers,LAC,4429190,Akheem Mesidor,LB,Out,INACTIVE,Ankle,2026-12-06,Mesidor (ankle) is inactive for Sunday's game against the Patriots.
+2026-11-29T20:08:26+00:00,2026-11-29T19:56Z,30,Jacksonville Jaguars,JAX,4360502,Kaevon Merriweather,S,Questionable,QUESTIONABLE,Foot,2026-12-06,Merriweather (foot) has been ruled out for the rest of Sunday's game against the Titans.
+2026-11-29T20:08:26+00:00,2026-11-29T19:58Z,25,San Francisco 49ers,SF,16737,Mike Evans,WR,Active,,,,Evans (Achilles) is listed as active Sunday against the Seahawks.
+2026-11-29T20:08:26+00:00,2026-11-29T19:59Z,28,Washington Commanders,WSH,4239694,Amik Robertson,CB,Out,INACTIVE,Ankle,2026-12-06,inactive
+2026-11-29T20:08:26+00:00,2026-11-29T19:59Z,28,Washington Commanders,WSH,4432722,Athan Kaliakmanis,QB,Out,INACTIVE,Coach's Decision,,inactive
+2026-11-29T20:08:26+00:00,2026-11-29T19:59Z,28,Washington Commanders,WSH,2576736,Lucas Patrick,G,Active,,,,
+2026-11-29T20:08:26+00:00,2026-11-29T19:59Z,28,Washington Commanders,WSH,4428343,Ricky Barber,DT,Out,INACTIVE,Coach's Decision,,inactive
+2026-11-29T20:08:26+00:00,2026-11-29T19:59Z,28,Washington Commanders,WSH,5151317,Robert Henry Jr.,RB,Out,INACTIVE,Coach's Decision,,inactive
+2026-11-29T20:08:26+00:00,2026-11-29T19:59Z,28,Washington Commanders,WSH,4605488,Tanoa Togiai,G,Out,INACTIVE,Coach's Decision,,inactive
+2026-11-29T20:08:26+00:00,2026-11-29T20:00Z,25,San Francisco 49ers,SF,4691556,Enrique Cruz Jr.,OT,Out,INACTIVE,Coach's Decision,,inactive
+2026-11-29T20:08:26+00:00,2026-11-29T20:00Z,25,San Francisco 49ers,SF,4685523,Ephesians Prysock,CB,Out,INACTIVE,Coach's Decision,,inactive
+2026-11-29T20:08:26+00:00,2026-11-29T20:00Z,25,San Francisco 49ers,SF,4431466,Jordan Watkins,WR,Out,INACTIVE,Groin,2026-12-06,inactive
+2026-11-29T20:08:26+00:00,2026-11-29T20:00Z,25,San Francisco 49ers,SF,4039029,Khalid Kareem,DE,Out,INACTIVE,Coach's Decision,,inactive
+2026-11-29T20:08:26+00:00,2026-11-29T20:01Z,25,San Francisco 49ers,SF,3916903,Dre Greenlaw,LB,Active,,,,
+2026-11-29T20:08:26+00:00,2026-11-29T20:01Z,25,San Francisco 49ers,SF,3057524,Siran Neal,S,Active,,,,
+2026-11-29T20:08:26+00:00,2026-11-29T20:01Z,25,San Francisco 49ers,SF,4565200,Upton Stout,CB,Active,,,,
+2026-11-29T20:08:26+00:00,2026-11-29T20:02Z,15,Miami Dolphins,MIA,4271632,Austin Jackson,OT,Questionable,QUESTIONABLE,Knee,2026-11-29,questionable
+2026-11-29T20:08:26+00:00,2026-11-29T20:02Z,15,Miami Dolphins,MIA,4569603,Malik Washington,WR,Out,OUT,Knee,2026-12-06,out
