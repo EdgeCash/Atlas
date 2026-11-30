@@ -11644,6 +11644,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-29T02:08:43+00:00,2026-11-29T01:43Z,17,New England Patriots,NE,4259646,Alijah Vera-Tucker,G,Questionable,QUESTIONABLE,Hamstring,2026-11-29,The Patriots activated Vera-Tucker (hamstring) from injured reserve Saturday.
 2026-11-29T19:53:29+00:00,2026-11-29T01:43Z,17,New England Patriots,NE,4259646,Alijah Vera-Tucker,G,Active,,,,The Patriots activated Vera-Tucker (hamstring) from injured reserve Saturday.
 2026-11-29T02:08:43+00:00,2026-11-29T01:45Z,13,Las Vegas Raiders,LV,4243916,Patrick Johnson,DE,Questionable,QUESTIONABLE,Neck Stinger,2026-11-29,The Raiders activated Johnson (neck) from injured reserve Saturday.
+2026-11-30T00:23:33+00:00,2026-11-29T01:45Z,13,Las Vegas Raiders,LV,4243916,Patrick Johnson,DE,Active,,,,The Raiders activated Johnson (neck) from injured reserve Saturday.
 2026-11-29T02:08:43+00:00,2026-11-29T01:46Z,13,Las Vegas Raiders,LV,4431414,Tim Keenan III,DT,Injured Reserve,IR,Knee,2027-01-03,The Raiders placed Keenan (knee) on injured reserve Saturday.
 2026-11-29T02:08:43+00:00,2026-11-29T01:48Z,13,Las Vegas Raiders,LV,4875295,Jackson Powers-Johnson,G,Injured Reserve,IR,Achilles,2027-01-03,The Raiders placed Powers-Johnson (Achilles) on injured reserve Saturday.
 2026-11-29T02:08:43+00:00,2026-11-29T01:48Z,23,Pittsburgh Steelers,PIT,17372,Chris Boswell,PK,Active,,,,Boswell converted both of his field-goal tries and made all three of his extra-point attempts Friday in a 27-5 win over Denver.
@@ -12040,7 +12041,9 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-30T00:08:29+00:00,2026-11-29T23:56Z,13,Las Vegas Raiders,LV,4432665,Brock Bowers,TE,Out,INACTIVE,Ankle,2026-12-13,Bowers (ankle/quadriceps) is inactive for Sunday's game at Cleveland.
 2026-11-30T00:08:29+00:00,2026-11-29T23:57Z,15,Miami Dolphins,MIA,4367209,Greg Dulcich,TE,Active,,,,Dulcich caught seven of eight targets for 48 yards and a touchdown in Sunday's 23-12 loss to the Jets.
 2026-11-30T00:08:29+00:00,2026-11-29T23:57Z,17,New England Patriots,NE,2991662,Mack Hollins,WR,Questionable,QUESTIONABLE,Ankle,2026-11-29,questionable
+2026-11-30T00:23:33+00:00,2026-11-29T23:58Z,5,Cleveland Browns,CLE,4832800,Denzel Boston,WR,Out,INACTIVE,Quadriceps,2026-12-06,Boston (quadriceps) is inactive for Sunday's game against the Raiders.
 2026-11-30T00:08:29+00:00,2026-11-29T23:58Z,20,New York Jets,NYJ,4597500,Adonai Mitchell,WR,Active,,,,Mitchell caught three of four targets for 65 yards and a touchdown in Sunday's 23-12 win over the Dolphins.
+2026-11-30T00:23:33+00:00,2026-11-29T23:59Z,28,Washington Commanders,WSH,5081432,Antonio Williams,WR,Questionable,QUESTIONABLE,Knee,2026-11-29,"Williams (knee) is questionable to return to Sunday's game against the Cardinals, JP Finlay of NBC Sports Washington reports."
 2026-11-30T00:08:29+00:00,2026-11-30T00:00Z,13,Las Vegas Raiders,LV,2972342,Adam Butler,DT,Out,INACTIVE,Concussion Concussion,2026-12-13,inactive
 2026-11-30T00:08:29+00:00,2026-11-30T00:00Z,13,Las Vegas Raiders,LV,4682488,Dalton Johnson,S,Out,INACTIVE,Coach's Decision,,inactive
 2026-11-30T00:08:29+00:00,2026-11-30T00:00Z,13,Las Vegas Raiders,LV,4685978,Darrell Luter Jr.,CB,Out,INACTIVE,Knee,2026-12-13,inactive
@@ -12049,3 +12052,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-30T00:08:29+00:00,2026-11-30T00:00Z,13,Las Vegas Raiders,LV,4243916,Patrick Johnson,DE,Active,,,,
 2026-11-30T00:08:29+00:00,2026-11-30T00:00Z,13,Las Vegas Raiders,LV,4429109,Tonka Hemingway,DT,Out,INACTIVE,Upper Body Stinger,2026-12-13,inactive
 2026-11-30T00:08:29+00:00,2026-11-30T00:03Z,25,San Francisco 49ers,SF,5092959,Dominick Puni,G,Questionable,QUESTIONABLE,Knee,2026-11-29,questionable
+2026-11-30T00:23:33+00:00,2026-11-30T00:08Z,5,Cleveland Browns,CLE,4427238,Dillon Gabriel,QB,Out,INACTIVE,Coach's Decision,2026-12-06,Gabriel (coach's decision) is inactive for Sunday's game versus the Raiders but will serve as the Browns' emergency quarterback.
+2026-11-30T00:23:33+00:00,2026-11-30T00:09Z,17,New England Patriots,NE,2991662,Mack Hollins,WR,Questionable,QUESTIONABLE,Left Ankle,2026-12-06,Hollins sustained an ankle injury during Sunday's 35-10 win at the Chargers.
+2026-11-30T00:23:33+00:00,2026-11-30T00:12Z,25,San Francisco 49ers,SF,5092959,Dominick Puni,G,Questionable,QUESTIONABLE,Knee,2026-11-29,"Puni (knee) is questionable to return to Sunday's game against the Seahawks, Eric Branch of the San Francisco Chronicle reports."
+2026-11-30T00:23:33+00:00,2026-11-30T00:16Z,11,Indianapolis Colts,IND,4429084,Anthony Richardson Sr.,QB,Active,,,,Richardson completed 14 of 25 passes for 198 yards and an interception in Sunday's 34-30 loss to the Giants. He added 53 rushing yards and a touchdown on 13 car
