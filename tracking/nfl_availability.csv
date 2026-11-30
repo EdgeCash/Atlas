@@ -11920,6 +11920,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-29T20:38:40+00:00,2026-11-29T20:26Z,30,Jacksonville Jaguars,JAX,4242554,Walker Little,OT,Questionable,QUESTIONABLE,Knee,2026-12-06,questionable
 2026-11-29T20:38:40+00:00,2026-11-29T20:26Z,17,New England Patriots,NE,4428394,Walter Rouse,OL,Out,INACTIVE,Concussion Concussion,2026-12-06,Rouse (concussion) is inactive for Sunday's game against the Chargers.
 2026-11-29T20:53:31+00:00,2026-11-29T20:29Z,30,Jacksonville Jaguars,JAX,4242554,Walker Little,OT,Questionable,QUESTIONABLE,Knee,2026-12-06,Little (knee) has been ruled out for the rest of Sunday's game against the Titans.
+2026-11-30T13:23:45+00:00,2026-11-29T20:29Z,30,Jacksonville Jaguars,JAX,4242554,Walker Little,OT,Doubtful,DOUBTFUL,Knee,2026-12-06,Little (knee) has been ruled out for the rest of Sunday's game against the Titans.
 2026-11-29T20:53:31+00:00,2026-11-29T20:29Z,28,Washington Commanders,WSH,2576736,Lucas Patrick,G,Active,,,,Patrick (back) is active for Sunday's game against the Cardinals.
 2026-11-29T20:38:40+00:00,2026-11-29T20:33Z,33,Baltimore Ravens,BAL,4683188,Mike Green,LB,Active,,,,
 2026-11-29T20:53:31+00:00,2026-11-29T20:37Z,30,Jacksonville Jaguars,JAX,4426448,Jarrian Jones,CB,Questionable,QUESTIONABLE,Left Knee,2026-12-06,Jones (knee) has been ruled out for the remainder of Sunday's game against the Titans.
@@ -12136,3 +12137,5 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-11-30T05:53:36+00:00,2026-11-30T05:43Z,15,Miami Dolphins,MIA,4869645,Caleb Douglas,WR,Active,,,,Douglas caught three passes for 49 yards on nine targets in Sunday's 23-12 loss to the Jets.
 2026-11-30T06:53:44+00:00,2026-11-30T05:47Z,20,New York Jets,NYJ,4808766,Mason Taylor,TE,Active,,,,Taylor caught all three targets for 50 yards in Sunday's 23-12 win over the Dolphins.
 2026-11-30T06:53:44+00:00,2026-11-30T06:04Z,5,Cleveland Browns,CLE,4613104,Malachi Corley,WR,Questionable,QUESTIONABLE,Thigh,2026-12-06,Corley sustained a thigh injury in Sunday's 16-13 loss to the Raiders.
+2026-11-30T13:23:45+00:00,2026-11-30T12:29Z,5,Cleveland Browns,CLE,3122840,Deshaun Watson,QB,Doubtful,DOUBTFUL,Left Undisclosed,2026-12-06,"After sustaining what coach Todd Monken described as a ""significant"" knee injury during the fourth quarter of Sunday night's 16-13 loss to the Raiders, Watson w"
+2026-11-30T13:23:45+00:00,2026-11-30T13:10Z,13,Las Vegas Raiders,LV,4432665,Brock Bowers,TE,Out,INACTIVE,Ankle,2026-12-13,"Following Sunday's 16-13 win over the Browns, coach Klint Kubiak indicated that Bowers -- who was inactive for a second straight game -- is expected to return t"
