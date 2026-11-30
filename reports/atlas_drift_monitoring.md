@@ -1,6 +1,6 @@
 # Atlas Drift Monitoring
 
-*Generated 2026-11-30 04:53 UTC by `python -m atlas.live check`. Every alarm compares
+*Generated 2026-11-30 05:08 UTC by `python -m atlas.live check`. Every alarm compares
 the most recent week of the record against its own history.*
 
 ---
@@ -14,7 +14,7 @@ worse problem than the drift it was watching for.
 | Alarm | Severity | Observed | Threshold | Detail |
 |---|---|---|---|---|
 | signal volume | alarm | -0.9275 | 0.5 | week 14: 10 signals against 138 the week before (-93%) |
-| silence | ok | 0.8209 | 7 | last signal 0.8 days ago (2026-11-29) |
+| silence | ok | 0.8314 | 7 | last signal 0.8 days ago (2026-11-29) |
 | single book | alarm | 1.0000 | 1 | 100% of signals from book 'DraftKings' (1 distinct) |
 | single market | ok | 0.5000 | 1 | 50% of signals from market 'margin' (2 distinct) |
 | model output (margin) | ok | n/a | 3 | 5 recent / 542 prior rows; too few to compare |
@@ -62,12 +62,12 @@ newest week never finds.
 
 | Period | Scope | Rows | Matched | Mismatched | Missing | Clean | Detail |
 |---|---|---|---|---|---|---|---|
-| 2026-w04 | signals | 116 | 116 | 0 | 0 | yes | exact match |
-| 2026-w04 | grades | 116 | 116 | 0 | 0 | yes | exact match |
-| 2026-w04 | statistics | 12 | 12 | 0 | 0 | yes | recomputed from the replayed grades |
-| 2026-w13 | signals | 138 | 128 | 10 | 0 | no | entry_line: 5; disagreement: 5 |
-| 2026-w13 | grades | 138 | 138 | 0 | 0 | yes | exact match |
-| 2026-w13 | statistics | 12 | 12 | 0 | 0 | yes | recomputed from the replayed grades |
+| 2026-w06 | signals | 116 | 116 | 0 | 0 | yes | exact match |
+| 2026-w06 | grades | 116 | 116 | 0 | 0 | yes | exact match |
+| 2026-w06 | statistics | 16 | 16 | 0 | 0 | yes | recomputed from the replayed grades |
+| 2026-w11 | signals | 134 | 133 | 0 | 1 | no | exact match |
+| 2026-w11 | grades | 134 | 134 | 0 | 0 | yes | exact match |
+| 2026-w11 | statistics | 16 | 16 | 0 | 0 | yes | recomputed from the replayed grades |
 | 2026-w14 | signals | 10 | 8 | 2 | 0 | no | entry_line: 1; disagreement: 1 |
 | 2026-w14 | grades | 0 | 0 | 0 | 0 | yes | no grades in this period |
 | 2026-w14 | statistics | 0 | 0 | 0 | 0 | yes | no graded signals in period |
