@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-01T00:24:38.537851+00:00",
+      "detail": "market in 16s",
+      "mode": "Monday night",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-01T00:24:38.402442+00:00",
+      "detail": "5 cards, 14 NFL cards, 53 NHL cards, 10 teams, 28 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-01T00:09:34.519671+00:00",
       "detail": "market in 16s",
       "mode": "Monday night",
@@ -1283,24 +1296,11 @@
       "detail": "5 cards, 24 NFL cards, 54 NHL cards, 10 teams, 31 NFL teams",
       "name": "build",
       "ok": true
-    },
-    {
-      "at": "2026-11-29T11:24:46.483260+00:00",
-      "detail": "market in 22s",
-      "mode": "ordinary",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-11-29T11:24:46.260914+00:00",
-      "detail": "5 cards, 24 NFL cards, 54 NHL cards, 10 teams, 31 NFL teams",
-      "name": "build",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-01T00:09:34.389469+00:00",
+      "at": "2026-12-01T00:24:38.402442+00:00",
       "detail": "5 cards, 14 NFL cards, 53 NHL cards, 10 teams, 28 NFL teams",
       "name": "build",
       "ok": true
@@ -1312,7 +1312,7 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-01T00:09:34.519671+00:00",
+      "at": "2026-12-01T00:24:38.537851+00:00",
       "detail": "market in 16s",
       "mode": "Monday night",
       "name": "poll",
@@ -1327,7 +1327,7 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-01T00:09:34.389469+00:00",
+      "at": "2026-12-01T00:24:38.402442+00:00",
       "detail": "5 cards, 14 NFL cards, 53 NHL cards, 10 teams, 28 NFL teams",
       "name": "build",
       "ok": true
@@ -1339,7 +1339,7 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-01T00:09:34.519671+00:00",
+      "at": "2026-12-01T00:24:38.537851+00:00",
       "detail": "market in 16s",
       "mode": "Monday night",
       "name": "poll",
