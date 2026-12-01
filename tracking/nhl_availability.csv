@@ -1104,3 +1104,11 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-01T00:08:48+00:00,2026-11-30T23:47Z,7,Carolina Hurricanes,CAR,3114741,Nikolaj Ehlers,LW,Out,OUT,Lower Body,2026-12-03,"Ehlers (lower body) is not available for Monday's road matchup against the Rangers, according to Walt Ruff of the Hurricanes' official site."
 2026-12-01T00:38:40+00:00,2026-12-01T00:20Z,4,Chicago Blackhawks,CHI,3042056,Tyler Bertuzzi,LW,Out,OUT,Illness,2026-12-03,"Bertuzzi (illness) is not an option for Monday's road game against the Jets, per the NHL media site."
 2026-12-01T02:38:32+00:00,2026-12-01T02:15Z,10,Montreal Canadiens,MTL,4697399,Kaiden Guhle,D,Out,OUT,Upper Body,2026-12-02,out
+2026-12-01T14:24:03+00:00,2026-12-01T13:59Z,7,Carolina Hurricanes,CAR,4874899,Logan Stankoven,C,Day-To-Day,Day-To-Day,Lower Body,2026-12-03,day-to-day
+2026-12-01T14:24:03+00:00,2026-12-01T13:59Z,7,Carolina Hurricanes,CAR,3114741,Nikolaj Ehlers,LW,Day-To-Day,Day-To-Day,Lower Body,2026-12-03,day-to-day
+2026-12-01T14:24:03+00:00,2026-12-01T13:59Z,4,Chicago Blackhawks,CHI,3042056,Tyler Bertuzzi,LW,Day-To-Day,Day-To-Day,Illness,2026-12-03,day-to-day
+2026-12-01T14:24:03+00:00,2026-12-01T13:59Z,10,Montreal Canadiens,MTL,4697399,Kaiden Guhle,D,Day-To-Day,Day-To-Day,Upper Body,2026-12-02,day-to-day
+2026-12-01T14:24:03+00:00,2026-12-01T13:59Z,10,Montreal Canadiens,MTL,4874734,Zack Bolduc,RW,Day-To-Day,Day-To-Day,Undisclosed,2026-12-02,day-to-day
+2026-12-01T14:24:03+00:00,2026-12-01T13:59Z,129764,Utah Mammoth,UTA,5149183,Daniil But,LW,Day-To-Day,Day-To-Day,Undisclosed,2026-12-02,day-to-day
+2026-12-01T14:24:03+00:00,2026-12-01T13:59Z,129764,Utah Mammoth,UTA,5080143,Logan Cooley,C,Day-To-Day,Day-To-Day,Undisclosed,2026-12-02,day-to-day
+2026-12-01T14:24:03+00:00,2026-12-01T14:00Z,29,Columbus Blue Jackets,CBJ,5080156,Denton Mateychuk,D,Day-To-Day,Day-To-Day,Concussion,2026-12-03,day-to-day
