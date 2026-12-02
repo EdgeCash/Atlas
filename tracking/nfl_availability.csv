@@ -12790,3 +12790,37 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-02T20:23:57+00:00,2026-12-02T20:03Z,21,Philadelphia Eagles,PHI,4429013,Tank Bigsby,RB,Injured Reserve,IR-R,Abdomen Surgery,2026-12-06,The Eagles designated Bigsby (core) for return from injured reserve Wednesday.
 2026-12-02T20:23:57+00:00,2026-12-02T20:06Z,14,Los Angeles Rams,LAR,3122132,Myles Garrett,DE,Active,,,,"Garrett holds no injury designation ahead of Thursday night's matchup against the Chiefs, Sarah Barshop of ESPN.com reports."
 2026-12-02T20:23:57+00:00,2026-12-02T20:08Z,21,Philadelphia Eagles,PHI,4241478,DeVonta Smith,WR,Questionable,QUESTIONABLE,Back,2026-12-06,"Smith wasn't spotted at Wednesday's practice, after he fell hard on his tailbone midway through the fourth quarter of last Thursday's 39-38 win over the Cowboys"
+2026-12-02T21:24:10+00:00,2026-12-02T20:16Z,34,Houston Texans,HOU,4429022,Kayshon Boutte,WR,Questionable,QUESTIONABLE,Hip,2026-12-06,"Boutte (hip) isn't participating in Wednesday's practice, Jonathan M. Alexander of the Houston Chronicle reports."
+2026-12-02T21:24:10+00:00,2026-12-02T20:17Z,14,Los Angeles Rams,LAR,4242154,Kam Curl,S,Active,,,,"Curl holds no injury designation ahead of Thursday night's matchup against the Chiefs, Sarah Barshop of ESPN.com reports."
+2026-12-02T21:24:10+00:00,2026-12-02T20:27Z,29,Carolina Panthers,CAR,4870694,Monroe Freeling,OT,Questionable,QUESTIONABLE,Knee,2026-12-06,questionable
+2026-12-02T21:24:10+00:00,2026-12-02T20:28Z,29,Carolina Panthers,CAR,3117253,Bobby Okereke,LB,Active,,,,
+2026-12-02T21:24:10+00:00,2026-12-02T20:28Z,16,Minnesota Vikings,MIN,3728281,Blake Cashman,LB,Questionable,QUESTIONABLE,Back,2026-12-06,"Cashman (back) did not participate in practice Wednesday, Dane Mizutani of the St. Paul Pioneer Press reports."
+2026-12-02T21:24:10+00:00,2026-12-02T20:29Z,29,Carolina Panthers,CAR,4678008,Jonathon Brooks,RB,Active,,,,"Brooks will be active for Sunday's game against the Vikings, Steve Reed of the Associated Press reports."
+2026-12-02T21:24:10+00:00,2026-12-02T20:30Z,29,Carolina Panthers,CAR,2576925,Darren Waller,TE,Questionable,QUESTIONABLE,Knee,2026-12-06,"Waller (knee) was a non-participant in Wednesday's practice, Darin Gantt of the Panthers' official site reports."
+2026-12-02T21:24:10+00:00,2026-12-02T20:33Z,24,Los Angeles Chargers,LAC,3123076,David Njoku,TE,Questionable,QUESTIONABLE,Shoulder,2026-12-06,"Njoku (shoulder) is not practicing Wednesday, Noah Furtado of The Athletic reports."
+2026-12-02T21:24:10+00:00,2026-12-02T20:33Z,24,Los Angeles Chargers,LAC,4596334,Keaton Mitchell,RB,Questionable,QUESTIONABLE,Knee,2026-12-06,"Mitchell (knee) isn't participating in Wednesday's practice, Noah Furtado of The Athletic reports."
+2026-12-02T21:24:10+00:00,2026-12-02T20:37Z,24,Los Angeles Chargers,LAC,4430968,Kimani Vidal,RB,Doubtful,DOUBTFUL,Knee - MCL Sprain,2026-12-06,"Vidal (knee) isn't practicing Wednesday, Noah Furtado of The Athletic reports."
+2026-12-02T21:24:10+00:00,2026-12-02T20:41Z,16,Minnesota Vikings,MIN,4044540,Isaiah Rodgers,CB,Questionable,QUESTIONABLE,Thigh,2026-12-06,"Rodgers (thigh) did not participate in practice Wednesday, Ben Goessling of The Minnesota Star Tribune reports."
+2026-12-02T21:24:10+00:00,2026-12-02T20:49Z,34,Houston Texans,HOU,2976560,Danielle Hunter,DE,Doubtful,DOUBTFUL,Hamstring Strain,2026-12-06,"Hunter (hamstring) did not participate in practice Wednesday, Jonathan M. Alexander of the Houston Chronicle reports."
+2026-12-02T21:24:10+00:00,2026-12-02T20:57Z,34,Houston Texans,HOU,4362504,Brevin Jordan,TE,Questionable,QUESTIONABLE,Finger,2026-12-06,"Jordan (finger) did not participate in practice Wednesday, Aaron Wilson of KPRC 2 Houstonreports."
+2026-12-02T21:24:10+00:00,2026-12-02T21:05Z,3,Chicago Bears,CHI,4431611,Caleb Williams,QB,Active,,,,Williams (finger) was a full participant in Wednesday's practice.
+2026-12-02T21:24:10+00:00,2026-12-02T21:06Z,27,Tampa Bay Buccaneers,TB,4371733,Kenny Gainwell,RB,Questionable,QUESTIONABLE,Shoulder,2026-12-06,"Gainwell (shoulder) was placed on injured reserve by the Buccaneers on Thursday, Greg Auman of Fox Sports reports."
+2026-12-02T21:24:10+00:00,2026-12-02T21:08Z,8,Detroit Lions,DET,4685461,Derrick Moore,DE,Questionable,QUESTIONABLE,Ankle,2026-12-06,questionable
+2026-12-02T21:24:10+00:00,2026-12-02T21:08Z,8,Detroit Lions,DET,4429035,Tate Ratledge,G,Questionable,QUESTIONABLE,Knee,2026-12-06,questionable
+2026-12-02T21:24:10+00:00,2026-12-02T21:08Z,30,Jacksonville Jaguars,JAX,4882093,Bhayshul Tuten,RB,Questionable,QUESTIONABLE,Right Ankle,2026-12-06,Tuten (ankle/foot) did not practice Wednesday.
+2026-12-02T21:24:10+00:00,2026-12-02T21:09Z,8,Detroit Lions,DET,4241411,Malcolm Rodriguez,LB,Questionable,QUESTIONABLE,Ankle,2026-12-06,questionable
+2026-12-02T21:24:10+00:00,2026-12-02T21:10Z,8,Detroit Lions,DET,4692025,Brian Branch,S,Questionable,QUESTIONABLE,Shoulder,2026-12-06,questionable
+2026-12-02T21:24:10+00:00,2026-12-02T21:10Z,8,Detroit Lions,DET,3045463,Chuck Clark,S,Active,,,,
+2026-12-02T21:24:10+00:00,2026-12-02T21:10Z,30,Jacksonville Jaguars,JAX,3916433,Jakobi Meyers,WR,Questionable,QUESTIONABLE,Ankle,2026-12-06,Meyers (ankle) was listed as a limited participant on Wednesday's injury report.
+2026-12-02T21:24:10+00:00,2026-12-02T21:11Z,8,Detroit Lions,DET,4035434,Devin White,LB,Active,,,,
+2026-12-02T21:24:10+00:00,2026-12-02T21:12Z,30,Jacksonville Jaguars,JAX,4430539,Brenton Strange,TE,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-06,Strange (concussion) did not practice Wednesday.
+2026-12-02T21:24:10+00:00,2026-12-02T21:13Z,30,Jacksonville Jaguars,JAX,4432620,Parker Washington,WR,Questionable,QUESTIONABLE,Shoulder,2026-12-06,Washington (shoulder) didn't practice Wednesday.
+2026-12-02T21:24:10+00:00,2026-12-02T21:14Z,8,Detroit Lions,DET,4361529,Isiah Pacheco,RB,Injured Reserve,IR-R,Back,2026-12-13,Pacheco (back) was a full participant in Wednesday's practice.
+2026-12-02T21:24:10+00:00,2026-12-02T21:16Z,30,Jacksonville Jaguars,JAX,4334300,Dennis Gardeck,LB,Questionable,QUESTIONABLE,Neck,2026-12-06,questionable
+2026-12-02T21:24:10+00:00,2026-12-02T21:16Z,30,Jacksonville Jaguars,JAX,4244049,Quintin Morris,TE,Questionable,QUESTIONABLE,Ankle,2026-12-06,questionable
+2026-12-02T21:24:10+00:00,2026-12-02T21:17Z,3,Chicago Bears,CHI,4426386,Roschon Johnson,RB,Active,,,,
+2026-12-02T21:24:10+00:00,2026-12-02T21:18Z,19,New York Giants,NYG,4595348,Malik Nabers,WR,Questionable,QUESTIONABLE,Heel,2026-12-06,questionable
+2026-12-02T21:24:10+00:00,2026-12-02T21:19Z,10,Tennessee Titans,TEN,4871023,Carnell Tate,WR,Questionable,QUESTIONABLE,Shoulder,2026-12-06,questionable
+2026-12-02T21:24:10+00:00,2026-12-02T21:19Z,10,Tennessee Titans,TEN,4429607,Cor'Dale Flott,CB,Active,,,,
+2026-12-02T21:24:10+00:00,2026-12-02T21:19Z,10,Tennessee Titans,TEN,4240920,Dan Moore Jr.,OT,Questionable,QUESTIONABLE,Biceps,2026-12-06,questionable
+2026-12-02T21:24:10+00:00,2026-12-02T21:20Z,10,Tennessee Titans,TEN,3120464,John Franklin-Myers,DE,Questionable,QUESTIONABLE,Back,2026-12-06,questionable
