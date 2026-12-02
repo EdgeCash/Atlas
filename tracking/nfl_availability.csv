@@ -12722,6 +12722,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-02T03:38:34+00:00,2026-12-02T03:22Z,19,New York Giants,NYG,4371961,Micah McFadden,LB,Active,,,,McFadden totaled 11 tackles (three solo) Sunday in a 34-30 win over the Colts.
 2026-12-02T03:53:38+00:00,2026-12-02T03:23Z,26,Seattle Seahawks,SEA,4362851,Ernest Jones IV,LB,Active,,,,Jones finished Sunday's 20-17 loss to the 49ers with 10 tackles (five solo) and three pass defenses.
 2026-12-02T03:53:38+00:00,2026-12-02T03:31Z,19,New York Giants,NYG,4373809,Jevon Holland,S,Active,,,,Holland registered five tackles (three solo) and an interception in Sunday's 34-30 victory over Indianapolis.
+2026-12-02T22:23:44+00:00,2026-12-02T03:31Z,19,New York Giants,NYG,4373809,Jevon Holland,S,Questionable,QUESTIONABLE,Groin,2026-12-06,Holland registered five tackles (three solo) and an interception in Sunday's 34-30 victory over Indianapolis.
 2026-12-02T03:53:38+00:00,2026-12-02T03:32Z,11,Indianapolis Colts,IND,5088571,Bryce Boettcher,LB,Active,,,,Boettcher recorded 10 tackles (three solo) during the Colts' 34-30 loss to the Giants on Sunday.
 2026-12-02T03:53:38+00:00,2026-12-02T03:38Z,13,Las Vegas Raiders,LV,4426340,Nakobe Dean,LB,Active,,,,Dean finished Sunday's 16-13 win over the Browns with 10 tackles (five solo) and a pass defense.
 2026-12-02T03:53:38+00:00,2026-12-02T03:39Z,4,Cincinnati Bengals,CIN,4247726,Bryan Cook,S,Active,,,,"Cook finished Sunday's 19-9 win over New Orleans with five tackles (three solo) and two defensed passes, including an interception."
@@ -12820,7 +12821,55 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-02T21:24:10+00:00,2026-12-02T21:16Z,30,Jacksonville Jaguars,JAX,4244049,Quintin Morris,TE,Questionable,QUESTIONABLE,Ankle,2026-12-06,questionable
 2026-12-02T21:24:10+00:00,2026-12-02T21:17Z,3,Chicago Bears,CHI,4426386,Roschon Johnson,RB,Active,,,,
 2026-12-02T21:24:10+00:00,2026-12-02T21:18Z,19,New York Giants,NYG,4595348,Malik Nabers,WR,Questionable,QUESTIONABLE,Heel,2026-12-06,questionable
+2026-12-02T22:23:44+00:00,2026-12-02T21:19Z,19,New York Giants,NYG,4696981,Cam Skattebo,RB,Questionable,QUESTIONABLE,Right Calf,2026-12-06,"Skattebo (calf) did not participate in Wednesday's practice, Dan Salomone of the Giants' official site reports."
 2026-12-02T21:24:10+00:00,2026-12-02T21:19Z,10,Tennessee Titans,TEN,4871023,Carnell Tate,WR,Questionable,QUESTIONABLE,Shoulder,2026-12-06,questionable
 2026-12-02T21:24:10+00:00,2026-12-02T21:19Z,10,Tennessee Titans,TEN,4429607,Cor'Dale Flott,CB,Active,,,,
 2026-12-02T21:24:10+00:00,2026-12-02T21:19Z,10,Tennessee Titans,TEN,4240920,Dan Moore Jr.,OT,Questionable,QUESTIONABLE,Biceps,2026-12-06,questionable
 2026-12-02T21:24:10+00:00,2026-12-02T21:20Z,10,Tennessee Titans,TEN,3120464,John Franklin-Myers,DE,Questionable,QUESTIONABLE,Back,2026-12-06,questionable
+2026-12-02T22:23:44+00:00,2026-12-02T21:20Z,28,Washington Commanders,WSH,4262199,Sam Cosmi,G,Questionable,QUESTIONABLE,Knee,2026-12-06,questionable
+2026-12-02T22:23:44+00:00,2026-12-02T21:21Z,19,New York Giants,NYG,4595348,Malik Nabers,WR,Questionable,QUESTIONABLE,Heel,2026-12-06,"Nabers (heel) didn't practice Wednesday, Dan Salomone of the Giants' team site reports."
+2026-12-02T22:23:44+00:00,2026-12-02T21:22Z,28,Washington Commanders,WSH,4361422,Odafe Oweh,LB,Questionable,QUESTIONABLE,Hip,2026-12-06,questionable
+2026-12-02T22:23:44+00:00,2026-12-02T21:23Z,28,Washington Commanders,WSH,3042702,Andrew Wylie,G,Questionable,QUESTIONABLE,Hip,2026-12-06,questionable
+2026-12-02T22:23:44+00:00,2026-12-02T21:23Z,28,Washington Commanders,WSH,2576736,Lucas Patrick,G,Questionable,QUESTIONABLE,Back,2026-12-06,questionable
+2026-12-02T22:23:44+00:00,2026-12-02T21:25Z,5,Cleveland Browns,CLE,4870653,KC Concepcion,WR,Questionable,QUESTIONABLE,Hamstring,2026-12-06,"Concepcion (hamstring) was listed as a limited participant in practice Wednesday, Scott Petrak of the Elyria Chronicle-Telegram reports."
+2026-12-02T22:23:44+00:00,2026-12-02T21:27Z,10,Tennessee Titans,TEN,4871023,Carnell Tate,WR,Questionable,QUESTIONABLE,Shoulder,2026-12-06,Tate (shoulder/neck) was listed as a limited participant in Wednesday's practice.
+2026-12-02T22:23:44+00:00,2026-12-02T21:27Z,28,Washington Commanders,WSH,4361577,Dyami Brown,WR,Injured Reserve,IR-R,Calf,2026-12-06,Brown (calf) was a full participant in Wednesday's practice.
+2026-12-02T22:23:44+00:00,2026-12-02T21:28Z,4,Cincinnati Bengals,CIN,3915511,Joe Burrow,QB,Questionable,QUESTIONABLE,Ankle,2026-12-06,"Burrow (ankle) was listed as a limited participant on Wednesday's practice report, Ben Baby of ESPN.com reports."
+2026-12-02T22:23:44+00:00,2026-12-02T21:29Z,4,Cincinnati Bengals,CIN,3116748,B.J. Hill,DT,Questionable,QUESTIONABLE,Ankle,2026-12-06,questionable
+2026-12-02T22:23:44+00:00,2026-12-02T21:29Z,4,Cincinnati Bengals,CIN,3125082,Dalton Risner,G,Active,,,,
+2026-12-02T22:23:44+00:00,2026-12-02T21:30Z,19,New York Giants,NYG,4725996,Abdul Carter,LB,Questionable,QUESTIONABLE,Neck,2026-12-06,questionable
+2026-12-02T22:23:44+00:00,2026-12-02T21:30Z,19,New York Giants,NYG,16837,Shelby Harris,DT,Active,,,,
+2026-12-02T22:23:44+00:00,2026-12-02T21:30Z,19,New York Giants,NYG,4334405,Tavierre Thomas,S,Questionable,QUESTIONABLE,Hamstring,2026-12-06,questionable
+2026-12-02T22:23:44+00:00,2026-12-02T21:32Z,5,Cleveland Browns,CLE,4873232,Mason Graham,DT,Questionable,QUESTIONABLE,Shoulder,2026-12-06,questionable
+2026-12-02T22:23:44+00:00,2026-12-02T21:32Z,19,New York Giants,NYG,2977670,DJ Reader,DT,Questionable,QUESTIONABLE,Knee,2026-12-06,questionable
+2026-12-02T22:23:44+00:00,2026-12-02T21:32Z,28,Washington Commanders,WSH,3068267,Austin Ekeler,RB,Questionable,QUESTIONABLE,Knee,2026-12-06,Ekeler was a limited participant in Wednesday's practice due to knee and ankle injuries.
+2026-12-02T22:23:44+00:00,2026-12-02T21:33Z,5,Cleveland Browns,CLE,4597310,Austin Barber,OT,Questionable,QUESTIONABLE,Knee,2026-12-06,questionable
+2026-12-02T22:23:44+00:00,2026-12-02T21:33Z,5,Cleveland Browns,CLE,4242208,Grant Delpit,S,Questionable,QUESTIONABLE,Quadriceps,2026-12-06,questionable
+2026-12-02T22:23:44+00:00,2026-12-02T21:34Z,5,Cleveland Browns,CLE,3115485,Elgton Jenkins,C,Questionable,QUESTIONABLE,Knee,2026-12-06,questionable
+2026-12-02T22:23:44+00:00,2026-12-02T21:36Z,28,Washington Commanders,WSH,4567156,Treylon Burks,WR,Questionable,QUESTIONABLE,Hip,2026-12-06,Burks (hip) was a limited participant in Wednesday's practice.
+2026-12-02T22:23:44+00:00,2026-12-02T21:37Z,18,New Orleans Saints,NO,4360689,Tyler Shough,QB,Out,OUT,Right Shoulder - AC Joint Sprain,2027-12-27,"Saints coach Kellen Moore said Wednesday that Shough (shoulder) is uncertain to return this season but won't be placed on injured reserve for now, Nick Underhil"
+2026-12-02T22:23:44+00:00,2026-12-02T21:41Z,1,Atlanta Falcons,ATL,3050916,Mike Ford Jr.,CB,Active,,,,
+2026-12-02T22:23:44+00:00,2026-12-02T21:41Z,1,Atlanta Falcons,ATL,4870612,Zachariah Branch,WR,Active,,,,Branch (hamstring) was a full participant in Wednesday's practice.
+2026-12-02T22:23:44+00:00,2026-12-02T21:43Z,1,Atlanta Falcons,ATL,4361409,Jahan Dotson,WR,Questionable,QUESTIONABLE,Hamstring,2026-12-06,Dotson (hamstring) did not practice Wednesday.
+2026-12-02T22:23:44+00:00,2026-12-02T21:46Z,19,New York Giants,NYG,4428328,Deonte Banks,CB,Questionable,QUESTIONABLE,Hamstring,2026-12-06,questionable
+2026-12-02T22:23:44+00:00,2026-12-02T21:48Z,18,New Orleans Saints,NO,3917660,David Edwards,G,Questionable,QUESTIONABLE,Hamstring,2026-12-06,questionable
+2026-12-02T22:23:44+00:00,2026-12-02T21:48Z,18,New Orleans Saints,NO,4036131,Noah Fant,TE,Questionable,QUESTIONABLE,Calf,2026-12-06,questionable
+2026-12-02T22:23:44+00:00,2026-12-02T21:51Z,9,Green Bay Packers,GB,14931,Kevin Zeitler,G,Questionable,QUESTIONABLE,Back,2026-12-06,questionable
+2026-12-02T22:23:44+00:00,2026-12-02T21:51Z,9,Green Bay Packers,GB,4686906,Lukas Van Ness,DE,Questionable,QUESTIONABLE,Toe,2026-12-06,questionable
+2026-12-02T22:23:44+00:00,2026-12-02T21:52Z,9,Green Bay Packers,GB,4683643,Barryn Sorrell,DE,Active,,,,
+2026-12-02T22:23:44+00:00,2026-12-02T21:52Z,9,Green Bay Packers,GB,4820574,Chris McClellan,DT,Questionable,QUESTIONABLE,Ankle,2026-12-06,questionable
+2026-12-02T22:23:44+00:00,2026-12-02T21:52Z,9,Green Bay Packers,GB,4361423,Micah Parsons,DE,Questionable,QUESTIONABLE,Knee,2026-12-06,questionable
+2026-12-02T22:23:44+00:00,2026-12-02T21:53Z,9,Green Bay Packers,GB,4248528,Christian Watson,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-06,"Watson was a limited participant in Wednesday's practice due to a concussion and a rib injury, Matt Schneidman of The Athletic reports."
+2026-12-02T22:23:44+00:00,2026-12-02T21:55Z,9,Green Bay Packers,GB,4047365,Josh Jacobs,RB,Questionable,QUESTIONABLE,Right Finger Surgery,2026-12-06,"Jacobs (finger) was listed as a limited participant in Wednesday's practice, Matt Schneidman of The Athletic reports."
+2026-12-02T22:23:44+00:00,2026-12-02T21:55Z,18,New Orleans Saints,NO,4426339,Spencer Rattler,QB,Active,,,,Rattler will start at quarterback in Sunday's game against the Packers.
+2026-12-02T22:23:44+00:00,2026-12-02T21:56Z,7,Denver Broncos,DEN,4568490,RJ Harvey,RB,Injured Reserve,IR-R,Knee,2026-12-06,"Harvey (knee) returned to practice Wednesday, Parker Gabriel of The Denver Post reports."
+2026-12-02T22:23:44+00:00,2026-12-02T21:58Z,5,Cleveland Browns,CLE,4241463,Jerry Jeudy,WR,Questionable,QUESTIONABLE,Hip,2026-12-06,"Jeudy (hip) was limited in Wednesday's practice, Daniel Oyefusi of ESPN.com reports."
+2026-12-02T22:23:44+00:00,2026-12-02T22:01Z,9,Green Bay Packers,GB,4701936,Matthew Golden,WR,Questionable,QUESTIONABLE,Ankle,2026-12-06,"Golden (ankle) was listed as a limited participant on Wednesday's injury report, Matt Schneidman of The Athletic reports."
+2026-12-02T22:23:44+00:00,2026-12-02T22:06Z,17,New England Patriots,NE,4372030,Christian Barmore,DT,Questionable,QUESTIONABLE,Knee,2026-12-06,questionable
+2026-12-02T22:23:44+00:00,2026-12-02T22:07Z,17,New England Patriots,NE,4245273,Christian Elliss,LB,Questionable,QUESTIONABLE,Forearm,2026-12-06,questionable
+2026-12-02T22:23:44+00:00,2026-12-02T22:07Z,17,New England Patriots,NE,4685298,Will Campbell,OT,Questionable,QUESTIONABLE,Ankle,2026-12-06,questionable
+2026-12-02T22:23:44+00:00,2026-12-02T22:09Z,17,New England Patriots,NE,4259646,Alijah Vera-Tucker,G,Questionable,QUESTIONABLE,Hamstring,2026-12-06,questionable
+2026-12-02T22:23:44+00:00,2026-12-02T22:09Z,17,New England Patriots,NE,16771,Morgan Moses,OT,Questionable,QUESTIONABLE,Foot,2026-12-06,questionable
+2026-12-02T22:23:44+00:00,2026-12-02T22:09Z,17,New England Patriots,NE,4039505,Reggie Gilliam,FB,Questionable,QUESTIONABLE,Knee,2026-12-06,questionable
+2026-12-02T22:23:44+00:00,2026-12-02T22:10Z,17,New England Patriots,NE,4428394,Walter Rouse,OL,Active,,,,
+2026-12-02T22:23:44+00:00,2026-12-02T22:11Z,2,Buffalo Bills,BUF,4684527,T.J. Sanders,DT,Questionable,QUESTIONABLE,Shoulder,2026-12-06,questionable
