@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-02T12:24:45.989644+00:00",
+      "detail": "market in 26s",
+      "mode": "ordinary",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-02T12:24:45.841938+00:00",
+      "detail": "10 cards, 14 NFL cards, 54 NHL cards, 20 teams, 28 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-02T11:24:42.117369+00:00",
       "detail": "market in 18s",
       "mode": "ordinary",
@@ -1280,23 +1293,11 @@
       "detail": "5 cards, 15 NFL cards, 56 NHL cards, 10 teams, 28 NFL teams",
       "name": "build",
       "ok": true
-    },
-    {
-      "at": "2026-11-30T09:13:58.910266+00:00",
-      "detail": "5 cards, 15 NFL cards, 56 NHL cards, 10 teams, 28 NFL teams",
-      "name": "build",
-      "ok": true
-    },
-    {
-      "at": "2026-11-30T09:13:58.908534+00:00",
-      "detail": "10 files",
-      "name": "social",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-02T11:24:41.910194+00:00",
+      "at": "2026-12-02T12:24:45.841938+00:00",
       "detail": "10 cards, 14 NFL cards, 54 NHL cards, 20 teams, 28 NFL teams",
       "name": "build",
       "ok": true
@@ -1308,8 +1309,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-02T11:24:42.117369+00:00",
-      "detail": "market in 18s",
+      "at": "2026-12-02T12:24:45.989644+00:00",
+      "detail": "market in 26s",
       "mode": "ordinary",
       "name": "poll",
       "ok": true
@@ -1323,7 +1324,7 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-02T11:24:41.910194+00:00",
+      "at": "2026-12-02T12:24:45.841938+00:00",
       "detail": "10 cards, 14 NFL cards, 54 NHL cards, 20 teams, 28 NFL teams",
       "name": "build",
       "ok": true
@@ -1335,8 +1336,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-02T11:24:42.117369+00:00",
-      "detail": "market in 18s",
+      "at": "2026-12-02T12:24:45.989644+00:00",
+      "detail": "market in 26s",
       "mode": "ordinary",
       "name": "poll",
       "ok": true
