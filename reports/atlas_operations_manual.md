@@ -1,6 +1,6 @@
 # Atlas Operations Manual
 
-*Generated 2026-12-03 19:23 UTC by `python -m atlas.live check`. Atlas research is
+*Generated 2026-12-03 20:23 UTC by `python -m atlas.live check`. Atlas research is
 complete; this document is about keeping the live tracker alive and honest for
 two seasons.*
 
@@ -17,11 +17,11 @@ two seasons.*
 |---|---|
 | Signals recorded | 1,104 |
 | Grades recorded | 1,084 |
-| Line snapshots | 25,767 |
-| Tracker runs logged | 2,775 |
+| Line snapshots | 25,783 |
+| Tracker runs logged | 2,776 |
 | Blocking data-quality exceptions | 0 |
 | Monitor alerts firing | 3 |
-| Replays clean | 8 of 9 |
+| Replays clean | 9 of 9 |
 
 ---
 
@@ -100,25 +100,25 @@ trace(Store.open(), "<signal_id>")   # signal, grade, full line history, run
 
 | Table | Rows | Columns | Primary key |
 |---|---|---|---|
-| runs | 2,775 | 14 | run_id |
+| runs | 2,776 | 14 | run_id |
 | numbers | 3,456 | 8 | game_id, market, model_version, refreshed_at |
 | projections | 12,977 | 49 | sport, game_id, model_version |
 | nhl_projections | 429 | 42 | game_id, model_version |
 | calibration | 50,181 | 10 | sport, game_id, market |
 | card_grades | 693 | 17 | sport, game_id |
 | other_models | 1,790 | 9 | sport, game_id, model |
-| polymarket_quotes | 214,228 | 26 | token_id, captured_at |
-| polymarket_props | 53,350 | 29 | token_id, captured_at |
+| polymarket_quotes | 214,326 | 26 | token_id, captured_at |
+| polymarket_props | 54,150 | 29 | token_id, captured_at |
 | nba_availability | 2,684 | 13 | player_id, reported_at, status |
-| nfl_availability | 13,023 | 13 | player_id, reported_at, status |
-| nhl_availability | 1,184 | 13 | player_id, reported_at, status |
+| nfl_availability | 13,031 | 13 | player_id, reported_at, status |
+| nhl_availability | 1,187 | 13 | player_id, reported_at, status |
 | favorites | 4,339 | 30 | token_id, threshold |
 | finish | 0 | 28 | token_id |
 | metals | 267 | 28 | market_slug, side, threshold |
 | prop_record | 82,125 | 13 | token_id |
 | availability | 4,164 | 13 | conference, report_id, team, player |
 | games | 1,483 | 17 | game_id |
-| snapshots | 25,767 | 11 | game_id, book, market, captured_at |
+| snapshots | 25,783 | 11 | game_id, book, market, captured_at |
 | signals | 1,104 | 17 | signal_id |
 | grades | 1,084 | 14 | signal_id |
 | market_shape | 486 | 5 | sport, market, point |
