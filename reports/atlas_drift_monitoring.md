@@ -1,6 +1,6 @@
 # Atlas Drift Monitoring
 
-*Generated 2026-12-03 08:53 UTC by `python -m atlas.live check`. Every alarm compares
+*Generated 2026-12-03 09:13 UTC by `python -m atlas.live check`. Every alarm compares
 the most recent week of the record against its own history.*
 
 ---
@@ -14,7 +14,7 @@ worse problem than the drift it was watching for.
 | Alarm | Severity | Observed | Threshold | Detail |
 |---|---|---|---|---|
 | signal volume | alarm | -0.8551 | 0.5 | week 14: 20 signals against 138 the week before (-86%) |
-| silence | ok | 1.9843 | 7 | last signal 2.0 days ago (2026-12-01) |
+| silence | ok | 1.9981 | 7 | last signal 2.0 days ago (2026-12-01) |
 | single book | alarm | 1.0000 | 1 | 100% of signals from book 'DraftKings' (1 distinct) |
 | single market | ok | 0.5000 | 1 | 50% of signals from market 'margin' (2 distinct) |
 | model output (margin) | ok | n/a | 3 | 10 recent / 542 prior rows; too few to compare |
@@ -22,7 +22,7 @@ worse problem than the drift it was watching for.
 | disagreement shape (margin) | ok | n/a | 0.01 | 10 recent / 542 prior rows; too few to compare |
 | disagreement shape (total) | ok | n/a | 0.01 | 10 recent / 542 prior rows; too few to compare |
 | primary rate | ok | n/a | 0.5 | 20 recent / 1084 prior rows; too few to compare |
-| college state | alarm | -828.0000 | 1 | the latest refresh (Wed 09:09 UTC) has assimilated no game since the refresh before Saturday (Sat 09:09 UTC): the season file is not refreshing |
+| college state | alarm | -828.0000 | 1 | the latest refresh (Thu 09:10 UTC) has assimilated no game since the refresh before Saturday (Sat 09:09 UTC): the season file is not refreshing |
 
 ---
 
@@ -62,12 +62,12 @@ newest week never finds.
 
 | Period | Scope | Rows | Matched | Mismatched | Missing | Clean | Detail |
 |---|---|---|---|---|---|---|---|
-| 2026-w04 | signals | 116 | 116 | 0 | 0 | yes | exact match |
-| 2026-w04 | grades | 116 | 116 | 0 | 0 | yes | exact match |
-| 2026-w04 | statistics | 12 | 12 | 0 | 0 | yes | recomputed from the replayed grades |
-| 2026-w10 | signals | 124 | 124 | 0 | 0 | yes | exact match |
-| 2026-w10 | grades | 124 | 124 | 0 | 0 | yes | exact match |
-| 2026-w10 | statistics | 16 | 16 | 0 | 0 | yes | recomputed from the replayed grades |
+| 2026-w05 | signals | 112 | 112 | 0 | 0 | yes | exact match |
+| 2026-w05 | grades | 112 | 112 | 0 | 0 | yes | exact match |
+| 2026-w05 | statistics | 12 | 12 | 0 | 0 | yes | recomputed from the replayed grades |
+| 2026-w06 | signals | 116 | 116 | 0 | 0 | yes | exact match |
+| 2026-w06 | grades | 116 | 116 | 0 | 0 | yes | exact match |
+| 2026-w06 | statistics | 16 | 16 | 0 | 0 | yes | recomputed from the replayed grades |
 | 2026-w11 | signals | 134 | 133 | 0 | 1 | no | exact match |
 | 2026-w11 | grades | 134 | 134 | 0 | 0 | yes | exact match |
 | 2026-w11 | statistics | 16 | 16 | 0 | 0 | yes | recomputed from the replayed grades |
