@@ -13104,6 +13104,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-03T22:09:18+00:00,2026-12-03T21:50Z,25,San Francisco 49ers,SF,3126486,Deebo Samuel Sr.,WR,Questionable,QUESTIONABLE,Shoulder Soreness,2026-12-06,"Samuel (shoulder) was out for Thursday's practice, Matt Barrows of The Athletic reports."
 2026-12-03T22:09:18+00:00,2026-12-03T21:52Z,25,San Francisco 49ers,SF,3916903,Dre Greenlaw,LB,Questionable,QUESTIONABLE,Neck,2026-12-06,questionable
 2026-12-03T22:09:18+00:00,2026-12-03T21:53Z,16,Minnesota Vikings,MIN,4360277,Jalen Redmond,DT,Active,,,,
+2026-12-03T22:39:02+00:00,2026-12-03T21:54Z,9,Green Bay Packers,GB,4248528,Christian Watson,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-06,"Watson (concussion/rib) was listed as a limited participant in Thursday's practice, Matt Schneidman of The Athletic reports."
 2026-12-03T22:09:18+00:00,2026-12-03T21:55Z,28,Washington Commanders,WSH,4426948,Luke McCaffrey,WR,Questionable,QUESTIONABLE,Neck Stinger,2026-12-06,McCaffrey (neck) did not participate in practice Thursday.
 2026-12-03T22:23:59+00:00,2026-12-03T21:57Z,16,Minnesota Vikings,MIN,4429205,Jordan Addison,WR,Questionable,QUESTIONABLE,Thumb Surgery,2026-12-06,Addison (thumb) was listed as a limited participant in Thursday's practice.
 2026-12-03T22:23:59+00:00,2026-12-03T22:00Z,6,Dallas Cowboys,DAL,4870960,LT Overton,DT,Questionable,QUESTIONABLE,Shoulder,2026-12-07,questionable
@@ -13114,7 +13115,12 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-03T22:23:59+00:00,2026-12-03T22:06Z,6,Dallas Cowboys,DAL,4242355,Jake Ferguson,TE,Questionable,QUESTIONABLE,Knee,2026-12-07,"Ferguson (knee/ankle) was a non-participant in Thursday's practice, Jon Machota of The Athletic reports."
 2026-12-03T22:23:59+00:00,2026-12-03T22:08Z,18,New Orleans Saints,NO,4429568,Martin Emerson Jr.,CB,Questionable,QUESTIONABLE,Shin,2026-12-06,questionable
 2026-12-03T22:23:59+00:00,2026-12-03T22:13Z,24,Los Angeles Chargers,LAC,4038941,Justin Herbert,QB,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-06,Herbert (concussion) was listed as a full participant in Thursday's practice.
+2026-12-03T22:39:02+00:00,2026-12-03T22:13Z,18,New Orleans Saints,NO,3929645,Juwan Johnson,TE,Questionable,QUESTIONABLE,Hamstring,2026-12-06,"Johnson (hamstring/wrist) was a limited participant in Thursday's practice, Katherine Terrell of ESPN.com reports."
+2026-12-03T22:39:02+00:00,2026-12-03T22:14Z,18,New Orleans Saints,NO,4036131,Noah Fant,TE,Questionable,QUESTIONABLE,Calf,2026-12-06,"Fant (calf) was a limited participant in Thursday's practice, Katherine Terrell of ESPN.com reports."
 2026-12-03T22:23:59+00:00,2026-12-03T22:16Z,9,Green Bay Packers,GB,4688930,Javon Bullard,S,Questionable,QUESTIONABLE,Neck,2026-12-06,questionable
 2026-12-03T22:23:59+00:00,2026-12-03T22:16Z,17,New England Patriots,NE,4599198,Jared Wilson,C,Questionable,QUESTIONABLE,Elbow,2026-12-06,questionable
 2026-12-03T22:23:59+00:00,2026-12-03T22:18Z,9,Green Bay Packers,GB,3054212,Jonnu Smith,TE,Questionable,QUESTIONABLE,,2026-12-06,questionable
 2026-12-03T22:23:59+00:00,2026-12-03T22:18Z,9,Green Bay Packers,GB,4259493,Keisean Nixon,CB,Questionable,QUESTIONABLE,Foot,2026-12-06,questionable
+2026-12-03T22:39:02+00:00,2026-12-03T22:20Z,34,Houston Texans,HOU,4685724,Will Anderson Jr.,DE,Active,,,,Anderson was a full participant in practice Thursday.
+2026-12-03T22:39:02+00:00,2026-12-03T22:27Z,8,Detroit Lions,DET,4685461,Derrick Moore,DE,Questionable,QUESTIONABLE,Ankle,2026-12-06,Moore (ankle) did not participate in practice Thursday.
+2026-12-03T22:39:02+00:00,2026-12-03T22:28Z,9,Green Bay Packers,GB,4047365,Josh Jacobs,RB,Questionable,QUESTIONABLE,Right Finger Surgery,2026-12-06,Jacobs (finger) was a limited participant in Thursday's practice.
