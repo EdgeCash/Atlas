@@ -13124,6 +13124,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-03T22:23:59+00:00,2026-12-03T22:13Z,24,Los Angeles Chargers,LAC,4038941,Justin Herbert,QB,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-06,Herbert (concussion) was listed as a full participant in Thursday's practice.
 2026-12-03T22:39:02+00:00,2026-12-03T22:13Z,18,New Orleans Saints,NO,3929645,Juwan Johnson,TE,Questionable,QUESTIONABLE,Hamstring,2026-12-06,"Johnson (hamstring/wrist) was a limited participant in Thursday's practice, Katherine Terrell of ESPN.com reports."
 2026-12-03T22:39:02+00:00,2026-12-03T22:14Z,18,New Orleans Saints,NO,4036131,Noah Fant,TE,Questionable,QUESTIONABLE,Calf,2026-12-06,"Fant (calf) was a limited participant in Thursday's practice, Katherine Terrell of ESPN.com reports."
+2026-12-04T21:09:03+00:00,2026-12-03T22:14Z,18,New Orleans Saints,NO,4036131,Noah Fant,TE,Active,,,,"Fant (calf) was a limited participant in Thursday's practice, Katherine Terrell of ESPN.com reports."
 2026-12-03T22:23:59+00:00,2026-12-03T22:16Z,9,Green Bay Packers,GB,4688930,Javon Bullard,S,Questionable,QUESTIONABLE,Neck,2026-12-06,questionable
 2026-12-03T22:23:59+00:00,2026-12-03T22:16Z,17,New England Patriots,NE,4599198,Jared Wilson,C,Questionable,QUESTIONABLE,Elbow,2026-12-06,questionable
 2026-12-03T22:23:59+00:00,2026-12-03T22:18Z,9,Green Bay Packers,GB,3054212,Jonnu Smith,TE,Questionable,QUESTIONABLE,,2026-12-06,questionable
@@ -13175,9 +13176,11 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-04T00:38:40+00:00,2026-12-04T00:20Z,12,Kansas City Chiefs,KC,4373280,Joshua Ezeudu,G,Out,INACTIVE,Foot,2026-12-13,Ezeudu (foot) is officially listed as inactive for Thursday's game against the Rams.
 2026-12-04T00:23:52+00:00,2026-12-04T00:20Z,24,Los Angeles Chargers,LAC,3123076,David Njoku,TE,Questionable,QUESTIONABLE,Shoulder,2026-12-06,"Njoku (shoulder) was a limited participant at the Chargers' practice Thursday, Omar Navarro of the team's official website reports."
 2026-12-04T00:38:40+00:00,2026-12-04T00:25Z,17,New England Patriots,NE,2991662,Mack Hollins,WR,Questionable,QUESTIONABLE,Left Ankle,2026-12-06,Hollins (ankle) was a limited participant at the Patriots' practice Thursday.
+2026-12-04T21:09:03+00:00,2026-12-04T00:25Z,17,New England Patriots,NE,2991662,Mack Hollins,WR,Active,,,,Hollins (ankle) was a limited participant at the Patriots' practice Thursday.
 2026-12-04T00:53:45+00:00,2026-12-04T00:26Z,15,Miami Dolphins,MIA,4367209,Greg Dulcich,TE,Questionable,QUESTIONABLE,Knee,2026-12-06,"Dulcich (knee) was a limited participant at practice Thursday, David Furones of the South Florida Sun Sentinel reports."
 2026-12-04T00:53:45+00:00,2026-12-04T00:28Z,24,Los Angeles Chargers,LAC,4596334,Keaton Mitchell,RB,Questionable,QUESTIONABLE,Knee,2026-12-06,"Mitchell (knee) was a limited practice participant Thursday, Omar Navarro of the Chargers' official site reports."
 2026-12-04T00:38:40+00:00,2026-12-04T00:29Z,5,Cleveland Browns,CLE,4241463,Jerry Jeudy,WR,Questionable,QUESTIONABLE,Hip,2026-12-06,Jeudy (hip) was a limited participant at the Browns' practice Thursday.
+2026-12-04T21:09:03+00:00,2026-12-04T00:29Z,5,Cleveland Browns,CLE,4241463,Jerry Jeudy,WR,Active,,,,Jeudy (hip) was a limited participant at the Browns' practice Thursday.
 2026-12-04T00:38:40+00:00,2026-12-04T00:31Z,26,Seattle Seahawks,SEA,2977187,Cooper Kupp,WR,Questionable,QUESTIONABLE,Hip,2026-12-07,"Kupp (hip) was a limited participant at practice Thursday, John Boyle of the Seahawks' official site reports."
 2026-12-04T00:53:45+00:00,2026-12-04T00:33Z,6,Dallas Cowboys,DAL,4710067,Malachi Lawrence,LB,Injured Reserve,IR-R,Ankle,2026-12-07,"Lawrence (ankle) was a limited participant at the Cowboys' practice Thursday, Jon Machota of The Athletic reports."
 2026-12-04T01:08:55+00:00,2026-12-04T00:37Z,6,Dallas Cowboys,DAL,4426485,Jonathan Mingo,WR,Questionable,QUESTIONABLE,Ankle,2026-12-07,"Mingo (ankle) did not participate at the Cowboys' practice Thursday, Jon Machota of The Athletic reports."
@@ -13285,3 +13288,35 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-04T20:08:51+00:00,2026-12-04T19:38Z,26,Seattle Seahawks,SEA,3924327,Drew Lock,QB,Injured Reserve,IR,Right Elbow Tendinitis,2027-02-15,"Lock is scheduled to have season-ending surgery on his right throwing elbow next week, Adam Schefter of ESPN reports."
 2026-12-04T20:08:51+00:00,2026-12-04T19:49Z,25,San Francisco 49ers,SF,4361741,Brock Purdy,QB,Questionable,QUESTIONABLE,Ankle Sprain,2026-12-06,"Purdy (ankle) participated in Friday's practice, Cam Inman of The San Jose Mercury News reports."
 2026-12-04T20:08:51+00:00,2026-12-04T19:50Z,2,Buffalo Bills,BUF,4379399,James Cook III,RB,Active,,,,Cook (illness) was a full participant at Friday's practice and doesn't have an injury designation for Sunday's game against the Patriots.
+2026-12-04T21:09:03+00:00,2026-12-04T19:59Z,25,San Francisco 49ers,SF,16737,Mike Evans,WR,Questionable,QUESTIONABLE,Achilles Tendinitis,2026-12-06,"Evans (Achilles) practiced Friday, Cam Inman of The San Jose Mercury News reports."
+2026-12-04T21:09:03+00:00,2026-12-04T20:04Z,17,New England Patriots,NE,4368113,Charles Woods,CB,Questionable,QUESTIONABLE,Ankle,2026-12-06,questionable
+2026-12-04T21:09:03+00:00,2026-12-04T20:05Z,3,Chicago Bears,CHI,4242402,Elijah Hicks,S,Active,,,,
+2026-12-04T21:09:03+00:00,2026-12-04T20:05Z,4,Cincinnati Bengals,CIN,3915511,Joe Burrow,QB,Questionable,QUESTIONABLE,Ankle,2026-12-06,Burrow (ankle) is listed as questionable for Sunday's game against the Browns.
+2026-12-04T21:09:03+00:00,2026-12-04T20:05Z,17,New England Patriots,NE,16771,Morgan Moses,OT,Active,,,,
+2026-12-04T21:09:03+00:00,2026-12-04T20:05Z,17,New England Patriots,NE,4039505,Reggie Gilliam,FB,Active,,,,
+2026-12-04T21:09:03+00:00,2026-12-04T20:08Z,4,Cincinnati Bengals,CIN,3116748,B.J. Hill,DT,Active,,,,
+2026-12-04T21:09:03+00:00,2026-12-04T20:08Z,27,Tampa Bay Buccaneers,TB,4034790,Antoine Winfield Jr.,S,Out,OUT,Ankle,2026-12-13,out
+2026-12-04T21:09:03+00:00,2026-12-04T20:09Z,4,Cincinnati Bengals,CIN,4427729,Demetrius Knight Jr.,LB,Questionable,QUESTIONABLE,Knee,2026-12-06,questionable
+2026-12-04T21:09:03+00:00,2026-12-04T20:10Z,4,Cincinnati Bengals,CIN,4239993,Tee Higgins,WR,Questionable,QUESTIONABLE,Hamstring,2026-12-06,Higgins (hamstring) is listed as questionable for Sunday's game against the Browns after upgrading to full practice participation Friday.
+2026-12-04T21:09:03+00:00,2026-12-04T20:12Z,18,New Orleans Saints,NO,3917660,David Edwards,G,Active,,,,
+2026-12-04T21:09:03+00:00,2026-12-04T20:12Z,18,New Orleans Saints,NO,4606711,Taliese Fuaga,OT,Active,,,,
+2026-12-04T21:09:03+00:00,2026-12-04T20:13Z,18,New Orleans Saints,NO,4430379,Asim Richards,OT,Active,,,,
+2026-12-04T21:09:03+00:00,2026-12-04T20:14Z,23,Pittsburgh Steelers,PIT,4047650,DK Metcalf,WR,Active,,,,Metcalf (groin) does not have an injury designation for Sunday's game against the Texans.
+2026-12-04T21:09:03+00:00,2026-12-04T20:17Z,23,Pittsburgh Steelers,PIT,4567979,Brandin Echols,CB,Out,OUT,Quadriceps,2026-12-13,out
+2026-12-04T21:09:03+00:00,2026-12-04T20:17Z,23,Pittsburgh Steelers,PIT,4431590,Jack Sawyer,LB,Out,OUT,Knee,2026-12-13,out
+2026-12-04T21:09:03+00:00,2026-12-04T20:19Z,5,Cleveland Browns,CLE,4870653,KC Concepcion,WR,Active,,,,"Concepcion (hamstring) doesn't carry an injury designation for Sunday's game against the Bengals, Charlie Goldsmith of Charlie's Chalkboard reports."
+2026-12-04T21:09:03+00:00,2026-12-04T20:19Z,18,New Orleans Saints,NO,3929645,Juwan Johnson,TE,Active,,,,Johnson (hamstring/wrist) doesn't have a designation for Sunday's game against the Packers.
+2026-12-04T21:09:03+00:00,2026-12-04T20:33Z,10,Tennessee Titans,TEN,4883647,Elic Ayomanor,WR,Active,,,,Ayomanor may take on a larger role after teammate Chimere Dike (shoulder) was placed on injured reserve Friday.
+2026-12-04T21:09:03+00:00,2026-12-04T20:35Z,8,Detroit Lions,DET,4566092,Ennis Rakestraw Jr.,CB,Out,OUT,Shoulder,2026-12-13,out
+2026-12-04T21:09:03+00:00,2026-12-04T20:35Z,8,Detroit Lions,DET,4241411,Malcolm Rodriguez,LB,Out,OUT,Ankle,2026-12-13,out
+2026-12-04T21:09:03+00:00,2026-12-04T20:38Z,27,Tampa Bay Buccaneers,TB,4430834,Jalen McMillan,WR,Injured Reserve,IR-R,Left Knee - PCL Sprain,2026-12-06,McMillan (knee/calf) is listed as questionable for Sunday's game versus the Chargers.
+2026-12-04T21:09:03+00:00,2026-12-04T20:39Z,22,Arizona Cardinals,ARI,4373626,Tyler Allgeier,RB,Active,,,,"Cardinals coach Mike LaFleur said Friday that he told Allgeier he'll need to ""put on that (Superman) cape again"" for Sunday's game against the Eagles, Howard Ba"
+2026-12-04T21:09:03+00:00,2026-12-04T20:39Z,23,Pittsburgh Steelers,PIT,4361411,Pat Freiermuth,TE,Questionable,QUESTIONABLE,Illness,2026-12-06,"Freiermuth (illness) practiced fully Friday, but he is listed as questionable for Sunday night's game against the Texans."
+2026-12-04T21:09:03+00:00,2026-12-04T20:44Z,1,Atlanta Falcons,ATL,4361409,Jahan Dotson,WR,Out,OUT,Hamstring,2026-12-13,Dotson (hamstring) has been ruled out for Sunday's game against the Lions.
+2026-12-04T21:09:03+00:00,2026-12-04T20:48Z,8,Detroit Lions,DET,4361529,Isiah Pacheco,RB,Injured Reserve,IR-R,Back,2026-12-13,Pacheco (back) is listed as questionable for Sunday's game in Atlanta.
+2026-12-04T21:09:03+00:00,2026-12-04T20:49Z,23,Pittsburgh Steelers,PIT,4035687,Michael Pittman Jr.,WR,Questionable,QUESTIONABLE,Foot,2026-12-06,"Pittman (foot) practiced fully Friday, but he is listed as questionable for Sunday night's game against the Texans."
+2026-12-04T21:09:03+00:00,2026-12-04T20:49Z,10,Tennessee Titans,TEN,3925357,Calvin Ridley,WR,Active,,,,"Ridley may get more playing time with Chimere Dike (shoulder) ruled out for the rest of the season, Terry McCormick of TitanInsider.com reports."
+2026-12-04T21:09:03+00:00,2026-12-04T20:53Z,25,San Francisco 49ers,SF,4361741,Brock Purdy,QB,Active,,,,
+2026-12-04T21:09:03+00:00,2026-12-04T20:53Z,10,Tennessee Titans,TEN,4369835,Alontae Taylor,CB,Questionable,QUESTIONABLE,Neck,2026-12-06,questionable
+2026-12-04T21:09:03+00:00,2026-12-04T20:57Z,25,San Francisco 49ers,SF,3126486,Deebo Samuel Sr.,WR,Out,OUT,Shoulder Soreness,2026-12-13,out
+2026-12-04T21:09:03+00:00,2026-12-04T21:01Z,1,Atlanta Falcons,ATL,4870612,Zachariah Branch,WR,Questionable,QUESTIONABLE,Hamstring,2026-12-06,Branch (hamstring) is listed as questionable for Sunday's game against the Lions.
