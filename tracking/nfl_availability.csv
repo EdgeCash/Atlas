@@ -13136,6 +13136,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-03T22:53:47+00:00,2026-12-03T22:37Z,27,Tampa Bay Buccaneers,TB,4429511,SirVocea Dennis,LB,Active,,,,
 2026-12-03T22:53:47+00:00,2026-12-03T22:38Z,27,Tampa Bay Buccaneers,TB,4427673,Calijah Kancey,DT,Active,,,,
 2026-12-03T22:53:47+00:00,2026-12-03T22:41Z,25,San Francisco 49ers,SF,4693644,Ji'Ayir Brown,S,Questionable,QUESTIONABLE,Illness,2026-12-06,"Brown (illness) did not participate in practice Thursday, Nick Wagoner of ESPN.com reports."
+2026-12-04T22:53:56+00:00,2026-12-03T22:41Z,25,San Francisco 49ers,SF,4693644,Ji'Ayir Brown,S,Active,,,,"Brown (illness) did not participate in practice Thursday, Nick Wagoner of ESPN.com reports."
 2026-12-03T22:53:47+00:00,2026-12-03T22:42Z,21,Philadelphia Eagles,PHI,4240456,Michael Carter II,CB,Active,,,,
 2026-12-03T22:53:47+00:00,2026-12-03T22:42Z,21,Philadelphia Eagles,PHI,3929630,Saquon Barkley,RB,Questionable,QUESTIONABLE,Neck Stinger,2026-12-06,Barkley (neck) was listed as a limited participant in Thursday's practice.
 2026-12-03T22:53:47+00:00,2026-12-03T22:45Z,21,Philadelphia Eagles,PHI,4241478,DeVonta Smith,WR,Questionable,QUESTIONABLE,,2026-12-06,Smith (glute/elbow) was listed as a limited participant in Thursday's practice.
@@ -13195,6 +13196,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-04T19:08:53+00:00,2026-12-04T00:49Z,17,New England Patriots,NE,3916923,Carlton Davis III,CB,Out,OUT,Knee,2026-12-10,Davis (knee) was a limited participant at practice Thursday.
 2026-12-04T01:23:49+00:00,2026-12-04T00:52Z,9,Green Bay Packers,GB,3054212,Jonnu Smith,TE,Questionable,QUESTIONABLE,,2026-12-06,Smith (lower back) did not participate at the Packers' practice Thursday.
 2026-12-04T01:23:49+00:00,2026-12-04T00:54Z,25,San Francisco 49ers,SF,4427325,Renardo Green,CB,Questionable,QUESTIONABLE,Knee,2026-12-06,Green (knee) was a limited participant at practice Thursday.
+2026-12-04T22:53:56+00:00,2026-12-04T00:54Z,25,San Francisco 49ers,SF,4427325,Renardo Green,CB,Active,,,,Green (knee) was a limited participant at practice Thursday.
 2026-12-04T01:08:55+00:00,2026-12-04T00:59Z,26,Seattle Seahawks,SEA,4362851,Ernest Jones IV,LB,Questionable,QUESTIONABLE,Knee,2026-12-07,"Jones (knee) was a limited participant at the Seahawks' practice Thursday, Gregg Bell of Sports Radio 93.3 KJR Seattle reports."
 2026-12-04T01:08:55+00:00,2026-12-04T00:59Z,26,Seattle Seahawks,SEA,3115312,Jarran Reed,DT,Questionable,QUESTIONABLE,Toe,2026-12-07,"Reed (toe) did not participate at practice Thursday, Gregg Bell of Sports Radio 93.3 KJR Seattle reports."
 2026-12-04T01:23:49+00:00,2026-12-04T01:03Z,26,Seattle Seahawks,SEA,16802,DeMarcus Lawrence,LB,Questionable,QUESTIONABLE,Shoulder,2026-12-07,"Lawrence (shoulder) was a limited participant at practice Thursday, Gregg Bell of Sports Radio 93.3 KJR Seattle reports."
@@ -13207,6 +13209,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-04T01:39:09+00:00,2026-12-04T01:15Z,6,Dallas Cowboys,DAL,3929850,P.J. Locke,S,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-07,"Locke (concussion) was a full participant in Thursday's practice, Jon Machota of The Athletic reports."
 2026-12-04T01:39:09+00:00,2026-12-04T01:19Z,6,Dallas Cowboys,DAL,4685263,Tyler Booker,G,Questionable,QUESTIONABLE,Left Ankle Sprain,2026-12-07,"Booker (ankle) was a limited participant in Thursday's practice, Jon Machota of The Athletic reports."
 2026-12-04T01:53:59+00:00,2026-12-04T01:24Z,25,San Francisco 49ers,SF,3057524,Siran Neal,S,Questionable,QUESTIONABLE,Knee,2026-12-06,Neal (knee/foot) was limited in Thursday's practice.
+2026-12-04T22:53:56+00:00,2026-12-04T01:24Z,25,San Francisco 49ers,SF,3057524,Siran Neal,S,Active,,,,Neal (knee/foot) was limited in Thursday's practice.
 2026-12-04T02:08:54+00:00,2026-12-04T02:04Z,12,Kansas City Chiefs,KC,5081927,R Mason Thomas,DE,Questionable,QUESTIONABLE,Ankle,2026-12-03,questionable
 2026-12-04T02:23:49+00:00,2026-12-04T02:11Z,12,Kansas City Chiefs,KC,5081927,R Mason Thomas,DE,Questionable,QUESTIONABLE,Ankle,2026-12-03,Thomas (ankle) is questionable to return to Thursday night's matchup with the Rams.
 2026-12-04T03:23:39+00:00,2026-12-04T03:04Z,12,Kansas City Chiefs,KC,5081927,R Mason Thomas,DE,Questionable,QUESTIONABLE,Ankle,2026-12-13,Thomas (ankle) has been ruled out for the remainder of Thursday night's contest against the Rams.
@@ -13243,6 +13246,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-04T18:09:10+00:00,2026-12-04T17:28Z,30,Jacksonville Jaguars,JAX,4432620,Parker Washington,WR,Questionable,QUESTIONABLE,Shoulder,2026-12-06,"Washington (shoulder) wasn't spotted at practice Friday, Ryan O'Halloran of the Florida Times-Union reports."
 2026-12-04T18:09:10+00:00,2026-12-04T17:33Z,30,Jacksonville Jaguars,JAX,4882093,Bhayshul Tuten,RB,Questionable,QUESTIONABLE,Right Ankle,2026-12-06,"Tuten (ankle) wasn't spotted at Friday's practice, Ryan O'Halloran of The Florida Times-Union reports."
 2026-12-04T18:09:10+00:00,2026-12-04T17:34Z,4,Cincinnati Bengals,CIN,3915511,Joe Burrow,QB,Active,,,,"Burrow (ankle) is expected to play Sunday against the Browns, Geoff Hobson of Bengals.com reports."
+2026-12-04T22:53:56+00:00,2026-12-04T17:34Z,4,Cincinnati Bengals,CIN,3915511,Joe Burrow,QB,Questionable,QUESTIONABLE,Ankle,2026-12-06,"Burrow (ankle) is expected to play Sunday against the Browns, Geoff Hobson of Bengals.com reports."
 2026-12-04T18:09:10+00:00,2026-12-04T17:37Z,22,Arizona Cardinals,ARI,4428512,Kedon Slovis,QB,Active,,,,"Slovis will start Sunday's game against the Eagles, Darren Urban of CardsChatter reports."
 2026-12-04T18:09:10+00:00,2026-12-04T17:37Z,2,Buffalo Bills,BUF,4379399,James Cook III,RB,Questionable,QUESTIONABLE,Illness,2026-12-06,"Cook (illness) returned to practice Friday, Matt Parrino of The Syracuse Post-Standard reports."
 2026-12-04T18:09:10+00:00,2026-12-04T17:43Z,22,Arizona Cardinals,ARI,4430841,Carson Beck,QB,Out,OUT,Back Spasms,2026-12-20,"Beck (back) is ruled out for Sunday's game against Philadelphia, but he'll do some throwing Friday and is expected back after a Week 14 bye, Darren Urban of the"
@@ -13400,3 +13404,9 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-04T22:39:07+00:00,2026-12-04T22:25Z,9,Green Bay Packers,GB,4820574,Chris McClellan,DT,Active,,,,
 2026-12-04T22:39:07+00:00,2026-12-04T22:25Z,9,Green Bay Packers,GB,4361423,Micah Parsons,DE,Active,,,,
 2026-12-04T22:39:07+00:00,2026-12-04T22:25Z,34,Houston Texans,HOU,4035538,David Montgomery,RB,Active,,,,Montgomery (foot) was a full participant at Friday's practice and does not have an injury designation for Sunday's game against the Steelers.
+2026-12-04T22:53:56+00:00,2026-12-04T22:28Z,34,Houston Texans,HOU,4429022,Kayshon Boutte,WR,Out,OUT,Hip,2026-12-13,Boutte (hip) has been ruled out for Sunday night's game against the Steelers.
+2026-12-04T22:53:56+00:00,2026-12-04T22:28Z,34,Houston Texans,HOU,4366031,Tank Dell,WR,Questionable,QUESTIONABLE,Shoulder,2026-12-06,"Dell (shoulder) was added to Houston's injury report Friday, listed as questionable for Sunday's game at Pittsburgh after logging a limited practice."
+2026-12-04T22:53:56+00:00,2026-12-04T22:36Z,25,San Francisco 49ers,SF,5092959,Dominick Puni,G,Questionable,QUESTIONABLE,Knee Bruise,2026-12-06,questionable
+2026-12-04T22:53:56+00:00,2026-12-04T22:36Z,25,San Francisco 49ers,SF,4565200,Upton Stout,CB,Active,,,,
+2026-12-04T22:53:56+00:00,2026-12-04T22:37Z,25,San Francisco 49ers,SF,4686308,C.J. West,DT,Active,,,,
+2026-12-04T22:53:56+00:00,2026-12-04T22:37Z,25,San Francisco 49ers,SF,3916903,Dre Greenlaw,LB,Active,,,,
