@@ -13161,6 +13161,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-03T23:54:00+00:00,2026-12-03T23:39Z,26,Seattle Seahawks,SEA,3120358,Uchenna Nwosu,LB,Questionable,QUESTIONABLE,Ankle,2026-12-07,questionable
 2026-12-04T00:08:49+00:00,2026-12-03T23:43Z,22,Arizona Cardinals,ARI,4870808,Jeremiyah Love,RB,Injured Reserve,IR-R,Right Ankle Sprain,2026-12-20,"Love (ankle) was a limited participant in Thursday's practice, Zach Gershman of the Cardinals' official site reports."
 2026-12-04T00:08:49+00:00,2026-12-03T23:47Z,22,Arizona Cardinals,ARI,4699354,Harrison Wallace III,WR,Questionable,QUESTIONABLE,Quadriceps Bruise,2026-12-06,"Wallace (quadriceps) was a limited participant in Thursday's practice, Zach Gershman of the Cardinals' official site reports."
+2026-12-04T22:08:58+00:00,2026-12-03T23:47Z,22,Arizona Cardinals,ARI,4699354,Harrison Wallace III,WR,Active,,,,"Wallace (quadriceps) was a limited participant in Thursday's practice, Zach Gershman of the Cardinals' official site reports."
 2026-12-04T00:08:49+00:00,2026-12-03T23:50Z,26,Seattle Seahawks,SEA,4685512,Jadarian Price,RB,Questionable,QUESTIONABLE,Knee,2026-12-07,"Price (knee) was a limited participant in Thursday's practice, John Boyle of the Seahawks' official site reports."
 2026-12-04T00:08:49+00:00,2026-12-03T23:54Z,14,Los Angeles Rams,LAR,3052180,Coleman Shelton,C,Out,INACTIVE,Hamstring,2026-12-13,inactive
 2026-12-04T00:08:49+00:00,2026-12-03T23:54Z,14,Los Angeles Rams,LAR,4598574,Darryl Peterson III,LB,Out,INACTIVE,Coach's Decision,,inactive
@@ -13318,5 +13319,46 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-04T21:09:03+00:00,2026-12-04T20:49Z,10,Tennessee Titans,TEN,3925357,Calvin Ridley,WR,Active,,,,"Ridley may get more playing time with Chimere Dike (shoulder) ruled out for the rest of the season, Terry McCormick of TitanInsider.com reports."
 2026-12-04T21:09:03+00:00,2026-12-04T20:53Z,25,San Francisco 49ers,SF,4361741,Brock Purdy,QB,Active,,,,
 2026-12-04T21:09:03+00:00,2026-12-04T20:53Z,10,Tennessee Titans,TEN,4369835,Alontae Taylor,CB,Questionable,QUESTIONABLE,Neck,2026-12-06,questionable
+2026-12-04T22:08:58+00:00,2026-12-04T20:55Z,25,San Francisco 49ers,SF,4361741,Brock Purdy,QB,Active,,,,"Head coach Kyle Shanahan said Friday that Purdy (ankle) will start Sunday's game at the Giants, Matt Barrows of The Athletic reports."
 2026-12-04T21:09:03+00:00,2026-12-04T20:57Z,25,San Francisco 49ers,SF,3126486,Deebo Samuel Sr.,WR,Out,OUT,Shoulder Soreness,2026-12-13,out
+2026-12-04T22:08:58+00:00,2026-12-04T20:59Z,25,San Francisco 49ers,SF,16737,Mike Evans,WR,Questionable,QUESTIONABLE,Achilles Tendinitis,2026-12-06,"Evans (Achilles) is listed as questionable for Sunday's game against the Giants, Matt Maiocco of NBC Sports Bay Area reports."
 2026-12-04T21:09:03+00:00,2026-12-04T21:01Z,1,Atlanta Falcons,ATL,4870612,Zachariah Branch,WR,Questionable,QUESTIONABLE,Hamstring,2026-12-06,Branch (hamstring) is listed as questionable for Sunday's game against the Lions.
+2026-12-04T22:08:58+00:00,2026-12-04T21:03Z,10,Tennessee Titans,TEN,4871023,Carnell Tate,WR,Questionable,QUESTIONABLE,Shoulder,2026-12-06,Tate (shoulder/neck) is listed as questionable for Sunday's game against the Commanders after returning to a full practice Friday.
+2026-12-04T22:08:58+00:00,2026-12-04T21:08Z,21,Philadelphia Eagles,PHI,3929630,Saquon Barkley,RB,Active,,,,Barkley (neck) doesn't have a designation for Sunday's game in Arizona.
+2026-12-04T22:08:58+00:00,2026-12-04T21:12Z,34,Houston Texans,HOU,4432708,Marvin Harrison Jr.,WR,Questionable,QUESTIONABLE,Hamstring,2026-12-06,Harrison (hamstring) is listed as questionable for Sunday night's game against the Steelers.
+2026-12-04T22:08:58+00:00,2026-12-04T21:12Z,25,San Francisco 49ers,SF,3126486,Deebo Samuel Sr.,WR,Out,OUT,Shoulder Soreness,2026-12-13,"Samuel (shoulder) has been ruled out for Sunday's game against the Giants, Adam Schefter of ESPN reports."
+2026-12-04T22:08:58+00:00,2026-12-04T21:14Z,30,Jacksonville Jaguars,JAX,4431463,Wyatt Milum,G,Out,OUT,Concussion Concussion,2026-12-14,out
+2026-12-04T22:08:58+00:00,2026-12-04T21:15Z,30,Jacksonville Jaguars,JAX,4432620,Parker Washington,WR,Out,OUT,Shoulder,2026-12-14,"Washington (shoulder) has been ruled out for Sunday's game against the Bears, SI.com's John Shipley reports."
+2026-12-04T22:08:58+00:00,2026-12-04T21:15Z,21,Philadelphia Eagles,PHI,4241478,DeVonta Smith,WR,Questionable,QUESTIONABLE,,2026-12-06,Smith (glute/elbow) is listed as questionable for Sunday's contest at Arizona.
+2026-12-04T22:08:58+00:00,2026-12-04T21:19Z,30,Jacksonville Jaguars,JAX,4430539,Brenton Strange,TE,Out,OUT,Concussion Concussion,2026-12-14,"Strange (concussion) has been ruled out for Sunday's game against the Bears, SI.com's John Shipley reports."
+2026-12-04T22:08:58+00:00,2026-12-04T21:21Z,9,Green Bay Packers,GB,4248528,Christian Watson,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-06,Watson (concussion) is listed as questionable for Sunday's game against the Saints.
+2026-12-04T22:08:58+00:00,2026-12-04T21:21Z,19,New York Giants,NYG,4696981,Cam Skattebo,RB,Out,OUT,Right Calf,2026-12-13,"Skattebo (calf) has been ruled out for Sunday's game against the 49ers, Dan Salomone of the Giants' official site reports."
+2026-12-04T22:08:58+00:00,2026-12-04T21:23Z,30,Jacksonville Jaguars,JAX,4882093,Bhayshul Tuten,RB,Out,OUT,Right Ankle,2026-12-14,"Tuten (ankle/foot) has been ruled out for Sunday's game against the Bears, John Shipley of SI.com reports."
+2026-12-04T22:08:58+00:00,2026-12-04T21:24Z,9,Green Bay Packers,GB,4047365,Josh Jacobs,RB,Questionable,QUESTIONABLE,Right Finger Surgery,2026-12-06,Jacobs (finger) is listed as questionable for Sunday's game against the Saints.
+2026-12-04T22:08:58+00:00,2026-12-04T21:25Z,30,Jacksonville Jaguars,JAX,3863820,Patrick Mekari,G,Questionable,QUESTIONABLE,Back Surgery,2026-12-06,questionable
+2026-12-04T22:08:58+00:00,2026-12-04T21:25Z,19,New York Giants,NYG,4595348,Malik Nabers,WR,Questionable,QUESTIONABLE,Heel,2026-12-06,"Nabers (heel) is listed as questionable for Sunday's contest against the 49ers, Dan Salomone of the Giants' official site reports."
+2026-12-04T22:08:58+00:00,2026-12-04T21:26Z,30,Jacksonville Jaguars,JAX,4683347,Caleb Ransaw,S,Questionable,QUESTIONABLE,Knee,2026-12-06,questionable
+2026-12-04T22:08:58+00:00,2026-12-04T21:29Z,30,Jacksonville Jaguars,JAX,4360502,Kaevon Merriweather,S,Active,,,,
+2026-12-04T22:08:58+00:00,2026-12-04T21:29Z,30,Jacksonville Jaguars,JAX,4244049,Quintin Morris,TE,Active,,,,
+2026-12-04T22:08:58+00:00,2026-12-04T21:30Z,9,Green Bay Packers,GB,4701936,Matthew Golden,WR,Questionable,QUESTIONABLE,Ankle,2026-12-06,"Golden (ankle) is listed as questionable for Sunday's contest in New Orleans, Wes Hodkiewicz of the Packers' official site reports."
+2026-12-04T22:08:58+00:00,2026-12-04T21:33Z,21,Philadelphia Eagles,PHI,4431545,Will Shipley,RB,Active,,,,
+2026-12-04T22:08:58+00:00,2026-12-04T21:36Z,30,Jacksonville Jaguars,JAX,3916433,Jakobi Meyers,WR,Active,,,,Meyers (ankle) doesn't carry an injury designation for Sunday's game against the Bears after practicing fully Friday.
+2026-12-04T22:08:58+00:00,2026-12-04T21:37Z,5,Cleveland Browns,CLE,4241463,Jerry Jeudy,WR,Active,,,,"Jeudy (hip) doesn't have an injury designation for Sunday's game against the Bengals, while teammate Denzel Boston (quad) is listed as questionable after missin"
+2026-12-04T22:08:58+00:00,2026-12-04T21:37Z,21,Philadelphia Eagles,PHI,3121023,Dallas Goedert,TE,Out,OUT,Right Shoulder,2026-12-13,Goedert (shoulder) has been ruled out for Sunday's contest in Arizona.
+2026-12-04T22:08:58+00:00,2026-12-04T21:38Z,15,Miami Dolphins,MIA,4367209,Greg Dulcich,TE,Active,,,,
+2026-12-04T22:08:58+00:00,2026-12-04T21:42Z,15,Miami Dolphins,MIA,4869579,Chris Johnson,CB,Active,,,,
+2026-12-04T22:08:58+00:00,2026-12-04T21:42Z,15,Miami Dolphins,MIA,4432730,Jason Marshall Jr.,CB,Active,,,,
+2026-12-04T22:08:58+00:00,2026-12-04T21:43Z,15,Miami Dolphins,MIA,4431664,Dante Trader Jr.,S,Active,,,,
+2026-12-04T22:08:58+00:00,2026-12-04T21:43Z,15,Miami Dolphins,MIA,4566094,Jacob Rodriguez,LB,Active,,,,
+2026-12-04T22:08:58+00:00,2026-12-04T21:43Z,15,Miami Dolphins,MIA,4567225,Jaylin Simpson,S,Active,,,,
+2026-12-04T22:08:58+00:00,2026-12-04T21:44Z,6,Dallas Cowboys,DAL,4242355,Jake Ferguson,TE,Questionable,QUESTIONABLE,Knee,2026-12-07,"Ferguson (knee/ankle) didn't take part in Friday's practice, Tommy Yarrish of the Cowboys' official site reports."
+2026-12-04T22:08:58+00:00,2026-12-04T21:45Z,14,Los Angeles Rams,LAR,12483,Matthew Stafford,QB,Questionable,QUESTIONABLE,Right Shoulder,2026-12-13,"Stafford (shoulder) did not undergo any tests or evaluations on his shoulder after Thursday's loss to the Chiefs, Sarah Barshop of ESPN reports."
+2026-12-04T22:08:58+00:00,2026-12-04T21:46Z,28,Washington Commanders,WSH,4567156,Treylon Burks,WR,Active,,,,
+2026-12-04T22:08:58+00:00,2026-12-04T21:47Z,24,Los Angeles Chargers,LAC,4596334,Keaton Mitchell,RB,Active,,,,Mitchell (knee) doesn't have an injury designation for Sunday's game at Tampa Bay.
+2026-12-04T22:08:58+00:00,2026-12-04T21:48Z,24,Los Angeles Chargers,LAC,4430968,Kimani Vidal,RB,Out,OUT,Knee - MCL Sprain,2026-12-13,Vidal (knee) has been ruled out for Sunday's game at Tampa Bay.
+2026-12-04T22:08:58+00:00,2026-12-04T21:50Z,24,Los Angeles Chargers,LAC,4686612,Tre' Harris,WR,Questionable,QUESTIONABLE,Back,2026-12-06,Harris (back) is listed as questionable for Sunday's game at Tampa Bay.
+2026-12-04T22:08:58+00:00,2026-12-04T21:51Z,24,Los Angeles Chargers,LAC,3123076,David Njoku,TE,Questionable,QUESTIONABLE,Shoulder,2026-12-06,Njoku (shoulder)  is listed as questionable for Sunday's game at Tampa Bay.
+2026-12-04T22:08:58+00:00,2026-12-04T21:51Z,28,Washington Commanders,WSH,3068267,Austin Ekeler,RB,Active,,,,"Ekeler (knee/ankle) doesn't have a designation for Sunday's game at Tennessee, Zach Selby of the Commanders' official site reports."
+2026-12-04T22:08:58+00:00,2026-12-04T21:53Z,17,New England Patriots,NE,2991662,Mack Hollins,WR,Active,,,,Hollins (ankle) was a full practice participant Friday and doesn't have an injury designation for Sunday's game against Buffalo.
+2026-12-04T22:08:58+00:00,2026-12-04T21:54Z,19,New York Giants,NYG,2969939,Jameis Winston,QB,Active,,,,
+2026-12-04T22:08:58+00:00,2026-12-04T21:57Z,18,New Orleans Saints,NO,4036131,Noah Fant,TE,Active,,,,Fant (calf) and Juwan Johnson (hamstring) have been cleared to play Sunday against the Packers.
