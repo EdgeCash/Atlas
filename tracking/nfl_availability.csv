@@ -13149,6 +13149,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-03T23:23:49+00:00,2026-12-03T23:21Z,25,San Francisco 49ers,SF,4241464,Mac Jones,QB,Questionable,QUESTIONABLE,Right Ankle,2026-12-06,Jones (ankle) was a limited participant in Thursday's practice.
 2026-12-03T23:54:00+00:00,2026-12-03T23:28Z,12,Kansas City Chiefs,KC,15683,Justin Tucker,PK,Active,,,,"The Chiefs elevated Tucker from the practice squad ahead of Thursday's game against the Rams, Charles Goldman of AToZSports.com reports."
 2026-12-03T23:54:00+00:00,2026-12-03T23:34Z,25,San Francisco 49ers,SF,4431466,Jordan Watkins,WR,Questionable,QUESTIONABLE,Groin,2026-12-06,Watkins (groin) was a limited participant in Thursday's practice.
+2026-12-04T22:23:55+00:00,2026-12-03T23:34Z,25,San Francisco 49ers,SF,4431466,Jordan Watkins,WR,Active,,,,Watkins (groin) was a limited participant in Thursday's practice.
 2026-12-03T23:54:00+00:00,2026-12-03T23:37Z,21,Philadelphia Eagles,PHI,4431545,Will Shipley,RB,Questionable,QUESTIONABLE,Foot,2026-12-06,Shipley (foot) was a limited participant in Thursday's practice.
 2026-12-03T23:54:00+00:00,2026-12-03T23:37Z,26,Seattle Seahawks,SEA,4429211,Anthony Bradford,G,Questionable,QUESTIONABLE,Knee,2026-12-07,questionable
 2026-12-03T23:54:00+00:00,2026-12-03T23:37Z,26,Seattle Seahawks,SEA,4685512,Jadarian Price,RB,Questionable,QUESTIONABLE,Knee,2026-12-07,questionable
@@ -13361,4 +13362,21 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-04T22:08:58+00:00,2026-12-04T21:51Z,28,Washington Commanders,WSH,3068267,Austin Ekeler,RB,Active,,,,"Ekeler (knee/ankle) doesn't have a designation for Sunday's game at Tennessee, Zach Selby of the Commanders' official site reports."
 2026-12-04T22:08:58+00:00,2026-12-04T21:53Z,17,New England Patriots,NE,2991662,Mack Hollins,WR,Active,,,,Hollins (ankle) was a full practice participant Friday and doesn't have an injury designation for Sunday's game against Buffalo.
 2026-12-04T22:08:58+00:00,2026-12-04T21:54Z,19,New York Giants,NYG,2969939,Jameis Winston,QB,Active,,,,
+2026-12-04T22:23:55+00:00,2026-12-04T21:55Z,7,Denver Broncos,DEN,4568490,RJ Harvey,RB,Injured Reserve,IR-R,Knee,2026-12-06,"Harvey (knee), who was a full participant in Friday's practice, is listed as questionable for Sunday's game against the Dolphins."
+2026-12-04T22:23:55+00:00,2026-12-04T21:56Z,14,Los Angeles Rams,LAR,3122132,Myles Garrett,DE,Questionable,QUESTIONABLE,Hamstring,2026-12-13,"Garrett (hamstring) has a hamstring strain and is week-to-week, Sarah Barshop of ESPN.com reports."
 2026-12-04T22:08:58+00:00,2026-12-04T21:57Z,18,New Orleans Saints,NO,4036131,Noah Fant,TE,Active,,,,Fant (calf) and Juwan Johnson (hamstring) have been cleared to play Sunday against the Packers.
+2026-12-04T22:23:55+00:00,2026-12-04T21:58Z,25,San Francisco 49ers,SF,4241464,Mac Jones,QB,Questionable,QUESTIONABLE,Right Ankle,2026-12-06,"Jones (ankle) won't start Sunday's game at the Giants and is listed as questionable to be available, Mike Garafolo of NFL Network reports."
+2026-12-04T22:23:55+00:00,2026-12-04T22:00Z,21,Philadelphia Eagles,PHI,3139368,Marcus Epps,S,Out,OUT,Foot,2026-12-13,out
+2026-12-04T22:23:55+00:00,2026-12-04T22:01Z,30,Jacksonville Jaguars,JAX,4362619,Chris Rodriguez Jr.,RB,Active,,,,Rodriguez is in line for another start with Bhayshul Tuten (ankle) ruled out for Sunday's game at Chicago.
+2026-12-04T22:23:55+00:00,2026-12-04T22:01Z,21,Philadelphia Eagles,PHI,2971027,Jonathan Jones,CB,Out,OUT,Right Ankle,2026-12-13,out
+2026-12-04T22:23:55+00:00,2026-12-04T22:02Z,21,Philadelphia Eagles,PHI,4257591,Arnold Ebiketie,LB,Active,,,,
+2026-12-04T22:23:55+00:00,2026-12-04T22:02Z,21,Philadelphia Eagles,PHI,4682618,Cooper DeJean,CB,Active,,,,
+2026-12-04T22:23:55+00:00,2026-12-04T22:02Z,21,Philadelphia Eagles,PHI,4567802,Drew Kendall,C,Active,,,,
+2026-12-04T22:23:55+00:00,2026-12-04T22:02Z,21,Philadelphia Eagles,PHI,5219831,Markel Bell,OT,Active,,,,
+2026-12-04T22:23:55+00:00,2026-12-04T22:02Z,21,Philadelphia Eagles,PHI,4431573,Smael Mondon Jr.,LB,Active,,,,
+2026-12-04T22:23:55+00:00,2026-12-04T22:03Z,21,Philadelphia Eagles,PHI,4431545,Will Shipley,RB,Active,,,,Shipley (foot) and Saquon Barkley (neck) have both been cleared to play Sunday at Arizona.
+2026-12-04T22:23:55+00:00,2026-12-04T22:05Z,21,Philadelphia Eagles,PHI,4429013,Tank Bigsby,RB,Injured Reserve,IR-R,Abdomen Surgery,2026-12-06,Bigsby (abdomen) is listed as doubtful for Sunday's game at Arizona.
+2026-12-04T22:23:55+00:00,2026-12-04T22:06Z,6,Dallas Cowboys,DAL,4808759,Camden Brown,WR,Questionable,QUESTIONABLE,Illness,2026-12-07,questionable
+2026-12-04T22:23:55+00:00,2026-12-04T22:18Z,34,Houston Texans,HOU,4429022,Kayshon Boutte,WR,Out,OUT,Hip,2026-12-13,out
+2026-12-04T22:23:55+00:00,2026-12-04T22:19Z,34,Houston Texans,HOU,4366031,Tank Dell,WR,Questionable,QUESTIONABLE,Shoulder,2026-12-06,questionable
+2026-12-04T22:23:55+00:00,2026-12-04T22:20Z,34,Houston Texans,HOU,4362504,Brevin Jordan,TE,Active,,,,
