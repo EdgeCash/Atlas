@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-04T13:09:44.046921+00:00",
+      "detail": "market in 15s",
+      "mode": "ordinary",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-04T13:09:43.915780+00:00",
+      "detail": "10 cards, 14 NFL cards, 54 NHL cards, 20 teams, 26 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-04T12:10:39.293713+00:00",
       "detail": "market in 25s",
       "mode": "ordinary",
@@ -1280,24 +1293,11 @@
       "detail": "10 cards, 14 NFL cards, 54 NHL cards, 20 teams, 28 NFL teams",
       "name": "build",
       "ok": true
-    },
-    {
-      "at": "2026-12-02T10:25:56.304770+00:00",
-      "detail": "market in 21s",
-      "mode": "ordinary",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-12-02T10:25:56.146008+00:00",
-      "detail": "10 cards, 14 NFL cards, 54 NHL cards, 20 teams, 28 NFL teams",
-      "name": "build",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-04T12:10:39.101881+00:00",
+      "at": "2026-12-04T13:09:43.915780+00:00",
       "detail": "10 cards, 14 NFL cards, 54 NHL cards, 20 teams, 26 NFL teams",
       "name": "build",
       "ok": true
@@ -1309,8 +1309,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-04T12:10:39.293713+00:00",
-      "detail": "market in 25s",
+      "at": "2026-12-04T13:09:44.046921+00:00",
+      "detail": "market in 15s",
       "mode": "ordinary",
       "name": "poll",
       "ok": true
@@ -1324,7 +1324,7 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-04T12:10:39.101881+00:00",
+      "at": "2026-12-04T13:09:43.915780+00:00",
       "detail": "10 cards, 14 NFL cards, 54 NHL cards, 20 teams, 26 NFL teams",
       "name": "build",
       "ok": true
@@ -1336,8 +1336,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-04T12:10:39.293713+00:00",
-      "detail": "market in 25s",
+      "at": "2026-12-04T13:09:44.046921+00:00",
+      "detail": "market in 15s",
       "mode": "ordinary",
       "name": "poll",
       "ok": true
