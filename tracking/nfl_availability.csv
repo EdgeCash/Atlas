@@ -13004,7 +13004,9 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-03T03:08:37+00:00,2026-12-03T02:50Z,34,Houston Texans,HOU,4241394,Kenneth Murray Jr.,LB,Active,,,,The Texans signed Murray to the active roster Wednesday.
 2026-12-03T03:08:37+00:00,2026-12-03T02:50Z,14,Los Angeles Rams,LAR,3052180,Coleman Shelton,C,Out,OUT,Hamstring,2026-12-13,"Shelton (hamstring) has been ruled out for Thursday night's matchup with the Chiefs, Sarah Barshop of ESPN.com reports."
 2026-12-03T03:08:37+00:00,2026-12-03T02:52Z,12,Kansas City Chiefs,KC,4871063,Peter Woods,DT,Questionable,QUESTIONABLE,Ankle,2026-12-03,Woods (ankle) is listed as questionable for Thursday night's game against the Rams.
+2026-12-04T00:08:49+00:00,2026-12-03T02:52Z,12,Kansas City Chiefs,KC,4871063,Peter Woods,DT,Out,INACTIVE,Ankle,2026-12-03,Woods (ankle) is listed as questionable for Thursday night's game against the Rams.
 2026-12-03T03:08:37+00:00,2026-12-03T02:54Z,12,Kansas City Chiefs,KC,4373280,Joshua Ezeudu,G,Questionable,QUESTIONABLE,Foot,2026-12-03,Ezeudu (foot) is listed as questionable for Thursday night's game against the Rams.
+2026-12-04T00:08:49+00:00,2026-12-03T02:54Z,12,Kansas City Chiefs,KC,4373280,Joshua Ezeudu,G,Out,INACTIVE,Foot,2026-12-03,Ezeudu (foot) is listed as questionable for Thursday night's game against the Rams.
 2026-12-03T03:08:37+00:00,2026-12-03T02:56Z,3,Chicago Bears,CHI,4242402,Elijah Hicks,S,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-06,Hicks (concussion) was a full participant in Wednesday's walkthrough practice.
 2026-12-03T03:08:37+00:00,2026-12-03T02:57Z,30,Jacksonville Jaguars,JAX,4360502,Kaevon Merriweather,S,Questionable,QUESTIONABLE,Foot,2026-12-06,Merriweather (foot) was a limited participant at the Jaguars' practice Wednesday.
 2026-12-03T03:08:37+00:00,2026-12-03T03:00Z,19,New York Giants,NYG,16837,Shelby Harris,DT,Active,,,,"Harris was not listed on Wednesday's injury report, Pat Leonard of the New York Daily News reports."
@@ -13152,3 +13154,13 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-03T23:54:00+00:00,2026-12-03T23:39Z,26,Seattle Seahawks,SEA,2971622,Leonard Williams,DT,Questionable,QUESTIONABLE,Upper Body,2026-12-07,questionable
 2026-12-03T23:54:00+00:00,2026-12-03T23:39Z,26,Seattle Seahawks,SEA,4430838,Rylie Mills,DT,Questionable,QUESTIONABLE,Groin,2026-12-07,questionable
 2026-12-03T23:54:00+00:00,2026-12-03T23:39Z,26,Seattle Seahawks,SEA,3120358,Uchenna Nwosu,LB,Questionable,QUESTIONABLE,Ankle,2026-12-07,questionable
+2026-12-04T00:08:49+00:00,2026-12-03T23:43Z,22,Arizona Cardinals,ARI,4870808,Jeremiyah Love,RB,Injured Reserve,IR-R,Right Ankle Sprain,2026-12-20,"Love (ankle) was a limited participant in Thursday's practice, Zach Gershman of the Cardinals' official site reports."
+2026-12-04T00:08:49+00:00,2026-12-03T23:47Z,22,Arizona Cardinals,ARI,4699354,Harrison Wallace III,WR,Questionable,QUESTIONABLE,Quadriceps Bruise,2026-12-06,"Wallace (quadriceps) was a limited participant in Thursday's practice, Zach Gershman of the Cardinals' official site reports."
+2026-12-04T00:08:49+00:00,2026-12-03T23:50Z,26,Seattle Seahawks,SEA,4685512,Jadarian Price,RB,Questionable,QUESTIONABLE,Knee,2026-12-07,"Price (knee) was a limited participant in Thursday's practice, John Boyle of the Seahawks' official site reports."
+2026-12-04T00:08:49+00:00,2026-12-03T23:54Z,14,Los Angeles Rams,LAR,3052180,Coleman Shelton,C,Out,INACTIVE,Hamstring,2026-12-13,inactive
+2026-12-04T00:08:49+00:00,2026-12-03T23:54Z,14,Los Angeles Rams,LAR,4598574,Darryl Peterson III,LB,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-04T00:08:49+00:00,2026-12-03T23:54Z,14,Los Angeles Rams,LAR,4362294,Desjuan Johnson,DE,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-04T00:08:49+00:00,2026-12-03T23:54Z,14,Los Angeles Rams,LAR,4240123,Larrell Murchison,DE,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-04T00:08:49+00:00,2026-12-03T23:54Z,14,Los Angeles Rams,LAR,4685522,Ty Simpson,QB,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-04T00:08:49+00:00,2026-12-03T23:56Z,12,Kansas City Chiefs,KC,4567747,Garrett Nussmeier,QB,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-04T00:08:49+00:00,2026-12-03T23:56Z,12,Kansas City Chiefs,KC,3055899,Harrison Butker,PK,Out,INACTIVE,Coach's Decision,,inactive
