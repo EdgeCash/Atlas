@@ -1190,3 +1190,4 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-03T23:54:00+00:00,2026-12-03T23:32Z,13,New York Rangers,NYR,4587588,Pavel Dorofeyev,RW,Out,OUT,Lower Body,2026-12-05,out
 2026-12-04T00:53:45+00:00,2026-12-04T00:43Z,3,Calgary Flames,CGY,4874733,Brennan Othmann,LW,Out,OUT,Upper Body,2026-12-05,out
 2026-12-04T01:23:49+00:00,2026-12-04T01:17Z,5,Detroit Red Wings,DET,4874720,Simon Edvinsson,D,Injured Reserve,IR-NR,Contract Dispute,2026-12-05,ir-nr
+2026-12-04T02:23:49+00:00,2026-12-04T02:02Z,5,Detroit Red Wings,DET,4233576,Michael Rasmussen,C,Day-To-Day,Day-To-Day,Undisclosed,2026-12-05,day-to-day
