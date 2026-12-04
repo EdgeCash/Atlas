@@ -13071,6 +13071,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-03T21:23:55+00:00,2026-12-03T20:44Z,23,Pittsburgh Steelers,PIT,4361411,Pat Freiermuth,TE,Questionable,QUESTIONABLE,Illness,2026-12-06,"Freiermuth didn't practice Thursday due to an illness, Brooke Pryor of ESPN.com reports."
 2026-12-03T21:23:55+00:00,2026-12-03T20:51Z,22,Arizona Cardinals,ARI,4244606,Zaven Collins,LB,Questionable,QUESTIONABLE,Groin,2026-12-06,"Collins (groin) sits out of practice Thursday, Theo Mackie of The Arizona Republic reports."
 2026-12-03T21:23:55+00:00,2026-12-03T20:52Z,1,Atlanta Falcons,ATL,4361409,Jahan Dotson,WR,Questionable,QUESTIONABLE,Hamstring,2026-12-06,"Dotson (hamstring) was a non-participant in Thursday's practice, Tori McElhaney of the Falcons' official site reports."
+2026-12-04T19:08:53+00:00,2026-12-03T20:52Z,1,Atlanta Falcons,ATL,4361409,Jahan Dotson,WR,Out,OUT,Hamstring,2026-12-13,"Dotson (hamstring) was a non-participant in Thursday's practice, Tori McElhaney of the Falcons' official site reports."
 2026-12-03T21:23:55+00:00,2026-12-03T20:56Z,1,Atlanta Falcons,ATL,4870612,Zachariah Branch,WR,Questionable,QUESTIONABLE,Hamstring,2026-12-03,"Branch (hamstring) was a limited participant in practice Thursday, Tori McElhaney of the Falcons' official site reports."
 2026-12-03T21:23:55+00:00,2026-12-03T20:57Z,23,Pittsburgh Steelers,PIT,4035687,Michael Pittman Jr.,WR,Questionable,QUESTIONABLE,Foot,2026-12-06,"Pittman (foot) was listed as a limited participant in Thursday's practice, Brooke Pryor of ESPN.com reports."
 2026-12-03T21:23:55+00:00,2026-12-03T21:00Z,30,Jacksonville Jaguars,JAX,4334300,Dennis Gardeck,LB,Active,,,,
@@ -13110,11 +13111,13 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-03T22:09:18+00:00,2026-12-03T21:53Z,16,Minnesota Vikings,MIN,4360277,Jalen Redmond,DT,Active,,,,
 2026-12-03T22:39:02+00:00,2026-12-03T21:54Z,9,Green Bay Packers,GB,4248528,Christian Watson,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-06,"Watson (concussion/rib) was listed as a limited participant in Thursday's practice, Matt Schneidman of The Athletic reports."
 2026-12-03T22:09:18+00:00,2026-12-03T21:55Z,28,Washington Commanders,WSH,4426948,Luke McCaffrey,WR,Questionable,QUESTIONABLE,Neck Stinger,2026-12-06,McCaffrey (neck) did not participate in practice Thursday.
+2026-12-04T19:08:53+00:00,2026-12-03T21:55Z,28,Washington Commanders,WSH,4426948,Luke McCaffrey,WR,Out,OUT,Neck Stinger,2026-12-13,McCaffrey (neck) did not participate in practice Thursday.
 2026-12-03T22:23:59+00:00,2026-12-03T21:57Z,16,Minnesota Vikings,MIN,4429205,Jordan Addison,WR,Questionable,QUESTIONABLE,Thumb Surgery,2026-12-06,Addison (thumb) was listed as a limited participant in Thursday's practice.
 2026-12-03T22:23:59+00:00,2026-12-03T22:00Z,6,Dallas Cowboys,DAL,4870960,LT Overton,DT,Questionable,QUESTIONABLE,Shoulder,2026-12-07,questionable
 2026-12-03T22:23:59+00:00,2026-12-03T22:00Z,9,Green Bay Packers,GB,4701936,Matthew Golden,WR,Questionable,QUESTIONABLE,Ankle,2026-12-06,"Golden (ankle) was listed as a limited participant on Thursday's injury report, Matt Schneidman of The Athletic reports."
 2026-12-03T22:23:59+00:00,2026-12-03T22:02Z,6,Dallas Cowboys,DAL,3676833,KaVontae Turpin,WR,Questionable,QUESTIONABLE,Toe,2026-12-07,questionable
 2026-12-03T22:23:59+00:00,2026-12-03T22:03Z,28,Washington Commanders,WSH,4239694,Amik Robertson,CB,Questionable,QUESTIONABLE,Ankle,2026-12-06,Robertson (ankle) did not participate in practice Thursday.
+2026-12-04T19:08:53+00:00,2026-12-03T22:03Z,28,Washington Commanders,WSH,4239694,Amik Robertson,CB,Out,OUT,Ankle,2026-12-13,Robertson (ankle) did not participate in practice Thursday.
 2026-12-03T22:23:59+00:00,2026-12-03T22:05Z,18,New Orleans Saints,NO,4239996,Travis Etienne Jr.,RB,Active,,,,"Etienne did not practice Thursday due to a personal matter, Matt Schneidman of The Athletic reports."
 2026-12-03T22:23:59+00:00,2026-12-03T22:06Z,6,Dallas Cowboys,DAL,4242355,Jake Ferguson,TE,Questionable,QUESTIONABLE,Knee,2026-12-07,"Ferguson (knee/ankle) was a non-participant in Thursday's practice, Jon Machota of The Athletic reports."
 2026-12-03T22:23:59+00:00,2026-12-03T22:08Z,18,New Orleans Saints,NO,4429568,Martin Emerson Jr.,CB,Questionable,QUESTIONABLE,Shin,2026-12-06,questionable
@@ -13183,6 +13186,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-04T00:53:45+00:00,2026-12-04T00:43Z,24,Los Angeles Chargers,LAC,4432571,Tarheeb Still,CB,Questionable,QUESTIONABLE,Ankle,2026-12-06,"Still (ankle) was a limited participant at practice Thursday, Omar Navarro of the Chargers' official site reports."
 2026-12-04T00:53:45+00:00,2026-12-04T00:47Z,24,Los Angeles Chargers,LAC,4429190,Akheem Mesidor,LB,Questionable,QUESTIONABLE,Ankle,2026-12-06,"Mesidor (ankle) was a limited participant at the Chargers' practice Thursday, Omar Navarro of the team's official website reports."
 2026-12-04T01:08:55+00:00,2026-12-04T00:49Z,17,New England Patriots,NE,3916923,Carlton Davis III,CB,Questionable,QUESTIONABLE,Knee,2026-12-06,Davis (knee) was a limited participant at practice Thursday.
+2026-12-04T19:08:53+00:00,2026-12-04T00:49Z,17,New England Patriots,NE,3916923,Carlton Davis III,CB,Out,OUT,Knee,2026-12-10,Davis (knee) was a limited participant at practice Thursday.
 2026-12-04T01:23:49+00:00,2026-12-04T00:52Z,9,Green Bay Packers,GB,3054212,Jonnu Smith,TE,Questionable,QUESTIONABLE,,2026-12-06,Smith (lower back) did not participate at the Packers' practice Thursday.
 2026-12-04T01:23:49+00:00,2026-12-04T00:54Z,25,San Francisco 49ers,SF,4427325,Renardo Green,CB,Questionable,QUESTIONABLE,Knee,2026-12-06,Green (knee) was a limited participant at practice Thursday.
 2026-12-04T01:08:55+00:00,2026-12-04T00:59Z,26,Seattle Seahawks,SEA,4362851,Ernest Jones IV,LB,Questionable,QUESTIONABLE,Knee,2026-12-07,"Jones (knee) was a limited participant at the Seahawks' practice Thursday, Gregg Bell of Sports Radio 93.3 KJR Seattle reports."
@@ -13245,3 +13249,21 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-04T18:09:10+00:00,2026-12-04T17:54Z,28,Washington Commanders,WSH,4426948,Luke McCaffrey,WR,Out,OUT,Neck Stinger,2026-12-13,out
 2026-12-04T18:09:10+00:00,2026-12-04T17:55Z,9,Green Bay Packers,GB,4248528,Christian Watson,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-06,"Watson (concussion) is practicing Friday and appears on track to clear concussion protocol before Sunday's game at New Orleans, Rob Demovsky of ESPN.com reports"
 2026-12-04T18:09:10+00:00,2026-12-04T17:55Z,28,Washington Commanders,WSH,4239694,Amik Robertson,CB,Out,OUT,Ankle,2026-12-13,out
+2026-12-04T19:08:53+00:00,2026-12-04T18:04Z,23,Pittsburgh Steelers,PIT,4035687,Michael Pittman Jr.,WR,Questionable,QUESTIONABLE,Foot,2026-12-06,"Pittman (foot) said Friday that he was limited at practice Thursday because it was a rest day for him, Ray Fittipaldo of the Pittsburgh Post-Gazette reports."
+2026-12-04T19:08:53+00:00,2026-12-04T18:09Z,10,Tennessee Titans,TEN,4710661,Chandler Zavala,G,Out,OUT,Hamstring,2026-12-13,out
+2026-12-04T19:08:53+00:00,2026-12-04T18:10Z,10,Tennessee Titans,TEN,4240920,Dan Moore Jr.,OT,Out,OUT,Biceps,2026-12-13,out
+2026-12-04T19:08:53+00:00,2026-12-04T18:11Z,22,Arizona Cardinals,ARI,4427728,Bam Knight,RB,Out,OUT,Back,2026-12-20,"Knight (back) has been ruled out for Sunday's game against Philadelphia, leaving Tyler Allgeier, Evan Hull and Jerome Ford as Arizona's healthy running backs, d"
+2026-12-04T19:08:53+00:00,2026-12-04T18:13Z,17,New England Patriots,NE,4372030,Christian Barmore,DT,Out,OUT,Knee,2026-12-10,out
+2026-12-04T19:08:53+00:00,2026-12-04T18:18Z,17,New England Patriots,NE,4361432,Romeo Doubs,WR,Injured Reserve,IR-R,Shoulder,2026-12-06,"Coach Mike Vrabel said Friday that Doubs (shoulder) is questionable for Sunday's game against the Bills, Mark Daniels of MassLive.com reports."
+2026-12-04T19:08:53+00:00,2026-12-04T18:20Z,16,Minnesota Vikings,MIN,4429205,Jordan Addison,WR,Questionable,QUESTIONABLE,Thumb Surgery,2026-12-06,"Addison (thumb) took part in Friday's practice, Kevin Seifert of ESPN.com reports."
+2026-12-04T19:08:53+00:00,2026-12-04T18:23Z,5,Cleveland Browns,CLE,3115336,Derek Barnett,DE,Out,OUT,Hamstring,2026-12-13,out
+2026-12-04T19:08:53+00:00,2026-12-04T18:23Z,5,Cleveland Browns,CLE,4613104,Malachi Corley,WR,Out,OUT,Quadriceps,2026-12-13,out
+2026-12-04T19:08:53+00:00,2026-12-04T18:30Z,5,Cleveland Browns,CLE,4832800,Denzel Boston,WR,Questionable,QUESTIONABLE,Quadriceps,2026-12-06,"Boston (quadriceps) will be  listed as questionable for Sunday's game against the Bengals, Kelsey Russo of The Athletic reports."
+2026-12-04T19:08:53+00:00,2026-12-04T18:30Z,19,New York Giants,NYG,4360516,Tyrone Tracy Jr.,RB,Injured Reserve,IR-R,Hamstring Strain,2026-12-13,"Head coach John Harbaugh said Friday that Tracy (hamstring) won't play Sunday against the 49ers, Ryan Dunleavy of the New York Post reports."
+2026-12-04T19:08:53+00:00,2026-12-04T18:36Z,5,Cleveland Browns,CLE,5083076,Harold Fannin Jr.,TE,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-06,"Fannin (concussion) is listed as questionable for Sunday's contest against the Bengals, Kelsey Russo of The Athletic reports."
+2026-12-04T19:08:53+00:00,2026-12-04T18:43Z,1,Atlanta Falcons,ATL,4360423,Michael Penix Jr.,QB,Questionable,QUESTIONABLE,Back,2026-12-06,"Head coach Kevin Stefanski said Friday that Penix is questionable for Sunday's game against the Lions due to a back injury, Marc Raimondi of ESPN.com reports."
+2026-12-04T19:08:53+00:00,2026-12-04T18:54Z,1,Atlanta Falcons,ATL,14012,Andy Dalton,QB,Active,,,,"Head coach Kevin Stefanski said Friday that Dalton will start Sunday's game versus the Lions if Michael Penix (back) can't play, Marc Raimondi of ESPN.com repor"
+2026-12-04T19:08:53+00:00,2026-12-04T19:01Z,1,Atlanta Falcons,ATL,4431194,Billy Bowman Jr.,CB,Out,OUT,Hamstring,2026-12-13,out
+2026-12-04T19:08:53+00:00,2026-12-04T19:02Z,1,Atlanta Falcons,ATL,4037626,Divine Deablo,LB,Doubtful,DOUBTFUL,Hamstring,2026-12-06,doubtful
+2026-12-04T19:08:53+00:00,2026-12-04T19:02Z,1,Atlanta Falcons,ATL,5081394,James Pearce Jr.,LB,Active,,,,
+2026-12-04T19:08:53+00:00,2026-12-04T19:02Z,1,Atlanta Falcons,ATL,4595343,Kendal Daniels,LB,Active,,,,
