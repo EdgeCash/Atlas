@@ -13436,6 +13436,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-04T23:53:56+00:00,2026-12-04T23:35Z,5,Cleveland Browns,CLE,3115336,Derek Barnett,DE,Out,OUT,Hamstring,2026-12-13,"Barnett (hamstring) has been ruled out for Sunday's game against the Bengals, Scott Petrak of the Elyria Chronicle-Telegram reports."
 2026-12-04T23:53:56+00:00,2026-12-04T23:38Z,1,Atlanta Falcons,ATL,5344782,Jack Strand,QB,Active,,,,"Strand would be the Falcons' backup quarterback behind Andy Dalton if starter Michael Penix (back) is unable to play against the Lions on Sunday, Marc Raimondi "
 2026-12-04T23:53:56+00:00,2026-12-04T23:45Z,1,Atlanta Falcons,ATL,4037626,Divine Deablo,LB,Doubtful,DOUBTFUL,Hamstring,2026-12-06,"Deablo (hamstring) is listed as doubtful for Sunday's game against the Lions, Tori McElhaney of the Falcons' official site reports."
+2026-12-05T21:53:31+00:00,2026-12-04T23:45Z,1,Atlanta Falcons,ATL,4037626,Divine Deablo,LB,Injured Reserve,IR,Hamstring,2027-01-03,"Deablo (hamstring) is listed as doubtful for Sunday's game against the Lions, Tori McElhaney of the Falcons' official site reports."
 2026-12-05T00:08:54+00:00,2026-12-04T23:48Z,1,Atlanta Falcons,ATL,4431194,Billy Bowman Jr.,CB,Out,OUT,Hamstring,2026-12-13,"Bowman (hamstring) has been ruled out for Sunday's game against the Lions, Tori McElhaney of the Falcons' official site reports."
 2026-12-05T00:08:54+00:00,2026-12-04T23:51Z,1,Atlanta Falcons,ATL,4567111,DeMarcco Hellams,S,Questionable,QUESTIONABLE,Foot,2026-12-06,"Hellams (foot) is questionable for Sunday's game against the Lions, Tori McElhaney of the Falcons' official site reports."
 2026-12-05T00:08:54+00:00,2026-12-04T23:55Z,6,Dallas Cowboys,DAL,3676833,KaVontae Turpin,WR,Out,OUT,Left Toe,2026-12-20,"Turpin (toe) has been ruled out for Monday's game against the Seahawks, Calvin Watkins of The Dallas Morning News reports."
@@ -13510,6 +13511,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-05T02:08:58+00:00,2026-12-05T01:49Z,14,Los Angeles Rams,LAR,4242557,Colby Parkinson,TE,Active,,,,Parkinson hauled in all four of his targets for 29 yards in Thursday's loss to the Chiefs.
 2026-12-05T02:08:58+00:00,2026-12-05T01:50Z,29,Carolina Panthers,CAR,4361429,Rasheed Walker,OT,Questionable,QUESTIONABLE,Groin,2026-12-06,Walker (groin) is questionable for Sunday's game against the Vikings.
 2026-12-05T02:08:58+00:00,2026-12-05T01:51Z,28,Washington Commanders,WSH,4361090,Ale Kaho,LB,Out,OUT,Hamstring,2026-12-13,"Kaho (hamstring) has been ruled out ahead of Sunday's game against the Titans, John Keim of ESPN.com reports."
+2026-12-05T21:53:31+00:00,2026-12-05T01:51Z,28,Washington Commanders,WSH,4361090,Ale Kaho,LB,Injured Reserve,IR,Hamstring,2027-01-03,"Kaho (hamstring) has been ruled out ahead of Sunday's game against the Titans, John Keim of ESPN.com reports."
 2026-12-05T02:08:58+00:00,2026-12-05T01:52Z,12,Kansas City Chiefs,KC,15683,Justin Tucker,PK,Active,,,,"Tucker reverted to the Chiefs' practice squad Friday, per the NFL's transaction log."
 2026-12-05T02:23:43+00:00,2026-12-05T01:53Z,10,Tennessee Titans,TEN,4710661,Chandler Zavala,G,Out,OUT,Hamstring,2026-12-13,Zavala (hamstring) is out for Sunday's game against the Commanders.
 2026-12-05T02:08:58+00:00,2026-12-05T01:54Z,25,San Francisco 49ers,SF,4241464,Mac Jones,QB,Questionable,QUESTIONABLE,Right Ankle,2026-12-06,"Brock Purdy won't travel with the 49ers ahead of Sunday's game against the Giants for personal reasons, Matt Barrows of The Athletic reports, leaving the team's"
@@ -13551,6 +13553,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-05T03:08:53+00:00,2026-12-05T02:38Z,26,Seattle Seahawks,SEA,3129308,Quenton Nelson,G,Active,,,,"Nelson (knee) was a full participant in Friday's practice, John Boyle of the Seahawks' official site reports."
 2026-12-05T02:53:45+00:00,2026-12-05T02:39Z,25,San Francisco 49ers,SF,5092959,Dominick Puni,G,Questionable,QUESTIONABLE,Knee Bruise,2026-12-06,"Puni (knee) is listed as questionable for Sunday's game against the Giants, Matt Barrows of The Athletic reports."
 2026-12-05T03:08:53+00:00,2026-12-05T02:40Z,26,Seattle Seahawks,SEA,4245171,Abraham Lucas,OT,Questionable,QUESTIONABLE,Ankle Sprain,2026-12-07,"Lucas (ankle) did not practice Friday, John Boyle of the Seahawks' official site reports."
+2026-12-05T21:53:31+00:00,2026-12-05T02:40Z,26,Seattle Seahawks,SEA,4245171,Abraham Lucas,OT,Out,OUT,Ankle Sprain,2026-12-13,"Lucas (ankle) did not practice Friday, John Boyle of the Seahawks' official site reports."
 2026-12-05T02:53:45+00:00,2026-12-05T02:42Z,34,Houston Texans,HOU,4241250,Jake Hummel,LB,Out,OUT,Abdomen,2026-12-13,Hummel (abdomen) is out for Sunday night's game against the Steelers.
 2026-12-05T18:23:42+00:00,2026-12-05T02:42Z,34,Houston Texans,HOU,4241250,Jake Hummel,LB,Injured Reserve,IR,Abdomen,2027-01-04,Hummel (abdomen) is out for Sunday night's game against the Steelers.
 2026-12-05T03:08:53+00:00,2026-12-05T02:42Z,30,Jacksonville Jaguars,JAX,4242554,Walker Little,OT,Injured Reserve,IR,Knee,2027-02-15,The Jaguars placed Little (knee) on injured reserve Friday.
@@ -13592,5 +13595,12 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-05T21:38:45+00:00,2026-12-05T21:16Z,21,Philadelphia Eagles,PHI,4429013,Tank Bigsby,RB,Injured Reserve,IR-R,Abdomen Surgery,2026-12-13,Bigsby (abdomen) has been ruled out for Sunday's game at Arizona.
 2026-12-05T21:38:45+00:00,2026-12-05T21:21Z,8,Detroit Lions,DET,4361529,Isiah Pacheco,RB,Injured Reserve,IR-R,Back,2026-12-13,"The Lions didn't activate Pacheco (back) from injured reserve Saturday ahead of Sunday's game in Atlanta, Tim Twentyman of the Lions' official site reports."
 2026-12-05T21:38:45+00:00,2026-12-05T21:28Z,28,Washington Commanders,WSH,4361577,Dyami Brown,WR,Active,,,,The Commanders activated Brown (calf) from injured reserve Saturday and removed his designation for Sunday's game in Tennessee.
+2026-12-05T21:53:31+00:00,2026-12-05T21:32Z,7,Denver Broncos,DEN,4568490,RJ Harvey,RB,Questionable,QUESTIONABLE,Knee,2026-12-06,"The Broncos activated Harvey (knee) from injured reserve Saturday, Mike Klis of 9News Denver reports."
 2026-12-05T21:38:45+00:00,2026-12-05T21:35Z,26,Seattle Seahawks,SEA,4245171,Abraham Lucas,OT,Out,OUT,Ankle Sprain,2026-12-13,out
 2026-12-05T21:38:45+00:00,2026-12-05T21:35Z,26,Seattle Seahawks,SEA,4429211,Anthony Bradford,G,Out,OUT,Knee,2026-12-13,out
+2026-12-05T21:53:31+00:00,2026-12-05T21:37Z,26,Seattle Seahawks,SEA,3115312,Jarran Reed,DT,Out,OUT,Toe,2026-12-13,out
+2026-12-05T21:53:31+00:00,2026-12-05T21:39Z,26,Seattle Seahawks,SEA,16802,DeMarcus Lawrence,LB,Active,,,,
+2026-12-05T21:53:31+00:00,2026-12-05T21:39Z,26,Seattle Seahawks,SEA,4362851,Ernest Jones IV,LB,Active,,,,
+2026-12-05T21:53:31+00:00,2026-12-05T21:39Z,26,Seattle Seahawks,SEA,2971622,Leonard Williams,DT,Active,,,,
+2026-12-05T21:53:31+00:00,2026-12-05T21:39Z,26,Seattle Seahawks,SEA,3120358,Uchenna Nwosu,LB,Active,,,,
+2026-12-05T21:53:31+00:00,2026-12-05T21:42Z,17,New England Patriots,NE,4361432,Romeo Doubs,WR,Questionable,QUESTIONABLE,Shoulder,2026-12-06,"The Patriots activated Doubs (shoulder) from injured reserve Saturday, Mike Reiss of ESPN.com reports."
