@@ -4186,3 +4186,26 @@ captured_at,conference,report_id,publish_date,posted_time,time_zone,report_type,
 2026-12-04T09:11:24+00:00,SEC,10003795,2026-12-03,19:10:00,CT,Update 1,Texas,Georgia,9,"Karle ""KJ"" Lacey Jr.",Available,NonExempt
 2026-12-04T09:11:24+00:00,SEC,10003795,2026-12-03,19:10:00,CT,Update 1,Texas,Georgia,25,Luke Dunham,Exempt,Exempt
 2026-12-04T09:11:24+00:00,SEC,10003795,2026-12-03,19:10:00,CT,Update 1,Texas,Georgia,19,MJ Morris,Available,NonExempt
+2026-12-05T09:11:58+00:00,ACC,10003792,2026-12-04,20:00:00,ET,Update 2,Miami,Wake Forest,10,Darian Mensah,Available,NonExempt
+2026-12-05T09:11:58+00:00,ACC,10003792,2026-12-04,20:00:00,ET,Update 2,Miami,Wake Forest,11,Dereon Coleman,Available,NonExempt
+2026-12-05T09:11:58+00:00,ACC,10003792,2026-12-04,20:00:00,ET,Update 2,Miami,Wake Forest,18,Joe Borchers,Available,NonExempt
+2026-12-05T09:11:58+00:00,ACC,10003792,2026-12-04,20:00:00,ET,Update 2,Miami,Wake Forest,15,Judd Anderson,Available,NonExempt
+2026-12-05T09:11:58+00:00,ACC,10003792,2026-12-04,20:00:00,ET,Update 2,Miami,Wake Forest,5,Luke Nickel,Available,NonExempt
+2026-12-05T09:11:58+00:00,ACC,10003792,2026-12-04,20:00:00,ET,Update 2,Miami,Wake Forest,18,Vinny Gonzalez,Available,NonExempt
+2026-12-05T09:11:58+00:00,ACC,10003792,2026-12-04,20:00:00,ET,Update 2,Wake Forest,Miami,13,Billy Johnson,Available,NonExempt
+2026-12-05T09:11:58+00:00,ACC,10003792,2026-12-04,20:00:00,ET,Update 2,Wake Forest,Miami,15,Gannon Jones,Available,NonExempt
+2026-12-05T09:11:58+00:00,ACC,10003792,2026-12-04,20:00:00,ET,Update 2,Wake Forest,Miami,3,Gio Lopez,Available,NonExempt
+2026-12-05T09:11:58+00:00,ACC,10003792,2026-12-04,20:00:00,ET,Update 2,Wake Forest,Miami,17,Grant Lawless,Available,NonExempt
+2026-12-05T09:11:58+00:00,ACC,10003792,2026-12-04,20:00:00,ET,Update 2,Wake Forest,Miami,6,Steele Pizzella,Available,NonExempt
+2026-12-05T09:11:58+00:00,SEC,10003796,2026-12-04,19:10:00,CT,Update 2,Georgia,Texas,18,Bryson Beaver,Available,NonExempt
+2026-12-05T09:11:58+00:00,SEC,10003796,2026-12-04,19:10:00,CT,Update 2,Georgia,Texas,17,Colter Ginn,Available,NonExempt
+2026-12-05T09:11:58+00:00,SEC,10003796,2026-12-04,19:10:00,CT,Update 2,Georgia,Texas,14,Gunner Stockton,Available,NonExempt
+2026-12-05T09:11:58+00:00,SEC,10003796,2026-12-04,19:10:00,CT,Update 2,Georgia,Texas,19,Hezekiah Millender,Available,NonExempt
+2026-12-05T09:11:58+00:00,SEC,10003796,2026-12-04,19:10:00,CT,Update 2,Georgia,Texas,25,Jake Bobo,Exempt,Exempt
+2026-12-05T09:11:58+00:00,SEC,10003796,2026-12-04,19:10:00,CT,Update 2,Georgia,Texas,15,Ryan Montgomery,Available,NonExempt
+2026-12-05T09:11:58+00:00,SEC,10003796,2026-12-04,19:10:00,CT,Update 2,Georgia,Texas,12,Ryan Puglisi,Available,NonExempt
+2026-12-05T09:11:58+00:00,SEC,10003796,2026-12-04,19:10:00,CT,Update 2,Texas,Georgia,16,Arch Manning,Available,NonExempt
+2026-12-05T09:11:58+00:00,SEC,10003796,2026-12-04,19:10:00,CT,Update 2,Texas,Georgia,6,Dia Bell,Available,NonExempt
+2026-12-05T09:11:58+00:00,SEC,10003796,2026-12-04,19:10:00,CT,Update 2,Texas,Georgia,9,"Karle ""KJ"" Lacey Jr.",Available,NonExempt
+2026-12-05T09:11:58+00:00,SEC,10003796,2026-12-04,19:10:00,CT,Update 2,Texas,Georgia,25,Luke Dunham,Exempt,Exempt
+2026-12-05T09:11:58+00:00,SEC,10003796,2026-12-04,19:10:00,CT,Update 2,Texas,Georgia,19,MJ Morris,Available,NonExempt
