@@ -13453,6 +13453,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-05T00:38:35+00:00,2026-12-05T00:20Z,24,Los Angeles Chargers,LAC,4685553,Brenen Thompson,WR,Out,OUT,Hamstring,2026-12-13,"Thompson (hamstring) has been ruled out for Sunday's game against the Bucs, Noah Furtado of The Athletic reports."
 2026-12-05T00:38:35+00:00,2026-12-05T00:20Z,16,Minnesota Vikings,MIN,3728281,Blake Cashman,LB,Out,OUT,Back,2026-12-10,"Cashman (back) has been ruled out ahead of Sunday's game against the Panthers, Craig Peters of the Vikings' official site reports."
 2026-12-05T00:38:35+00:00,2026-12-05T00:21Z,26,Seattle Seahawks,SEA,2977187,Cooper Kupp,WR,Questionable,QUESTIONABLE,Hip,2026-12-07,"Kupp (hip) did not participate in Friday's practice, John Boyle of the Seahawks' official site reports."
+2026-12-05T22:08:40+00:00,2026-12-05T00:21Z,26,Seattle Seahawks,SEA,2977187,Cooper Kupp,WR,Active,,,,"Kupp (hip) did not participate in Friday's practice, John Boyle of the Seahawks' official site reports."
 2026-12-05T00:38:35+00:00,2026-12-05T00:21Z,26,Seattle Seahawks,SEA,3129308,Quenton Nelson,G,Active,,,,
 2026-12-05T00:38:35+00:00,2026-12-05T00:21Z,26,Seattle Seahawks,SEA,4430838,Rylie Mills,DT,Active,,,,
 2026-12-05T00:53:32+00:00,2026-12-05T00:22Z,3,Chicago Bears,CHI,4361093,Kyler Gordon,CB,Questionable,QUESTIONABLE,Left Shoulder,2026-12-06,Gordon (shoulder) is questionable for Sunday's game against the Jaguars.
@@ -13604,3 +13605,11 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-05T21:53:31+00:00,2026-12-05T21:39Z,26,Seattle Seahawks,SEA,2971622,Leonard Williams,DT,Active,,,,
 2026-12-05T21:53:31+00:00,2026-12-05T21:39Z,26,Seattle Seahawks,SEA,3120358,Uchenna Nwosu,LB,Active,,,,
 2026-12-05T21:53:31+00:00,2026-12-05T21:42Z,17,New England Patriots,NE,4361432,Romeo Doubs,WR,Questionable,QUESTIONABLE,Shoulder,2026-12-06,"The Patriots activated Doubs (shoulder) from injured reserve Saturday, Mike Reiss of ESPN.com reports."
+2026-12-05T22:08:40+00:00,2026-12-05T21:49Z,6,Dallas Cowboys,DAL,4426485,Jonathan Mingo,WR,Out,OUT,Ankle,2026-12-20,out
+2026-12-05T22:08:40+00:00,2026-12-05T21:50Z,6,Dallas Cowboys,DAL,4870960,LT Overton,DT,Out,OUT,Shoulder,2026-12-20,out
+2026-12-05T22:08:40+00:00,2026-12-05T21:51Z,6,Dallas Cowboys,DAL,4808759,Camden Brown,WR,Active,,,,
+2026-12-05T22:08:40+00:00,2026-12-05T21:51Z,6,Dallas Cowboys,DAL,3929850,P.J. Locke,S,Active,,,,
+2026-12-05T22:08:40+00:00,2026-12-05T21:51Z,6,Dallas Cowboys,DAL,4040982,Quinnen Williams,DT,Active,,,,
+2026-12-05T22:08:40+00:00,2026-12-05T21:52Z,6,Dallas Cowboys,DAL,4242355,Jake Ferguson,TE,Out,OUT,Knee,2026-12-20,"Ferguson (knee/ankle) has been ruled out for Monday's game against the Seahawks, Tommy Yarrish of the Cowboys' official site reports."
+2026-12-05T22:08:40+00:00,2026-12-05T21:57Z,8,Detroit Lions,DET,4241411,Malcolm Rodriguez,LB,Injured Reserve,IR,Ankle,2027-01-03,ir
+2026-12-05T22:08:40+00:00,2026-12-05T21:59Z,4,Cincinnati Bengals,CIN,4259592,Sean Clifford,QB,Active,,,,The Bengals elevated Clifford from the practice squad to the active roster Saturday.
