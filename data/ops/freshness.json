@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-06T00:10:11.803879+00:00",
+      "detail": "market in 16s",
+      "mode": "NCAAF Saturday",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-06T00:10:11.665196+00:00",
+      "detail": "1 cards, 27 NFL cards, 54 NHL cards, 2 teams, 32 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-05T23:54:56.313700+00:00",
       "detail": "market in 17s",
       "mode": "NCAAF Saturday",
@@ -1281,24 +1294,12 @@
       "detail": "warehouse in 19s; nfl-ingest in 2s; nfl-warehouse in 14s; nhl-ingest in 10s; nhl-warehouse in 11s; nba-ingest in 1s; nba-warehouse in 1s; model in 105s; market in 14s; availability in 1s; polymarket in 68s; other-models in 1s; site in 6s",
       "name": "heavy",
       "ok": true
-    },
-    {
-      "at": "2026-12-04T09:12:40.640523+00:00",
-      "detail": "10 cards, 14 NFL cards, 54 NHL cards, 20 teams, 26 NFL teams",
-      "name": "build",
-      "ok": true
-    },
-    {
-      "at": "2026-12-04T09:12:40.639144+00:00",
-      "detail": "12 files",
-      "name": "social",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-05T23:54:56.159147+00:00",
-      "detail": "3 cards, 14 NFL cards, 58 NHL cards, 6 teams, 26 NFL teams",
+      "at": "2026-12-06T00:10:11.665196+00:00",
+      "detail": "1 cards, 27 NFL cards, 54 NHL cards, 2 teams, 32 NFL teams",
       "name": "build",
       "ok": true
     },
@@ -1309,8 +1310,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-05T23:54:56.313700+00:00",
-      "detail": "market in 17s",
+      "at": "2026-12-06T00:10:11.803879+00:00",
+      "detail": "market in 16s",
       "mode": "NCAAF Saturday",
       "name": "poll",
       "ok": true
@@ -1324,8 +1325,8 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-05T23:54:56.159147+00:00",
-      "detail": "3 cards, 14 NFL cards, 58 NHL cards, 6 teams, 26 NFL teams",
+      "at": "2026-12-06T00:10:11.665196+00:00",
+      "detail": "1 cards, 27 NFL cards, 54 NHL cards, 2 teams, 32 NFL teams",
       "name": "build",
       "ok": true
     },
@@ -1336,8 +1337,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-05T23:54:56.313700+00:00",
-      "detail": "market in 17s",
+      "at": "2026-12-06T00:10:11.803879+00:00",
+      "detail": "market in 16s",
       "mode": "NCAAF Saturday",
       "name": "poll",
       "ok": true
