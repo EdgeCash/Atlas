@@ -13928,6 +13928,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-06T20:08:46+00:00,2026-12-06T19:59Z,2,Buffalo Bills,BUF,3915487,Mike Danna,DE,Out,INACTIVE,Coach's Decision,,inactive
 2026-12-06T20:08:46+00:00,2026-12-06T19:59Z,2,Buffalo Bills,BUF,4684527,T.J. Sanders,DT,Out,INACTIVE,Shoulder,2026-12-06,inactive
 2026-12-06T20:08:46+00:00,2026-12-06T19:59Z,15,Miami Dolphins,MIA,3932335,Zayne Anderson,S,Active,,,,Anderson (neck) is active for Sunday's game against the Broncos.
+2026-12-06T20:23:50+00:00,2026-12-06T20:00Z,16,Minnesota Vikings,MIN,4429205,Jordan Addison,WR,Active,,,,"Addison (thumb) is active for Sunday's game against the Panthers, Ben Goessling of The Minnesota Star Tribune reports."
 2026-12-06T20:08:46+00:00,2026-12-06T20:00Z,17,New England Patriots,NE,4259646,Alijah Vera-Tucker,G,Active,,,,
 2026-12-06T20:08:46+00:00,2026-12-06T20:00Z,17,New England Patriots,NE,3916923,Carlton Davis III,CB,Out,INACTIVE,Knee,2026-12-10,inactive
 2026-12-06T20:08:46+00:00,2026-12-06T20:00Z,17,New England Patriots,NE,4368113,Charles Woods,CB,Active,,,,
@@ -13939,3 +13940,27 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-06T20:08:46+00:00,2026-12-06T20:00Z,17,New England Patriots,NE,4606666,Karon Prunty,CB,Out,INACTIVE,Coach's Decision,,inactive
 2026-12-06T20:08:46+00:00,2026-12-06T20:00Z,17,New England Patriots,NE,4565293,Marcus Bryant,OT,Out,INACTIVE,Coach's Decision,,inactive
 2026-12-06T20:08:46+00:00,2026-12-06T20:01Z,30,Jacksonville Jaguars,JAX,4576129,Jalen McLeod,LB,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-14,"McLeod has entered the league's concussion protocol and has been ruled out for the rest of Sunday's game against the Bears, John Oehser of the Jaguars' official"
+2026-12-06T20:23:50+00:00,2026-12-06T20:02Z,17,New England Patriots,NE,4361432,Romeo Doubs,WR,Active,,,,"Doubs (shoulder) is listed as active for Sunday's game against the Bills, Mark Daniels of MassLive.com reports."
+2026-12-06T20:23:50+00:00,2026-12-06T20:03Z,2,Buffalo Bills,BUF,4635008,Keon Coleman,WR,Out,INACTIVE,Coach's Decision,2026-12-13,Coleman (coach's decision) is inactive for Sunday's game against the Patriots.
+2026-12-06T20:23:50+00:00,2026-12-06T20:03Z,17,New England Patriots,NE,4245273,Christian Elliss,LB,Active,,,,Elliss (foot) is active for Sunday's game against the Bills.
+2026-12-06T20:23:50+00:00,2026-12-06T20:04Z,3,Chicago Bears,CHI,4240459,Josh Blackwell,CB,Questionable,QUESTIONABLE,Ankle,2026-12-13,Blackwell (ankle) has been ruled out for the remainder of Sunday's game against the Jaguars.
+2026-12-06T20:23:50+00:00,2026-12-06T20:04Z,16,Minnesota Vikings,MIN,3728281,Blake Cashman,LB,Out,INACTIVE,Back,2026-12-10,inactive
+2026-12-06T20:23:50+00:00,2026-12-06T20:04Z,16,Minnesota Vikings,MIN,2573079,Carson Wentz,QB,Out,INACTIVE,Coach's Decision,2026-12-10,inactive
+2026-12-06T20:23:50+00:00,2026-12-06T20:04Z,16,Minnesota Vikings,MIN,4361985,Christian Darrisaw,OT,Active,,,,
+2026-12-06T20:23:50+00:00,2026-12-06T20:04Z,16,Minnesota Vikings,MIN,4367995,Henry Byrd,G,Out,INACTIVE,Coach's Decision,2026-12-10,inactive
+2026-12-06T20:23:50+00:00,2026-12-06T20:04Z,16,Minnesota Vikings,MIN,4044540,Isaiah Rodgers,CB,Out,INACTIVE,Thigh,2026-12-10,inactive
+2026-12-06T20:23:50+00:00,2026-12-06T20:04Z,16,Minnesota Vikings,MIN,4573398,Max Brosmer,QB,Out,INACTIVE,Coach's Decision,2026-12-10,inactive
+2026-12-06T20:23:50+00:00,2026-12-06T20:04Z,16,Minnesota Vikings,MIN,4430656,Myles Price,WR,Out,INACTIVE,Groin,2026-12-10,inactive
+2026-12-06T20:23:50+00:00,2026-12-06T20:05Z,29,Carolina Panthers,CAR,4678008,Jonathon Brooks,RB,Active,,,,"Brooks (groin) is active for Sunday's Week 13 matchup against the Vikings, Darin Gantt of the team's official site reports."
+2026-12-06T20:23:50+00:00,2026-12-06T20:05Z,30,Jacksonville Jaguars,JAX,4683347,Caleb Ransaw,S,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-14,Ransaw (concussion) has been ruled out for the rest of Sunday's game against the Bears.
+2026-12-06T20:23:50+00:00,2026-12-06T20:08Z,29,Carolina Panthers,CAR,4602967,Aaron Hall,DT,Out,INACTIVE,Coach's Decision,2026-12-13,inactive
+2026-12-06T20:23:50+00:00,2026-12-06T20:08Z,29,Carolina Panthers,CAR,3117253,Bobby Okereke,LB,Active,,,,
+2026-12-06T20:23:50+00:00,2026-12-06T20:08Z,29,Carolina Panthers,CAR,4034948,Feleipe Franks,TE,Active,,,,
+2026-12-06T20:23:50+00:00,2026-12-06T20:08Z,29,Carolina Panthers,CAR,4870694,Monroe Freeling,OT,Active,,,,
+2026-12-06T20:23:50+00:00,2026-12-06T20:08Z,29,Carolina Panthers,CAR,4361429,Rasheed Walker,OT,Active,,,,
+2026-12-06T20:23:50+00:00,2026-12-06T20:08Z,29,Carolina Panthers,CAR,4874515,Sam Hecht,C,Out,INACTIVE,Coach's Decision,2026-12-13,inactive
+2026-12-06T20:23:50+00:00,2026-12-06T20:08Z,29,Carolina Panthers,CAR,4431077,TeRah Edwards,DT,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-06T20:23:50+00:00,2026-12-06T20:11Z,29,Carolina Panthers,CAR,4428993,Haynes King,QB,Out,INACTIVE,Coach's Decision,2026-12-13,"King (coach's decision) is inactive but will be the emergency third quarterback against the Vikings on Sunday, Darin Gantt of the Panthers' official site report"
+2026-12-06T20:23:50+00:00,2026-12-06T20:13Z,29,Carolina Panthers,CAR,4431588,Ja'Tavion Sanders,TE,Out,INACTIVE,Coach's Decision,2026-12-13,"Sanders (coach's decision) is inactive for Sunday's game against the Vikings, Darin Gantt of the Panthers' official site reports."
+2026-12-06T20:23:50+00:00,2026-12-06T20:13Z,30,Jacksonville Jaguars,JAX,4035791,Cole Van Lanen,OT,Questionable,QUESTIONABLE,Knee,2026-12-06,Van Lanen (knee) is questionable to return to Sunday's game against the Bears.
+2026-12-06T20:23:50+00:00,2026-12-06T20:14Z,19,New York Giants,NYG,4431321,Dru Phillips,CB,Questionable,QUESTIONABLE,Concussion,2026-12-06,questionable
