@@ -13953,6 +13953,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-06T20:23:50+00:00,2026-12-06T20:04Z,16,Minnesota Vikings,MIN,4430656,Myles Price,WR,Out,INACTIVE,Groin,2026-12-10,inactive
 2026-12-06T20:23:50+00:00,2026-12-06T20:05Z,29,Carolina Panthers,CAR,4678008,Jonathon Brooks,RB,Active,,,,"Brooks (groin) is active for Sunday's Week 13 matchup against the Vikings, Darin Gantt of the team's official site reports."
 2026-12-06T20:23:50+00:00,2026-12-06T20:05Z,30,Jacksonville Jaguars,JAX,4683347,Caleb Ransaw,S,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-14,Ransaw (concussion) has been ruled out for the rest of Sunday's game against the Bears.
+2026-12-06T20:38:34+00:00,2026-12-06T20:07Z,16,Minnesota Vikings,MIN,2573079,Carson Wentz,QB,Out,INACTIVE,Coach's Decision,2026-12-10,"Wentz (coach's decision) is inactive but will serve as the emergency third quarterback Sunday against the Panthers, Craig Peters of the Vikings' official site r"
 2026-12-06T20:23:50+00:00,2026-12-06T20:08Z,29,Carolina Panthers,CAR,4602967,Aaron Hall,DT,Out,INACTIVE,Coach's Decision,2026-12-13,inactive
 2026-12-06T20:23:50+00:00,2026-12-06T20:08Z,29,Carolina Panthers,CAR,3117253,Bobby Okereke,LB,Active,,,,
 2026-12-06T20:23:50+00:00,2026-12-06T20:08Z,29,Carolina Panthers,CAR,4034948,Feleipe Franks,TE,Active,,,,
@@ -13960,7 +13961,19 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-06T20:23:50+00:00,2026-12-06T20:08Z,29,Carolina Panthers,CAR,4361429,Rasheed Walker,OT,Active,,,,
 2026-12-06T20:23:50+00:00,2026-12-06T20:08Z,29,Carolina Panthers,CAR,4874515,Sam Hecht,C,Out,INACTIVE,Coach's Decision,2026-12-13,inactive
 2026-12-06T20:23:50+00:00,2026-12-06T20:08Z,29,Carolina Panthers,CAR,4431077,TeRah Edwards,DT,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-06T20:38:34+00:00,2026-12-06T20:09Z,16,Minnesota Vikings,MIN,4361985,Christian Darrisaw,OT,Active,,,,"Darrisaw (shoulder) is active for Sunday's game against the Panthers, Craig Peters of the Vikings' official site reports."
+2026-12-06T20:38:34+00:00,2026-12-06T20:09Z,16,Minnesota Vikings,MIN,4430656,Myles Price,WR,Out,INACTIVE,Groin,2026-12-10,"Price (groin) is inactive for Sunday's game against the Panthers, Craig Peters of the Vikings' official site reports."
 2026-12-06T20:23:50+00:00,2026-12-06T20:11Z,29,Carolina Panthers,CAR,4428993,Haynes King,QB,Out,INACTIVE,Coach's Decision,2026-12-13,"King (coach's decision) is inactive but will be the emergency third quarterback against the Vikings on Sunday, Darin Gantt of the Panthers' official site report"
 2026-12-06T20:23:50+00:00,2026-12-06T20:13Z,29,Carolina Panthers,CAR,4431588,Ja'Tavion Sanders,TE,Out,INACTIVE,Coach's Decision,2026-12-13,"Sanders (coach's decision) is inactive for Sunday's game against the Vikings, Darin Gantt of the Panthers' official site reports."
 2026-12-06T20:23:50+00:00,2026-12-06T20:13Z,30,Jacksonville Jaguars,JAX,4035791,Cole Van Lanen,OT,Questionable,QUESTIONABLE,Knee,2026-12-06,Van Lanen (knee) is questionable to return to Sunday's game against the Bears.
 2026-12-06T20:23:50+00:00,2026-12-06T20:14Z,19,New York Giants,NYG,4431321,Dru Phillips,CB,Questionable,QUESTIONABLE,Concussion,2026-12-06,questionable
+2026-12-06T20:38:34+00:00,2026-12-06T20:17Z,29,Carolina Panthers,CAR,3117253,Bobby Okereke,LB,Active,,,,"Okereke (foot) is active for Sunday's game against the Vikings, Darin Gantt of the Panthers' official site reports."
+2026-12-06T20:38:34+00:00,2026-12-06T20:18Z,2,Buffalo Bills,BUF,4684527,T.J. Sanders,DT,Out,INACTIVE,Shoulder,2026-12-13,Sanders (shoulder) is inactive for Sunday's game against the Patriots.
+2026-12-06T20:38:34+00:00,2026-12-06T20:19Z,19,New York Giants,NYG,4431321,Dru Phillips,CB,Questionable,QUESTIONABLE,Head Concussion,2026-12-06,"Phillips is being evaluated for a possible concussion and is questionable to return to Sunday's game against the 49ers, Dan Salomone of the Giants' official sit"
+2026-12-06T20:38:34+00:00,2026-12-06T20:20Z,29,Carolina Panthers,CAR,4361429,Rasheed Walker,OT,Active,,,,"Walker (groin) is active for Sunday's game against the Vikings, Darin Gantt of the Panthers' official site reports."
+2026-12-06T20:38:34+00:00,2026-12-06T20:21Z,2,Buffalo Bills,BUF,4379778,Christian Benford,CB,Active,,,,Benford (groin) is active for Sunday's game against the Patriots.
+2026-12-06T20:38:34+00:00,2026-12-06T20:23Z,29,Carolina Panthers,CAR,4870694,Monroe Freeling,OT,Active,,,,"Freeling (knee) is active for Sunday's game against the Vikings, Darin Gantt of the Panthers' official site reports."
+2026-12-06T20:38:34+00:00,2026-12-06T20:25Z,17,New England Patriots,NE,4685298,Will Campbell,OT,Active,,,,Campbell (ankle) is active for Sunday's game against the Bills.
+2026-12-06T20:38:34+00:00,2026-12-06T20:28Z,19,New York Giants,NYG,4921249,Colton Hood,CB,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-06,questionable
+2026-12-06T20:38:34+00:00,2026-12-06T20:30Z,9,Green Bay Packers,GB,4242390,Aaron Banks,G,Questionable,QUESTIONABLE,Elbow,2026-12-06,Banks (elbow) is questionable to return to Sunday's game against the Saints.
+2026-12-06T20:38:34+00:00,2026-12-06T20:34Z,5,Cleveland Browns,CLE,4876017,Carson Schwesinger,LB,Questionable,QUESTIONABLE,Right Leg,2026-12-13,questionable
