@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-06T17:09:15.097211+00:00",
+      "detail": "market in 14s",
+      "mode": "NFL Sunday",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-06T17:09:14.962858+00:00",
+      "detail": "1 cards, 27 NFL cards, 55 NHL cards, 2 teams, 32 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-06T16:54:46.878273+00:00",
       "detail": "market in 18s",
       "mode": "NFL Sunday",
@@ -1283,23 +1296,11 @@
       "detail": "6 cards, 14 NFL cards, 63 NHL cards, 12 teams, 26 NFL teams",
       "name": "build",
       "ok": true
-    },
-    {
-      "at": "2026-12-05T09:13:25.020263+00:00",
-      "detail": "6 cards, 14 NFL cards, 63 NHL cards, 12 teams, 26 NFL teams",
-      "name": "build",
-      "ok": true
-    },
-    {
-      "at": "2026-12-05T09:13:25.018533+00:00",
-      "detail": "12 files",
-      "name": "social",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-06T16:54:46.695131+00:00",
+      "at": "2026-12-06T17:09:14.962858+00:00",
       "detail": "1 cards, 27 NFL cards, 55 NHL cards, 2 teams, 32 NFL teams",
       "name": "build",
       "ok": true
@@ -1311,8 +1312,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-06T16:54:46.878273+00:00",
-      "detail": "market in 18s",
+      "at": "2026-12-06T17:09:15.097211+00:00",
+      "detail": "market in 14s",
       "mode": "NFL Sunday",
       "name": "poll",
       "ok": true
@@ -1326,7 +1327,7 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-06T16:54:46.695131+00:00",
+      "at": "2026-12-06T17:09:14.962858+00:00",
       "detail": "1 cards, 27 NFL cards, 55 NHL cards, 2 teams, 32 NFL teams",
       "name": "build",
       "ok": true
@@ -1338,8 +1339,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-06T16:54:46.878273+00:00",
-      "detail": "market in 18s",
+      "at": "2026-12-06T17:09:15.097211+00:00",
+      "detail": "market in 14s",
       "mode": "NFL Sunday",
       "name": "poll",
       "ok": true
