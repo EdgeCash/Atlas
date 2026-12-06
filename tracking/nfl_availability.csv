@@ -13675,6 +13675,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-06T14:53:54+00:00,2026-12-06T14:35Z,25,San Francisco 49ers,SF,2971282,DeForest Buckner,DT,Questionable,QUESTIONABLE,Neck Stinger,2026-12-06,"Buckner (neck) remains listed questionable for Sunday's game against the Giants but is expected to play, Adam Schefter of ESPN reports."
 2026-12-06T17:08:36+00:00,2026-12-06T14:35Z,25,San Francisco 49ers,SF,2971282,DeForest Buckner,DT,Active,,,,"Buckner (neck) remains listed questionable for Sunday's game against the Giants but is expected to play, Adam Schefter of ESPN reports."
 2026-12-06T15:08:42+00:00,2026-12-06T15:01Z,17,New England Patriots,NE,4685298,Will Campbell,OT,Questionable,QUESTIONABLE,Ankle,2026-12-06,"Campbell (ankle) is questionable for Sunday's game against the Bills but is expected to play, Ian Rapoport of NFL Network reports."
+2026-12-06T20:08:46+00:00,2026-12-06T15:01Z,17,New England Patriots,NE,4685298,Will Campbell,OT,Active,,,,"Campbell (ankle) is questionable for Sunday's game against the Bills but is expected to play, Ian Rapoport of NFL Network reports."
 2026-12-06T15:23:39+00:00,2026-12-06T15:02Z,5,Cleveland Browns,CLE,4832800,Denzel Boston,WR,Questionable,QUESTIONABLE,Quadriceps,2026-12-06,"Boston (quadriceps), who is listed as questionable for Sunday's game against the Bengals, looked good during his pregame workout and has a real chance to play, "
 2026-12-06T15:38:59+00:00,2026-12-06T15:21Z,5,Cleveland Browns,CLE,3122840,Deshaun Watson,QB,Injured Reserve,IR,Left Knee - ACL Surgery,2027-02-15,"Watson, who underwent surgery Monday to repair a tibial plateau fracture and a torn LCL in his left knee, is slated to have a second operation in March to repai"
 2026-12-06T16:23:45+00:00,2026-12-06T16:18Z,10,Tennessee Titans,TEN,4871023,Carnell Tate,WR,Questionable,QUESTIONABLE,Shoulder,2026-12-06,"Tate (shoulder/neck) remains listed as questionable but is expected to play in Sunday's game against the Commanders, Cameron Wolfe of NFL Network reports."
@@ -13899,6 +13900,12 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-06T19:53:51+00:00,2026-12-06T19:41Z,22,Arizona Cardinals,ARI,4698113,Max Melton,CB,Out,INACTIVE,Foot,2026-12-20,inactive
 2026-12-06T19:53:51+00:00,2026-12-06T19:41Z,22,Arizona Cardinals,ARI,4244606,Zaven Collins,LB,Active,,,,
 2026-12-06T19:53:51+00:00,2026-12-06T19:41Z,3,Chicago Bears,CHI,4240459,Josh Blackwell,CB,Questionable,QUESTIONABLE,Undisclosed,2026-12-06,"Blackwell (undisclosed) was carted off during Sunday's game against the Jaguars, Kevin Fishbain of The Athletic reports."
+2026-12-06T20:08:46+00:00,2026-12-06T19:45Z,18,New Orleans Saints,NO,5081999,CJ Donaldson,RB,Questionable,QUESTIONABLE,Right Knee,2026-12-13,"Donaldson (knee) has been ruled out for the rest of Sunday's game against the Packers, Ross Jackson of WWL-TV reports."
+2026-12-06T20:08:46+00:00,2026-12-06T19:47Z,18,New Orleans Saints,NO,4698597,Barion Brown,WR,Questionable,QUESTIONABLE,Left Knee,2026-12-13,"Brown (knee) has been ruled out for the remainder of Sunday's game against Green Bay, Ross Jackson of WWL-TV reports."
+2026-12-06T20:08:46+00:00,2026-12-06T19:47Z,21,Philadelphia Eagles,PHI,4879250,Cole Payton,QB,Out,INACTIVE,Coach's Decision,2026-12-13,Payton (coach's decision) is inactive but will serve as the Eagles' emergency third quarterback against the Cardinals on Sunday.
+2026-12-06T20:08:46+00:00,2026-12-06T19:48Z,22,Arizona Cardinals,ARI,5151948,Joey Aguilar,QB,Out,INACTIVE,Coach's Decision,2026-12-20,"Aguilar (coach's decision) is inactive but will serve as the emergency third quarterback against the Eagles on Sunday, Darren Urban of the Cardinals' official s"
+2026-12-06T20:08:46+00:00,2026-12-06T19:50Z,22,Arizona Cardinals,ARI,4361272,Eku Leota,LB,Out,INACTIVE,Ribs,2026-12-20,"Leota (ribs) is inactive for Sunday's game against the Eagles, Darren Urban of the Cardinals' official site reports."
+2026-12-06T20:08:46+00:00,2026-12-06T19:50Z,22,Arizona Cardinals,ARI,4244606,Zaven Collins,LB,Active,,,,"Collins (hip) is active for Sunday's game against the Eagles, Darren Urban of the Cardinals' official site reports."
 2026-12-06T19:53:51+00:00,2026-12-06T19:51Z,15,Miami Dolphins,MIA,4040537,Aaron Brewer,C,Active,,,,
 2026-12-06T19:53:51+00:00,2026-12-06T19:51Z,15,Miami Dolphins,MIA,4271632,Austin Jackson,OT,Out,INACTIVE,Elbow,2026-12-13,inactive
 2026-12-06T19:53:51+00:00,2026-12-06T19:51Z,15,Miami Dolphins,MIA,2977680,Bradley Pinion,P,Out,INACTIVE,Right Groin,2026-12-13,inactive
@@ -13908,3 +13915,27 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-06T19:53:51+00:00,2026-12-06T19:51Z,15,Miami Dolphins,MIA,4912052,Justin Joly,TE,Out,INACTIVE,Coach's Decision,,inactive
 2026-12-06T19:53:51+00:00,2026-12-06T19:51Z,15,Miami Dolphins,MIA,4259804,Willie Gay Jr.,LB,Out,INACTIVE,Neck,2026-12-06,inactive
 2026-12-06T19:53:51+00:00,2026-12-06T19:51Z,15,Miami Dolphins,MIA,3932335,Zayne Anderson,S,Active,,,,
+2026-12-06T20:08:46+00:00,2026-12-06T19:52Z,22,Arizona Cardinals,ARI,4698113,Max Melton,CB,Out,INACTIVE,Foot,2026-12-20,"Melton (foot) is inactive for Sunday's game against the Eagles, Darren Urban of the Cardinals' official site reports."
+2026-12-06T20:08:46+00:00,2026-12-06T19:53Z,22,Arizona Cardinals,ARI,4367199,Jon Gaines II,G,Out,INACTIVE,Ankle,2026-12-20,"Gaines (ankle) is inactive for Sunday's game against the Eagles, Darren Urban of the Cardinals' official site reports."
+2026-12-06T20:08:46+00:00,2026-12-06T19:54Z,1,Atlanta Falcons,ATL,4431210,Beaux Collins,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-13,"Collins (concussion) has been ruled out for the rest of Sunday's game against the Lions, William McFadden of the Falcons' official site reports."
+2026-12-06T20:08:46+00:00,2026-12-06T19:55Z,7,Denver Broncos,DEN,4241820,Sam Ehlinger,QB,Out,INACTIVE,Coach's Decision,2026-12-13,Ehlinger (coach's decision) is inactive but will serve as the Broncos' emergency third quarterback against the Dolphins on Sunday.
+2026-12-06T20:08:46+00:00,2026-12-06T19:56Z,15,Miami Dolphins,MIA,4360488,JuJu Brents,CB,Out,INACTIVE,Neck,2026-12-13,Brents (neck/shoulder) is inactive for Sunday's game against the Broncos.
+2026-12-06T20:08:46+00:00,2026-12-06T19:58Z,2,Buffalo Bills,BUF,4635008,Keon Coleman,WR,Out,INACTIVE,Coach's Decision,2026-12-13,inactive
+2026-12-06T20:08:46+00:00,2026-12-06T19:58Z,15,Miami Dolphins,MIA,4259804,Willie Gay Jr.,LB,Out,INACTIVE,Neck,2026-12-13,Gay (neck) is inactive for Sunday's game against Denver.
+2026-12-06T20:08:46+00:00,2026-12-06T19:59Z,2,Buffalo Bills,BUF,4379778,Christian Benford,CB,Active,,,,
+2026-12-06T20:08:46+00:00,2026-12-06T19:59Z,2,Buffalo Bills,BUF,5076951,Jalon Kilgore,S,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-06T20:08:46+00:00,2026-12-06T19:59Z,2,Buffalo Bills,BUF,4869533,Jude Bowry,OT,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-06T20:08:46+00:00,2026-12-06T19:59Z,2,Buffalo Bills,BUF,3915487,Mike Danna,DE,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-06T20:08:46+00:00,2026-12-06T19:59Z,2,Buffalo Bills,BUF,4684527,T.J. Sanders,DT,Out,INACTIVE,Shoulder,2026-12-06,inactive
+2026-12-06T20:08:46+00:00,2026-12-06T19:59Z,15,Miami Dolphins,MIA,3932335,Zayne Anderson,S,Active,,,,Anderson (neck) is active for Sunday's game against the Broncos.
+2026-12-06T20:08:46+00:00,2026-12-06T20:00Z,17,New England Patriots,NE,4259646,Alijah Vera-Tucker,G,Active,,,,
+2026-12-06T20:08:46+00:00,2026-12-06T20:00Z,17,New England Patriots,NE,3916923,Carlton Davis III,CB,Out,INACTIVE,Knee,2026-12-10,inactive
+2026-12-06T20:08:46+00:00,2026-12-06T20:00Z,17,New England Patriots,NE,4368113,Charles Woods,CB,Active,,,,
+2026-12-06T20:08:46+00:00,2026-12-06T20:00Z,17,New England Patriots,NE,4372030,Christian Barmore,DT,Out,INACTIVE,Knee,2026-12-10,inactive
+2026-12-06T20:08:46+00:00,2026-12-06T20:00Z,17,New England Patriots,NE,4245273,Christian Elliss,LB,Active,,,,
+2026-12-06T20:08:46+00:00,2026-12-06T20:00Z,17,New England Patriots,NE,4431526,Dametrious Crownover,OT,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-06T20:08:46+00:00,2026-12-06T20:00Z,17,New England Patriots,NE,4431452,Drake Maye,QB,Out,INACTIVE,Right Lower Leg Fracture,2026-12-27,inactive
+2026-12-06T20:08:46+00:00,2026-12-06T20:00Z,17,New England Patriots,NE,4599198,Jared Wilson,C,Active,,,,
+2026-12-06T20:08:46+00:00,2026-12-06T20:00Z,17,New England Patriots,NE,4606666,Karon Prunty,CB,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-06T20:08:46+00:00,2026-12-06T20:00Z,17,New England Patriots,NE,4565293,Marcus Bryant,OT,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-06T20:08:46+00:00,2026-12-06T20:01Z,30,Jacksonville Jaguars,JAX,4576129,Jalen McLeod,LB,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-14,"McLeod has entered the league's concussion protocol and has been ruled out for the rest of Sunday's game against the Bears, John Oehser of the Jaguars' official"
