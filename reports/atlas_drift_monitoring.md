@@ -1,6 +1,6 @@
 # Atlas Drift Monitoring
 
-*Generated 2026-12-07 12:24 UTC by `python -m atlas.live check`. Every alarm compares
+*Generated 2026-12-07 13:23 UTC by `python -m atlas.live check`. Every alarm compares
 the most recent week of the record against its own history.*
 
 ---
@@ -14,7 +14,7 @@ worse problem than the drift it was watching for.
 | Alarm | Severity | Observed | Threshold | Detail |
 |---|---|---|---|---|
 | signal volume | alarm | -0.9000 | 0.5 | week 15: 2 signals against 20 the week before (-90%) |
-| silence | ok | 2.3022 | 7 | last signal 2.3 days ago (2026-12-05) |
+| silence | ok | 2.3436 | 7 | last signal 2.3 days ago (2026-12-05) |
 | single book | alarm | 1.0000 | 1 | 100% of signals from book 'DraftKings' (1 distinct) |
 | single market | ok | 0.5000 | 1 | 50% of signals from market 'margin' (2 distinct) |
 | model output (margin) | ok | n/a | 3 | 1 recent / 552 prior rows; too few to compare |
@@ -68,9 +68,9 @@ newest week never finds.
 | 2026-w10 | signals | 124 | 124 | 0 | 0 | yes | exact match |
 | 2026-w10 | grades | 124 | 124 | 0 | 0 | yes | exact match |
 | 2026-w10 | statistics | 16 | 16 | 0 | 0 | yes | recomputed from the replayed grades |
-| 2026-w14 | signals | 20 | 4 | 16 | 0 | no | entry_line: 7; disagreement: 7; direction: 2 |
-| 2026-w14 | grades | 20 | 20 | 0 | 0 | yes | exact match |
-| 2026-w14 | statistics | 8 | 8 | 0 | 0 | yes | recomputed from the replayed grades |
+| 2026-w11 | signals | 134 | 133 | 0 | 1 | no | exact match |
+| 2026-w11 | grades | 134 | 134 | 0 | 0 | yes | exact match |
+| 2026-w11 | statistics | 16 | 16 | 0 | 0 | yes | recomputed from the replayed grades |
 
 A **signals** mismatch means the record is not reproducible. A **grades**
 mismatch means the grading logic changed under a published number. A
