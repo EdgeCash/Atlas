@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-07T23:54:13.640988+00:00",
+      "detail": "market in 17s",
+      "mode": "Monday night",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-07T23:54:13.464103+00:00",
+      "detail": "1 cards, 16 NFL cards, 53 NHL cards, 2 teams, 31 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-07T23:39:31.574817+00:00",
       "detail": "market in 19s",
       "mode": "Monday night",
@@ -1283,23 +1296,11 @@
       "detail": "1 cards, 27 NFL cards, 55 NHL cards, 2 teams, 32 NFL teams",
       "name": "build",
       "ok": true
-    },
-    {
-      "at": "2026-12-06T09:15:49.784914+00:00",
-      "detail": "1 cards, 27 NFL cards, 55 NHL cards, 2 teams, 32 NFL teams",
-      "name": "build",
-      "ok": true
-    },
-    {
-      "at": "2026-12-06T09:15:49.782688+00:00",
-      "detail": "2 files",
-      "name": "social",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-07T23:39:31.436676+00:00",
+      "at": "2026-12-07T23:54:13.464103+00:00",
       "detail": "1 cards, 16 NFL cards, 53 NHL cards, 2 teams, 31 NFL teams",
       "name": "build",
       "ok": true
@@ -1311,8 +1312,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-07T23:39:31.574817+00:00",
-      "detail": "market in 19s",
+      "at": "2026-12-07T23:54:13.640988+00:00",
+      "detail": "market in 17s",
       "mode": "Monday night",
       "name": "poll",
       "ok": true
@@ -1326,7 +1327,7 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-07T23:39:31.436676+00:00",
+      "at": "2026-12-07T23:54:13.464103+00:00",
       "detail": "1 cards, 16 NFL cards, 53 NHL cards, 2 teams, 31 NFL teams",
       "name": "build",
       "ok": true
@@ -1338,8 +1339,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-07T23:39:31.574817+00:00",
-      "detail": "market in 19s",
+      "at": "2026-12-07T23:54:13.640988+00:00",
+      "detail": "market in 17s",
       "mode": "Monday night",
       "name": "poll",
       "ok": true
