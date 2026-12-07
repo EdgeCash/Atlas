@@ -13668,6 +13668,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-06T14:08:39+00:00,2026-12-06T13:45Z,4,Cincinnati Bengals,CIN,3915511,Joe Burrow,QB,Questionable,QUESTIONABLE,Ankle Soreness,2026-12-06,"Burrow (ankle) is in line to start Sunday's game against the Browns, Adam Schefter of ESPN reports."
 2026-12-06T16:53:48+00:00,2026-12-06T13:45Z,4,Cincinnati Bengals,CIN,3915511,Joe Burrow,QB,Active,,,,"Burrow (ankle) is in line to start Sunday's game against the Browns, Adam Schefter of ESPN reports."
 2026-12-06T14:08:39+00:00,2026-12-06T13:58Z,23,Pittsburgh Steelers,PIT,4361411,Pat Freiermuth,TE,Questionable,QUESTIONABLE,Illness,2026-12-06,"Freiermuth is expected to play Sunday night against the Texans, Ian Rapoport of NFL Network reports."
+2026-12-07T00:08:37+00:00,2026-12-06T13:58Z,23,Pittsburgh Steelers,PIT,4361411,Pat Freiermuth,TE,Active,,,,"Freiermuth (illness) is expected to play Sunday night against the Texans, Ian Rapoport of NFL Network reports."
 2026-12-06T14:23:50+00:00,2026-12-06T14:09Z,23,Pittsburgh Steelers,PIT,4035687,Michael Pittman Jr.,WR,Questionable,QUESTIONABLE,Foot,2026-12-06,"Pittman (foot) is expected to play in Sunday night's 8:20 pm ET game against the Texans, Ian Rapoport of NFL Network reports."
 2026-12-06T14:23:50+00:00,2026-12-06T14:13Z,25,San Francisco 49ers,SF,16737,Mike Evans,WR,Questionable,QUESTIONABLE,Achilles Tendinitis,2026-12-06,"Evans (Achilles) remains listed as questionable but will play in Sunday's game against the Giants, Adam Schefter of ESPN reports."
 2026-12-06T14:53:54+00:00,2026-12-06T14:32Z,19,New York Giants,NYG,4725996,Abdul Carter,LB,Questionable,QUESTIONABLE,Neck,2026-12-06,"Carter (neck), who is listed as questionable for Sunday's game against the 49ers, is expected to go through a pregame workout before the Giants decide on his st"
@@ -14063,3 +14064,28 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-06T23:53:54+00:00,2026-12-06T23:36Z,18,New Orleans Saints,NO,4036131,Noah Fant,TE,Active,,,,Fant caught three of four targets for 20 yards and a touchdown during the Saints' 33-20 loss to the Packers on Sunday.
 2026-12-06T23:53:54+00:00,2026-12-06T23:38Z,4,Cincinnati Bengals,CIN,4362238,Chase Brown,RB,Active,,,,Brown rushed four times for 26 yards and brought in four of five targets for 37 yards in the Bengals' 27-10 loss to the Browns on Sunday.
 2026-12-06T23:53:54+00:00,2026-12-06T23:42Z,10,Tennessee Titans,TEN,4883647,Elic Ayomanor,WR,Active,,,,Ayomanor brought in both of his targets for 24 yards and a touchdown during the Titans' 27-20 win over the Commanders on Sunday.
+2026-12-07T00:08:37+00:00,2026-12-06T23:47Z,15,Miami Dolphins,MIA,4433974,Rodney McGraw,DE,Questionable,QUESTIONABLE,Ankle,2026-12-13,McGraw (ankle) has been ruled out for the remainder of Sunday's game against the Broncos.
+2026-12-07T00:08:37+00:00,2026-12-06T23:47Z,25,San Francisco 49ers,SF,4040612,Luke Farrell,TE,Active,,,,Farrell caught both of his targets for 18 yards and a touchdown during Sunday's 33-23 win over the Giants.
+2026-12-07T00:08:37+00:00,2026-12-06T23:48Z,5,Cleveland Browns,CLE,4432762,Shedeur Sanders,QB,Active,,,,Sanders completed 14 of 21 passes for 209 yards with two touchdowns and no interceptions and rushed 11 times for 75 yards in the Browns' 27-10 win over the Beng
+2026-12-07T00:08:37+00:00,2026-12-06T23:48Z,27,Tampa Bay Buccaneers,TB,3052587,Baker Mayfield,QB,Active,,,,Mayfield completed 19 of 27 passes for 234 yards and a touchdown with an interception in Sunday's 20-12 win over the Chargers. He added 20 rushing yards and a T
+2026-12-07T00:08:37+00:00,2026-12-06T23:51Z,9,Green Bay Packers,GB,4259305,Bo Melton,WR,Active,,,,Melton brought in one of three passes for a 15-yard touchdown during the Packers' 33-20 win over the Saints on Sunday.
+2026-12-07T00:08:37+00:00,2026-12-06T23:52Z,34,Houston Texans,HOU,4432708,Marvin Harrison Jr.,WR,Active,,,,Harrison (hamstring) is listed as active Sunday at Pittsburgh.
+2026-12-07T00:08:37+00:00,2026-12-06T23:53Z,2,Buffalo Bills,BUF,4259166,Terrel Bernard,LB,Questionable,QUESTIONABLE,Hip,2026-12-06,Bernard (hip) is probable to return to Sunday's game against the Patriots.
+2026-12-07T00:08:37+00:00,2026-12-06T23:54Z,34,Houston Texans,HOU,4366031,Tank Dell,WR,Active,,,,Dell (shoulder) is active for Sunday's game in Pittsburgh.
+2026-12-07T00:08:37+00:00,2026-12-06T23:56Z,34,Houston Texans,HOU,4432699,Blake Fisher,OT,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-07T00:08:37+00:00,2026-12-06T23:56Z,34,Houston Texans,HOU,3121595,Braden Smith,OT,Out,INACTIVE,Coach's Decision,2026-12-13,inactive
+2026-12-07T00:08:37+00:00,2026-12-06T23:56Z,34,Houston Texans,HOU,2976560,Danielle Hunter,DE,Out,INACTIVE,Hamstring Strain,2026-12-13,inactive
+2026-12-07T00:08:37+00:00,2026-12-06T23:56Z,34,Houston Texans,HOU,4033812,Jake Hansen,LB,Out,INACTIVE,Back,2026-12-13,inactive
+2026-12-07T00:08:37+00:00,2026-12-06T23:56Z,34,Houston Texans,HOU,4429022,Kayshon Boutte,WR,Out,INACTIVE,Hip,2026-12-13,inactive
+2026-12-07T00:08:37+00:00,2026-12-06T23:56Z,34,Houston Texans,HOU,4372716,Nikko Remigio,WR,Out,INACTIVE,Concussion Concussion,2026-12-13,inactive
+2026-12-07T00:08:37+00:00,2026-12-06T23:56Z,34,Houston Texans,HOU,3045474,Wyatt Teller,G,Out,INACTIVE,Coach's Decision,2026-12-13,inactive
+2026-12-07T00:08:37+00:00,2026-12-06T23:57Z,27,Tampa Bay Buccaneers,TB,4567750,Emeka Egbuka,WR,Active,,,,Egbuka caught five of seven targets for 57 yards in Sunday's 20-12 win over the Chargers.
+2026-12-07T00:08:37+00:00,2026-12-06T23:58Z,5,Cleveland Browns,CLE,4870653,KC Concepcion,WR,Active,,,,Concepcion secured all three targets for 84 yards and a touchdown in the Browns' 27-10 win over the Bengals on Sunday.
+2026-12-07T00:08:37+00:00,2026-12-06T23:58Z,30,Jacksonville Jaguars,JAX,4432773,Brian Thomas Jr.,WR,Active,,,,Thomas failed to catch any of his three targets during Sunday's 27-9 loss to the Bears.
+2026-12-07T00:08:37+00:00,2026-12-06T23:59Z,24,Los Angeles Chargers,LAC,4429025,Quentin Johnston,WR,Active,,,,Johnston caught two of four passes for 19 yards during the Chargers' 20-12 loss to the Buccaneers on Sunday.
+2026-12-07T00:08:37+00:00,2026-12-07T00:00Z,23,Pittsburgh Steelers,PIT,4567979,Brandin Echols,CB,Out,INACTIVE,Quadriceps,2026-12-13,inactive
+2026-12-07T00:08:37+00:00,2026-12-07T00:00Z,23,Pittsburgh Steelers,PIT,4714771,Drew Allar,QB,Out,INACTIVE,Coach's Decision,2026-12-14,inactive
+2026-12-07T00:08:37+00:00,2026-12-07T00:00Z,23,Pittsburgh Steelers,PIT,5081508,Eli Heidenreich,RB,Out,INACTIVE,Coach's Decision,2026-12-14,inactive
+2026-12-07T00:08:37+00:00,2026-12-07T00:00Z,23,Pittsburgh Steelers,PIT,4240759,Esezi Otomewo,DT,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-07T00:08:37+00:00,2026-12-07T00:00Z,23,Pittsburgh Steelers,PIT,4431590,Jack Sawyer,LB,Out,INACTIVE,Knee,2026-12-14,inactive
+2026-12-07T00:08:37+00:00,2026-12-07T00:00Z,23,Pittsburgh Steelers,PIT,5081338,Kaden Wetjen,WR,Out,INACTIVE,Coach's Decision,2026-12-14,inactive
