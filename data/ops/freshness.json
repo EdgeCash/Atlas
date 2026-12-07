@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-07T05:10:12.264364+00:00",
+      "detail": "market in 19s",
+      "mode": "NBA Sunday night",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-07T05:10:12.135130+00:00",
+      "detail": "1 cards, 16 NFL cards, 49 NHL cards, 2 teams, 31 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-07T04:55:16.076061+00:00",
       "detail": "market in 27s",
       "mode": "NBA Sunday night",
@@ -1283,24 +1296,11 @@
       "detail": "1 cards, 27 NFL cards, 54 NHL cards, 2 teams, 32 NFL teams",
       "name": "build",
       "ok": true
-    },
-    {
-      "at": "2026-12-06T00:10:11.803879+00:00",
-      "detail": "market in 16s",
-      "mode": "NCAAF Saturday",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-12-06T00:10:11.665196+00:00",
-      "detail": "1 cards, 27 NFL cards, 54 NHL cards, 2 teams, 32 NFL teams",
-      "name": "build",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-07T04:55:15.923156+00:00",
+      "at": "2026-12-07T05:10:12.135130+00:00",
       "detail": "1 cards, 16 NFL cards, 49 NHL cards, 2 teams, 31 NFL teams",
       "name": "build",
       "ok": true
@@ -1312,8 +1312,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-07T04:55:16.076061+00:00",
-      "detail": "market in 27s",
+      "at": "2026-12-07T05:10:12.264364+00:00",
+      "detail": "market in 19s",
       "mode": "NBA Sunday night",
       "name": "poll",
       "ok": true
@@ -1327,7 +1327,7 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-07T04:55:15.923156+00:00",
+      "at": "2026-12-07T05:10:12.135130+00:00",
       "detail": "1 cards, 16 NFL cards, 49 NHL cards, 2 teams, 31 NFL teams",
       "name": "build",
       "ok": true
@@ -1339,8 +1339,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-07T04:55:16.076061+00:00",
-      "detail": "market in 27s",
+      "at": "2026-12-07T05:10:12.264364+00:00",
+      "detail": "market in 19s",
       "mode": "NBA Sunday night",
       "name": "poll",
       "ok": true
