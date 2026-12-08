@@ -1339,3 +1339,13 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-07T22:23:37+00:00,2026-12-07T22:09Z,14,Ottawa Senators,OTT,3151036,Warren Foegele,LW,Injured Reserve,IR,Jaw Fracture,2027-01-18,ir
 2026-12-08T02:38:56+00:00,2026-12-08T02:24Z,11,New Jersey Devils,NJ,4233568,Cody Glass,C,Out,OUT,Lower Body,2026-12-09,out
 2026-12-08T02:38:56+00:00,2026-12-08T02:33Z,13,New York Rangers,NYR,4233720,Eeli Tolvanen,RW,Out,OUT,Lower Body,2026-12-08,out
+2026-12-08T14:23:51+00:00,2026-12-08T14:11Z,17,Colorado Avalanche,COL,4874736,Fedor Svechkov,C,Day-To-Day,Day-To-Day,Lower Body,2026-12-08,day-to-day
+2026-12-08T14:23:51+00:00,2026-12-08T14:11Z,11,New Jersey Devils,NJ,3025535,Brett Pesce,D,Day-To-Day,Day-To-Day,Neck,2026-12-09,day-to-day
+2026-12-08T14:23:51+00:00,2026-12-08T14:11Z,11,New Jersey Devils,NJ,4233568,Cody Glass,C,Day-To-Day,Day-To-Day,Lower Body,2026-12-09,day-to-day
+2026-12-08T14:23:51+00:00,2026-12-08T14:11Z,12,New York Islanders,NYI,4024968,Logan Stanley,D,Day-To-Day,Day-To-Day,Personal,2026-12-10,day-to-day
+2026-12-08T14:23:51+00:00,2026-12-08T14:11Z,12,New York Islanders,NYI,3042019,Ryan Pulock,D,Day-To-Day,Day-To-Day,Shoulder,2026-12-10,day-to-day
+2026-12-08T14:23:51+00:00,2026-12-08T14:11Z,13,New York Rangers,NYR,4233720,Eeli Tolvanen,RW,Day-To-Day,Day-To-Day,Lower Body,2026-12-08,day-to-day
+2026-12-08T14:23:51+00:00,2026-12-08T14:11Z,20,Tampa Bay Lightning,TB,3941973,Anthony Cirelli,C,Day-To-Day,Day-To-Day,Lower Body,2026-12-10,day-to-day
+2026-12-08T14:23:51+00:00,2026-12-08T14:11Z,20,Tampa Bay Lightning,TB,2563060,Nikita Kucherov,RW,Day-To-Day,Day-To-Day,Upper Body,2026-12-10,day-to-day
+2026-12-08T14:23:51+00:00,2026-12-08T14:11Z,20,Tampa Bay Lightning,TB,5216901,Sam O'Reilly,RW,Day-To-Day,Day-To-Day,Lower Body,2026-12-10,day-to-day
+2026-12-08T14:23:51+00:00,2026-12-08T14:11Z,22,Vancouver Canucks,VAN,3900240,Jake DeBrusk,LW,Day-To-Day,Day-To-Day,Upper Body,2026-12-10,day-to-day
