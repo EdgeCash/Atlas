@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-08T04:24:53.347705+00:00",
+      "detail": "market in 22s",
+      "mode": "Monday night",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-08T04:24:53.194644+00:00",
+      "detail": "1 cards, 15 NFL cards, 50 NHL cards, 2 teams, 30 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-08T04:09:58.067326+00:00",
       "detail": "market in 27s",
       "mode": "Monday night",
@@ -1283,24 +1296,11 @@
       "detail": "1 cards, 27 NFL cards, 55 NHL cards, 2 teams, 32 NFL teams",
       "name": "build",
       "ok": true
-    },
-    {
-      "at": "2026-12-06T15:55:15.132388+00:00",
-      "detail": "market in 23s",
-      "mode": "NFL Sunday",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-12-06T15:55:14.938881+00:00",
-      "detail": "1 cards, 27 NFL cards, 55 NHL cards, 2 teams, 32 NFL teams",
-      "name": "build",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-08T04:09:57.903132+00:00",
+      "at": "2026-12-08T04:24:53.194644+00:00",
       "detail": "1 cards, 15 NFL cards, 50 NHL cards, 2 teams, 30 NFL teams",
       "name": "build",
       "ok": true
@@ -1312,8 +1312,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-08T04:09:58.067326+00:00",
-      "detail": "market in 27s",
+      "at": "2026-12-08T04:24:53.347705+00:00",
+      "detail": "market in 22s",
       "mode": "Monday night",
       "name": "poll",
       "ok": true
@@ -1327,7 +1327,7 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-08T04:09:57.903132+00:00",
+      "at": "2026-12-08T04:24:53.194644+00:00",
       "detail": "1 cards, 15 NFL cards, 50 NHL cards, 2 teams, 30 NFL teams",
       "name": "build",
       "ok": true
@@ -1339,8 +1339,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-08T04:09:58.067326+00:00",
-      "detail": "market in 27s",
+      "at": "2026-12-08T04:24:53.347705+00:00",
+      "detail": "market in 22s",
       "mode": "Monday night",
       "name": "poll",
       "ok": true
