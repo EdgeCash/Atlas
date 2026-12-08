@@ -14377,6 +14377,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-07T20:38:49+00:00,2026-12-07T19:55Z,11,Indianapolis Colts,IND,4360078,Alec Pierce,WR,Injured Reserve,IR,Left Heel,2027-01-03,"Colts head coach Shane Steichen said Monday that Pierce (heel) isn't expected to practice during Week 14, Jake Arthur of Roundtable.io reports."
 2026-12-07T20:38:49+00:00,2026-12-07T20:07Z,28,Washington Commanders,WSH,4426348,Jayden Daniels,QB,Questionable,QUESTIONABLE,Left Ankle Sprain,2026-12-13,"Commanders head coach Dan Quinn said that Daniels will practice this week an MRI on his left ankle came back clean Monday, Nicki Jhabvala of The Athletic report"
 2026-12-07T20:38:49+00:00,2026-12-07T20:15Z,4,Cincinnati Bengals,CIN,4239993,Tee Higgins,WR,Out,QUESTIONABLE,Hamstring,2026-12-13,"When asked Monday whether Higgins (hamstring) will be able to play Sunday against the Chiefs, coach Zac Taylor replied, ""we'll see,"", Kelsey Conway of the Cinci"
+2026-12-08T12:23:50+00:00,2026-12-07T20:15Z,4,Cincinnati Bengals,CIN,4239993,Tee Higgins,WR,Questionable,QUESTIONABLE,Hamstring,2026-12-13,"Bengals head coach Zac Taylor was non-committal Monday when asked if Higgins (hamstring) will be able to play Sunday against the Chiefs, Kelsey Conway of the Ci"
 2026-12-07T20:38:49+00:00,2026-12-07T20:25Z,6,Dallas Cowboys,DAL,4870960,LT Overton,DT,Injured Reserve,IR,Shoulder,2026-01-10,ir
 2026-12-07T20:38:49+00:00,2026-12-07T20:25Z,6,Dallas Cowboys,DAL,4685120,T.J. Bass,G,Injured Reserve,IR,Left Knee Surgery,2027-01-16,ir
 2026-12-07T20:38:49+00:00,2026-12-07T20:26Z,6,Dallas Cowboys,DAL,4710067,Malachi Lawrence,LB,Questionable,QUESTIONABLE,Ankle,2026-12-07,questionable
@@ -14404,6 +14405,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-07T23:23:41+00:00,2026-12-07T23:06Z,25,San Francisco 49ers,SF,4686308,C.J. West,DT,Out,OUT,Knee,2026-12-27,out
 2026-12-07T23:23:41+00:00,2026-12-07T23:08Z,21,Philadelphia Eagles,PHI,4245185,Riq Woolen,CB,Questionable,QUESTIONABLE,Undisclosed,2026-12-13,"Woolen (undisclosed) suffered a ""soft-tissue injury"" in Sunday's loss to Arizona, Dave Zangaro of NBC Sports Philadelphia reports."
 2026-12-07T23:38:46+00:00,2026-12-07T23:13Z,25,San Francisco 49ers,SF,3126486,Deebo Samuel Sr.,WR,Out,QUESTIONABLE,Shoulder Soreness,2026-12-13,"Head coach Kyle Shanahan said Monday that it's ""too early to tell"" if Samuel (shoulder) practices his week, Nick Wagoner of ESPN reports."
+2026-12-08T12:23:50+00:00,2026-12-07T23:13Z,25,San Francisco 49ers,SF,3126486,Deebo Samuel Sr.,WR,Questionable,QUESTIONABLE,Shoulder Soreness,2026-12-13,"Head coach Kyle Shanahan said Monday that it's ""too early to tell"" if Samuel (shoulder) practices his week, Nick Wagoner of ESPN reports."
 2026-12-07T23:38:46+00:00,2026-12-07T23:22Z,16,Minnesota Vikings,MIN,4429205,Jordan Addison,WR,Questionable,QUESTIONABLE,Thumb Surgery,2026-12-10,Addison (thumb) was listed as a limited participant on Monday's estimated injury report.
 2026-12-07T23:38:46+00:00,2026-12-07T23:23Z,16,Minnesota Vikings,MIN,4361985,Christian Darrisaw,OT,Questionable,QUESTIONABLE,Shoulder,2026-12-10,questionable
 2026-12-07T23:38:46+00:00,2026-12-07T23:24Z,16,Minnesota Vikings,MIN,5091793,Charles Demmings,CB,Questionable,QUESTIONABLE,Shoulder,2026-12-10,questionable
@@ -14428,11 +14430,13 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-08T00:08:48+00:00,2026-12-07T23:49Z,6,Dallas Cowboys,DAL,4685263,Tyler Booker,G,Active,,,,
 2026-12-08T00:08:48+00:00,2026-12-07T23:54Z,17,New England Patriots,NE,4427095,DeMario Douglas,WR,Questionable,QUESTIONABLE,Ankle,2026-12-10,"Douglas (ankle) was listed as 'limited' in Monday's walk-through, Chad Graff of The Athletic reports."
 2026-12-08T00:23:45+00:00,2026-12-08T00:02Z,26,Seattle Seahawks,SEA,3059989,Nick Mullens,QB,Out,INACTIVE,Coach's Decision,2026-12-13,Mullens (coach's decision) is inactive for Monday's game against Dallas but will serve as the emergency quarterback.
+2026-12-08T12:23:50+00:00,2026-12-08T00:02Z,26,Seattle Seahawks,SEA,3059989,Nick Mullens,QB,Active,,,,Mullens (coach's decision) is inactive for Monday's game against Dallas but will serve as the emergency quarterback.
 2026-12-08T00:23:45+00:00,2026-12-08T00:03Z,6,Dallas Cowboys,DAL,4710067,Malachi Lawrence,LB,Active,,,,"Lawrence (ankle) is active for Monday's game against the Seahawks, Patrik Walker of the Cowboys' official site reports."
 2026-12-08T00:23:45+00:00,2026-12-08T00:06Z,6,Dallas Cowboys,DAL,4685263,Tyler Booker,G,Active,,,,"Booker (ankle) is active for Monday's game against the Seahawks, Patrik Walker of the Cowboys' official site reports."
 2026-12-08T00:23:45+00:00,2026-12-08T00:10Z,16,Minnesota Vikings,MIN,4430656,Myles Price,WR,Out,QUESTIONABLE,Groin,2026-12-10,Price (groin) did not participate in Monday's estimated practice.
 2026-12-08T00:39:01+00:00,2026-12-08T00:12Z,25,San Francisco 49ers,SF,4696211,Malik Mustapha,S,Out,OUT,Right Forearm Surgery,2027-01-03,"Head coach Kyle Shanahan stated Mustapha is expected to be sidelined for 4-6 weeks, David Lombardi of SFStandard.com reports."
 2026-12-08T00:23:45+00:00,2026-12-08T00:14Z,16,Minnesota Vikings,MIN,3728281,Blake Cashman,LB,Out,QUESTIONABLE,Back,2026-12-10,Cashman (back) was a limited participant in Monday's estimated practice.
+2026-12-08T12:23:50+00:00,2026-12-08T00:14Z,16,Minnesota Vikings,MIN,3728281,Blake Cashman,LB,Questionable,QUESTIONABLE,Back,2026-12-10,Cashman (back) was a limited participant in Monday's estimated practice.
 2026-12-08T00:39:01+00:00,2026-12-08T00:21Z,16,Minnesota Vikings,MIN,3133487,Andrew Van Ginkel,LB,Questionable,QUESTIONABLE,Shoulder,2026-12-10,Van Ginkel (shoulder) did not participate in Monday's estimated practice.
 2026-12-08T00:54:02+00:00,2026-12-08T00:35Z,27,Tampa Bay Buccaneers,TB,4568024,Josh Williams,RB,Active,,,,"Williams reverted to the Buccaneers' practice squad Monday, per the NFL's transaction log."
 2026-12-08T00:54:02+00:00,2026-12-08T00:39Z,3,Chicago Bears,CHI,4240459,Josh Blackwell,CB,Questionable,QUESTIONABLE,Left Ankle,2026-12-13,"Blackwell (ankle) underwent an MRI on Monday, Courtney Cronin of ESPN.com reports."
@@ -14441,6 +14445,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-08T01:08:47+00:00,2026-12-08T00:48Z,18,New Orleans Saints,NO,5208518,Charlie Smyth,PK,Active,,,,Smyth made both of his field-goal attempts and both of his extra-point tries during the Saints' 33-20 loss to the Packers on Sunday.
 2026-12-08T01:08:47+00:00,2026-12-08T00:55Z,17,New England Patriots,NE,4569923,Andy Borregales,PK,Active,,,,Borregales made all four of his field goal tries while converting on both extra-point attempts in Sunday's 26-24 win over Buffalo.
 2026-12-08T01:23:58+00:00,2026-12-08T00:57Z,14,Los Angeles Rams,LAR,3052180,Coleman Shelton,C,Out,QUESTIONABLE,Hamstring Strain,2026-12-13,"Head coach Sean McVay told reporters Monday that he expects Shelton (hamstring) to return to practice during Week 14 prep, Greg Beacham of the Associated Press "
+2026-12-08T12:23:50+00:00,2026-12-08T00:57Z,14,Los Angeles Rams,LAR,3052180,Coleman Shelton,C,Questionable,QUESTIONABLE,Hamstring Strain,2026-12-13,"Head coach Sean McVay told reporters Monday that he expects Shelton (hamstring) to return to practice during Week 14 prep, Greg Beacham of the Associated Press "
 2026-12-08T01:23:58+00:00,2026-12-08T00:59Z,24,Los Angeles Chargers,LAC,4362081,Cameron Dicker,PK,Active,,,,Dicker went 4-for-4 on field-goal attempts during Sunday's 20-12 loss to the Buccaneers.
 2026-12-08T01:23:58+00:00,2026-12-08T01:00Z,14,Los Angeles Rams,LAR,4428550,Omar Speights,LB,Doubtful,DOUBTFUL,Knee - MCL Sprain,2026-12-13,"Speights (knee) will probably not practice during Week 14 prep, Adam Grosbard of The Orange County Register reported Monday."
 2026-12-08T01:23:58+00:00,2026-12-08T01:03Z,15,Miami Dolphins,MIA,4433974,Rodney McGraw,DE,Out,OUT,Ankle,2026-12-20,"Head coach Jeff Hafley said Monday that McGraw (ankle) will not play in Week 14 against the Bears on Sunday, C. Isaiah Smalls II of the Miami Herald reports."
@@ -14522,3 +14527,60 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-08T05:53:42+00:00,2026-12-08T05:28Z,26,Seattle Seahawks,SEA,4887558,Emanuel Wilson,RB,Active,,,,Wilson rushed 14 times for 87 yards and brought in his only target for 15 yards in the Seahawks' 36-10 win over the Cowboys on Monday night.
 2026-12-08T05:53:42+00:00,2026-12-08T05:34Z,26,Seattle Seahawks,SEA,4576297,AJ Barner,TE,Active,,,,Barner brought in one of two targets for 34 yards and rushed three times for two yards and two touchdowns in the Seahawks' 36-10 win over the Cowboys on Monday 
 2026-12-08T06:53:52+00:00,2026-12-08T05:54Z,6,Dallas Cowboys,DAL,5083754,Ryan Flournoy,WR,Active,,,,Flournoy brought in four of five targets for 30 yards in the Cowboys' 36-10 loss to the Seahawks on Monday night.
+2026-12-08T12:23:50+00:00,2026-12-08T12:16Z,6,Dallas Cowboys,DAL,4702577,Devin Moore,CB,Active,,,,
+2026-12-08T12:23:50+00:00,2026-12-08T12:16Z,6,Dallas Cowboys,DAL,4362066,Elijah Klein,G,Active,,,,
+2026-12-08T12:23:50+00:00,2026-12-08T12:16Z,6,Dallas Cowboys,DAL,4685266,Jaishawn Barham,LB,Active,,,,
+2026-12-08T12:23:50+00:00,2026-12-08T12:16Z,6,Dallas Cowboys,DAL,4242355,Jake Ferguson,TE,Out,QUESTIONABLE,Knee,2026-12-20,out
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,22,Arizona Cardinals,ARI,4430841,Carson Beck,QB,Questionable,QUESTIONABLE,Back Spasms,2026-12-20,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,22,Arizona Cardinals,ARI,4429071,Cody Simon,LB,Questionable,QUESTIONABLE,Shoulder,2026-12-20,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,22,Arizona Cardinals,ARI,4361272,Eku Leota,LB,Questionable,QUESTIONABLE,Ribs,2026-12-20,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,22,Arizona Cardinals,ARI,4367199,Jon Gaines II,G,Questionable,QUESTIONABLE,Ankle,2026-12-20,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,22,Arizona Cardinals,ARI,4698113,Max Melton,CB,Questionable,QUESTIONABLE,Foot,2026-12-20,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,2,Buffalo Bills,BUF,4684527,T.J. Sanders,DT,Questionable,QUESTIONABLE,Shoulder,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,8,Detroit Lions,DET,4685461,Derrick Moore,DE,Questionable,QUESTIONABLE,Ankle,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,8,Detroit Lions,DET,4566092,Ennis Rakestraw Jr.,CB,Questionable,QUESTIONABLE,Shoulder,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,9,Green Bay Packers,GB,14931,Kevin Zeitler,G,Questionable,QUESTIONABLE,Back,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,11,Indianapolis Colts,IND,4037361,Charvarius Ward,CB,Questionable,QUESTIONABLE,Knee,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,11,Indianapolis Colts,IND,4892240,Jalen Travis,OT,Questionable,QUESTIONABLE,Knee,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,11,Indianapolis Colts,IND,3863182,Jerry Tillery,DT,Questionable,QUESTIONABLE,Calf,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,11,Indianapolis Colts,IND,4686468,Seth McGowan,RB,Questionable,QUESTIONABLE,Hamstring,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,11,Indianapolis Colts,IND,4362523,Will Mallory,TE,Questionable,QUESTIONABLE,Hamstring,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,30,Jacksonville Jaguars,JAX,4882093,Bhayshul Tuten,RB,Questionable,QUESTIONABLE,Right Ankle,2026-12-14,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,30,Jacksonville Jaguars,JAX,4430539,Brenton Strange,TE,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-14,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,30,Jacksonville Jaguars,JAX,4360502,Kaevon Merriweather,S,Questionable,QUESTIONABLE,Foot,2026-12-14,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,30,Jacksonville Jaguars,JAX,4432620,Parker Washington,WR,Questionable,QUESTIONABLE,Shoulder,2026-12-14,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,30,Jacksonville Jaguars,JAX,4431463,Wyatt Milum,G,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-14,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,12,Kansas City Chiefs,KC,4043041,Jaylon Moore,OT,Questionable,QUESTIONABLE,Right Ankle,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,12,Kansas City Chiefs,KC,4373280,Joshua Ezeudu,G,Questionable,QUESTIONABLE,Foot,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,12,Kansas City Chiefs,KC,4591008,Omarr Norman-Lott,DT,Questionable,QUESTIONABLE,Knee,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,12,Kansas City Chiefs,KC,4871063,Peter Woods,DT,Questionable,QUESTIONABLE,Ankle,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,12,Kansas City Chiefs,KC,4242459,Trey Smith,G,Questionable,QUESTIONABLE,Left Ankle Sprain,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,13,Las Vegas Raiders,LV,2972342,Adam Butler,DT,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,13,Las Vegas Raiders,LV,4432665,Brock Bowers,TE,Questionable,QUESTIONABLE,Ankle,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,13,Las Vegas Raiders,LV,4685978,Darrell Luter Jr.,CB,Questionable,QUESTIONABLE,Knee,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,13,Las Vegas Raiders,LV,4430896,JJ Pegues,DT,Questionable,QUESTIONABLE,Elbow,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,13,Las Vegas Raiders,LV,4429109,Tonka Hemingway,DT,Questionable,QUESTIONABLE,Upper Body Stinger,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,24,Los Angeles Chargers,LAC,2576702,Bud Dupree,LB,Questionable,QUESTIONABLE,Illness,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,24,Los Angeles Chargers,LAC,4241597,Daiyan Henley,LB,Questionable,QUESTIONABLE,Knee Soreness,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,24,Los Angeles Chargers,LAC,4362477,Derius Davis,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,24,Los Angeles Chargers,LAC,4430968,Kimani Vidal,RB,Doubtful,DOUBTFUL,Knee - MCL Sprain,2026-12-13,doubtful
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,24,Los Angeles Chargers,LAC,4682789,Logan Taylor,G,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,15,Miami Dolphins,MIA,4271632,Austin Jackson,OT,Questionable,QUESTIONABLE,Elbow,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,15,Miami Dolphins,MIA,2977680,Bradley Pinion,P,Questionable,QUESTIONABLE,Right Groin,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,15,Miami Dolphins,MIA,4430681,Jared Wayne,WR,Questionable,QUESTIONABLE,Quadriceps,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,15,Miami Dolphins,MIA,4360488,JuJu Brents,CB,Questionable,QUESTIONABLE,Neck,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,15,Miami Dolphins,MIA,4259804,Willie Gay Jr.,LB,Questionable,QUESTIONABLE,Neck,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,17,New England Patriots,NE,3916923,Carlton Davis III,CB,Questionable,QUESTIONABLE,Knee,2026-12-10,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,17,New England Patriots,NE,4372030,Christian Barmore,DT,Questionable,QUESTIONABLE,Knee,2026-12-10,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,20,New York Jets,NYJ,4723820,Omar Cooper Jr.,WR,Questionable,QUESTIONABLE,Right Ankle,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,23,Pittsburgh Steelers,PIT,4567979,Brandin Echols,CB,Questionable,QUESTIONABLE,Quadriceps,2026-12-14,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,23,Pittsburgh Steelers,PIT,4431590,Jack Sawyer,LB,Questionable,QUESTIONABLE,Knee,2026-12-14,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,25,San Francisco 49ers,SF,5092959,Dominick Puni,G,Questionable,QUESTIONABLE,Knee Bruise,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,27,Tampa Bay Buccaneers,TB,4034790,Antoine Winfield Jr.,S,Questionable,QUESTIONABLE,Ankle,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,10,Tennessee Titans,TEN,4369835,Alontae Taylor,CB,Questionable,QUESTIONABLE,Neck,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,10,Tennessee Titans,TEN,4710661,Chandler Zavala,G,Questionable,QUESTIONABLE,Hamstring,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,10,Tennessee Titans,TEN,4240920,Dan Moore Jr.,OT,Questionable,QUESTIONABLE,Biceps,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,10,Tennessee Titans,TEN,3120464,John Franklin-Myers,DE,Questionable,QUESTIONABLE,Back,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:17Z,10,Tennessee Titans,TEN,4035663,Terrell Burgess,S,Questionable,QUESTIONABLE,Knee,2026-12-13,questionable
+2026-12-08T12:23:50+00:00,2026-12-08T12:19Z,6,Dallas Cowboys,DAL,4426485,Jonathan Mingo,WR,Out,QUESTIONABLE,Ankle,2026-12-20,out
+2026-12-08T12:23:50+00:00,2026-12-08T12:19Z,6,Dallas Cowboys,DAL,3676833,KaVontae Turpin,WR,Out,QUESTIONABLE,Left Toe,2026-12-20,out
