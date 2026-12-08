@@ -14392,6 +14392,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-07T21:38:42+00:00,2026-12-07T21:11Z,6,Dallas Cowboys,DAL,4599739,Kendre Miller,RB,Active,,,,"The Cowboys elevated Miller from the practice squad ahead of Monday night's game against the Seahawks, Jon Machota of The Athletic reports."
 2026-12-07T21:38:42+00:00,2026-12-07T21:26Z,6,Dallas Cowboys,DAL,3051738,Marquez Valdes-Scantling,WR,Active,,,,"The Cowboys elevated Valdes-Scantling from the practice squad ahead of Monday night's game against the Seahawks, Jon Machota of The Athletic reports."
 2026-12-07T22:09:10+00:00,2026-12-07T21:29Z,6,Dallas Cowboys,DAL,4710067,Malachi Lawrence,LB,Questionable,QUESTIONABLE,Ankle,2026-12-07,"The Cowboys activated Lawrence (ankle) from injured reserve Monday, Jon Machota of The Athletic reports."
+2026-12-08T00:08:48+00:00,2026-12-07T21:29Z,6,Dallas Cowboys,DAL,4710067,Malachi Lawrence,LB,Active,,,,"The Cowboys activated Lawrence (ankle) from injured reserve Monday, Jon Machota of The Athletic reports."
 2026-12-07T22:09:10+00:00,2026-12-07T21:38Z,2,Buffalo Bills,BUF,4362506,Greg Rousseau,LB,Questionable,QUESTIONABLE,Knee,2026-12-13,"Rousseau will undergo further testing after suffering a knee injury in Sunday's loss to the Patriots, Jay Skurski of The Buffalo News reports."
 2026-12-07T22:09:10+00:00,2026-12-07T21:58Z,27,Tampa Bay Buccaneers,TB,4248533,Josh Hayes,CB,Active,,,,
 2026-12-07T22:23:37+00:00,2026-12-07T22:00Z,22,Arizona Cardinals,ARI,4430841,Carson Beck,QB,Out,QUESTIONABLE,Back Spasms,2026-12-20,"Cardinals coach Mike LaFleur reiterated Monday that Beck (back) should return to the lineup following the team's Week 14 bye, Dani Sureck of the Cardinals' offi"
@@ -14406,3 +14407,22 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-07T23:38:46+00:00,2026-12-07T23:23Z,16,Minnesota Vikings,MIN,4361985,Christian Darrisaw,OT,Questionable,QUESTIONABLE,Shoulder,2026-12-10,questionable
 2026-12-07T23:38:46+00:00,2026-12-07T23:24Z,16,Minnesota Vikings,MIN,5091793,Charles Demmings,CB,Questionable,QUESTIONABLE,Shoulder,2026-12-10,questionable
 2026-12-07T23:38:46+00:00,2026-12-07T23:24Z,16,Minnesota Vikings,MIN,4690210,Joe Huber,G,Questionable,QUESTIONABLE,Knee,2026-12-10,questionable
+2026-12-08T00:08:48+00:00,2026-12-07T23:43Z,17,New England Patriots,NE,4245273,Christian Elliss,LB,Questionable,QUESTIONABLE,Foot,2026-12-10,questionable
+2026-12-08T00:08:48+00:00,2026-12-07T23:43Z,17,New England Patriots,NE,4241720,Marcus Jones,CB,Questionable,QUESTIONABLE,Ankle,2026-12-10,questionable
+2026-12-08T00:08:48+00:00,2026-12-07T23:43Z,17,New England Patriots,NE,4039505,Reggie Gilliam,FB,Questionable,QUESTIONABLE,Knee,2026-12-10,questionable
+2026-12-08T00:08:48+00:00,2026-12-07T23:44Z,17,New England Patriots,NE,4368113,Charles Woods,CB,Questionable,QUESTIONABLE,Ankle,2026-12-10,questionable
+2026-12-08T00:08:48+00:00,2026-12-07T23:44Z,17,New England Patriots,NE,16771,Morgan Moses,OT,Questionable,QUESTIONABLE,Foot,2026-12-10,questionable
+2026-12-08T00:08:48+00:00,2026-12-07T23:47Z,26,Seattle Seahawks,SEA,4245171,Abraham Lucas,OT,Out,INACTIVE,Ankle Sprain,2026-12-13,inactive
+2026-12-08T00:08:48+00:00,2026-12-07T23:47Z,26,Seattle Seahawks,SEA,4429211,Anthony Bradford,G,Out,INACTIVE,Knee Surgery,2027-02-15,inactive
+2026-12-08T00:08:48+00:00,2026-12-07T23:47Z,26,Seattle Seahawks,SEA,4427843,Chase Lundt,OT,Out,INACTIVE,Coach's Decision,2026-12-13,inactive
+2026-12-08T00:08:48+00:00,2026-12-07T23:47Z,26,Seattle Seahawks,SEA,4685512,Jadarian Price,RB,Out,INACTIVE,Knee - ACL Surgery,2027-02-15,inactive
+2026-12-08T00:08:48+00:00,2026-12-07T23:47Z,26,Seattle Seahawks,SEA,3115312,Jarran Reed,DT,Out,INACTIVE,Toe,2026-12-13,inactive
+2026-12-08T00:08:48+00:00,2026-12-07T23:47Z,26,Seattle Seahawks,SEA,3059989,Nick Mullens,QB,Out,INACTIVE,Coach's Decision,2026-12-13,inactive
+2026-12-08T00:08:48+00:00,2026-12-07T23:49Z,6,Dallas Cowboys,DAL,4702577,Devin Moore,CB,Out,INACTIVE,Coach's Decision,2026-12-20,inactive
+2026-12-08T00:08:48+00:00,2026-12-07T23:49Z,6,Dallas Cowboys,DAL,4362066,Elijah Klein,G,Out,INACTIVE,Coach's Decision,2026-12-20,inactive
+2026-12-08T00:08:48+00:00,2026-12-07T23:49Z,6,Dallas Cowboys,DAL,4685266,Jaishawn Barham,LB,Out,INACTIVE,Coach's Decision,2026-12-20,inactive
+2026-12-08T00:08:48+00:00,2026-12-07T23:49Z,6,Dallas Cowboys,DAL,4242355,Jake Ferguson,TE,Out,INACTIVE,Knee,2026-12-20,inactive
+2026-12-08T00:08:48+00:00,2026-12-07T23:49Z,6,Dallas Cowboys,DAL,4426485,Jonathan Mingo,WR,Out,INACTIVE,Ankle,2026-12-20,inactive
+2026-12-08T00:08:48+00:00,2026-12-07T23:49Z,6,Dallas Cowboys,DAL,3676833,KaVontae Turpin,WR,Out,INACTIVE,Left Toe,2026-12-20,inactive
+2026-12-08T00:08:48+00:00,2026-12-07T23:49Z,6,Dallas Cowboys,DAL,4685263,Tyler Booker,G,Active,,,,
+2026-12-08T00:08:48+00:00,2026-12-07T23:54Z,17,New England Patriots,NE,4427095,DeMario Douglas,WR,Questionable,QUESTIONABLE,Ankle,2026-12-10,"Douglas (ankle) was listed as 'limited' in Monday's walk-through, Chad Graff of The Athletic reports."
