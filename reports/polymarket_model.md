@@ -1,6 +1,6 @@
 # Atlas on Polymarket US
 
-*Rebuilt every run; this one at 2026-12-09 05:23 UTC.*
+*Rebuilt every run; this one at 2026-12-09 05:38 UTC.*
 
 Polymarket US, the CFTC-regulated exchange, is the one venue Atlas is priced
 against. It lists a moneyline, a ladder of spreads and a ladder of totals on
@@ -68,7 +68,7 @@ construction.
 
 ## Player props
 
-Player props this run: NHL (points, goals, assists): 372 contracts on 4 games, 372 with an Atlas projection beside them, 25634 graded so far; NFL (yards, receptions, touchdowns, attempts, completions, carries): 269 contracts on 1 games, 269 with an Atlas projection beside them, 13665 graded so far. Atlas's numbers are `atlas/models/nba_props.py` (`reports/nba_props.md`) and `atlas/models/nhl_props.py` (`reports/nhl_props.md`). Each player-stat's main line is kept in `tracking/polymarket_props.csv` with Atlas's probability as it stood, and graded against the box score and the close into `tracking/prop_record.csv`, the record that decides, a sport at a time, what Atlas's disagreement is worth there.
+Player props this run: NHL (points, goals, assists): 373 contracts on 4 games, 373 with an Atlas projection beside them, 25634 graded so far; NFL (yards, receptions, touchdowns, attempts, completions, carries): 269 contracts on 1 games, 269 with an Atlas projection beside them, 13665 graded so far. Atlas's numbers are `atlas/models/nba_props.py` (`reports/nba_props.md`) and `atlas/models/nhl_props.py` (`reports/nhl_props.md`). Each player-stat's main line is kept in `tracking/polymarket_props.csv` with Atlas's probability as it stood, and graded against the box score and the close into `tracking/prop_record.csv`, the record that decides, a sport at a time, what Atlas's disagreement is worth there.
 
 ## The favorites rule
 
