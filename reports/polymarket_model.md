@@ -1,6 +1,6 @@
 # Atlas on Polymarket US
 
-*Rebuilt every run; this one at 2026-12-09 04:53 UTC.*
+*Rebuilt every run; this one at 2026-12-09 05:08 UTC.*
 
 Polymarket US, the CFTC-regulated exchange, is the one venue Atlas is priced
 against. It lists a moneyline, a ladder of spreads and a ladder of totals on
@@ -14,10 +14,10 @@ the point-in-time archive of the market Atlas is measured against.
 
 | Sport | Games ahead | On Polymarket US | Contracts | Median spread (main lines) | Median depth (where read) | Fee coefficient |
 |---|---|---|---|---|---|---|
-| NCAAF | 4 | 0 | 0 | – | – | – |
+| NCAAF | 5 | 0 | 0 | – | – | – |
 | NFL | 15 | 1 | 142 | 1.0¢ | – | 0.1100 |
-| NBA | 43 | 13 | 156 | 1.0¢ | – | 0.1100 |
-| NHL | 61 | 19 | 570 | 4.0¢ | – | 0.1100 |
+| NBA | 56 | 13 | 156 | 1.0¢ | – | 0.1100 |
+| NHL | 65 | 19 | 570 | 4.0¢ | – | 0.1100 |
 
 Spread is the gap between the best bid and the best ask on the contracts
 priced near even; depth is the dollars resting at the best ask, read from
@@ -57,10 +57,10 @@ side at disagreements this large or larger, never below one half.
 
 | Sport | Market | Games | Atlas, median gap | Atlas, largest gap | Anchored, median gap |
 |---|---|---|---|---|---|
-| NBA | margin | 13 | 1.5 | 14.2 | 0.06 |
-| NBA | total | 1 | 25.1 | 25.1 | 0.01 |
+| NBA | margin | 13 | 1.5 | 5.8 | 0.06 |
+| NBA | total | 1 | 19.8 | 19.8 | 0.31 |
 | NFL | margin | 1 | 1.2 | 1.2 | 0.00 |
-| NFL | total | 1 | 1.1 | 1.1 | 0.19 |
+| NFL | total | 1 | 1.1 | 1.1 | 0.15 |
 
 In points of margin or total, per game: Atlas's own projection against
 the market's centre, and the anchored number the contracts are priced from.
