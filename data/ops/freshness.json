@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-09T10:10:14.514182+00:00",
+      "detail": "market in 16s",
+      "mode": "ordinary",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-09T10:10:14.383738+00:00",
+      "detail": "4 cards, 15 NFL cards, 55 NHL cards, 8 teams, 30 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-09T09:13:39.450555+00:00",
       "detail": "4 cards, 15 NFL cards, 55 NHL cards, 8 teams, 30 NFL teams",
       "name": "build",
@@ -1278,23 +1291,11 @@
       "detail": "warehouse in 20s; nfl-ingest in 2s; nfl-warehouse in 16s; nhl-ingest in 11s; nhl-warehouse in 12s; nba-ingest in 1s; nba-warehouse in 2s; model in 121s; market in 17s; availability in 1s; polymarket in 84s; other-models in 2s; site in 7s",
       "name": "heavy",
       "ok": true
-    },
-    {
-      "at": "2026-12-07T09:13:18.544658+00:00",
-      "detail": "1 cards, 16 NFL cards, 54 NHL cards, 2 teams, 31 NFL teams",
-      "name": "build",
-      "ok": true
-    },
-    {
-      "at": "2026-12-07T09:13:18.542950+00:00",
-      "detail": "2 files",
-      "name": "social",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-09T09:13:39.450555+00:00",
+      "at": "2026-12-09T10:10:14.383738+00:00",
       "detail": "4 cards, 15 NFL cards, 55 NHL cards, 8 teams, 30 NFL teams",
       "name": "build",
       "ok": true
@@ -1306,8 +1307,9 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-09T09:13:32.984982+00:00",
-      "detail": "captured during the heavy refresh",
+      "at": "2026-12-09T10:10:14.514182+00:00",
+      "detail": "market in 16s",
+      "mode": "ordinary",
       "name": "poll",
       "ok": true
     },
@@ -1320,7 +1322,7 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-09T09:13:39.450555+00:00",
+      "at": "2026-12-09T10:10:14.383738+00:00",
       "detail": "4 cards, 15 NFL cards, 55 NHL cards, 8 teams, 30 NFL teams",
       "name": "build",
       "ok": true
@@ -1332,8 +1334,9 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-09T09:13:32.984982+00:00",
-      "detail": "captured during the heavy refresh",
+      "at": "2026-12-09T10:10:14.514182+00:00",
+      "detail": "market in 16s",
+      "mode": "ordinary",
       "name": "poll",
       "ok": true
     },
