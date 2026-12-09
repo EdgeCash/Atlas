@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-09T11:09:25.517156+00:00",
+      "detail": "market in 16s",
+      "mode": "ordinary",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-09T11:09:25.370239+00:00",
+      "detail": "4 cards, 15 NFL cards, 55 NHL cards, 8 teams, 30 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-09T10:10:14.514182+00:00",
       "detail": "market in 16s",
       "mode": "ordinary",
@@ -1279,23 +1292,11 @@
       "detail": "2 files",
       "name": "social",
       "ok": true
-    },
-    {
-      "at": "2026-12-07T09:13:18.732151+00:00",
-      "detail": "captured during the heavy refresh",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-12-07T09:13:18.730213+00:00",
-      "detail": "warehouse in 20s; nfl-ingest in 2s; nfl-warehouse in 16s; nhl-ingest in 11s; nhl-warehouse in 12s; nba-ingest in 1s; nba-warehouse in 2s; model in 121s; market in 17s; availability in 1s; polymarket in 84s; other-models in 2s; site in 7s",
-      "name": "heavy",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-09T10:10:14.383738+00:00",
+      "at": "2026-12-09T11:09:25.370239+00:00",
       "detail": "4 cards, 15 NFL cards, 55 NHL cards, 8 teams, 30 NFL teams",
       "name": "build",
       "ok": true
@@ -1307,7 +1308,7 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-09T10:10:14.514182+00:00",
+      "at": "2026-12-09T11:09:25.517156+00:00",
       "detail": "market in 16s",
       "mode": "ordinary",
       "name": "poll",
@@ -1322,7 +1323,7 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-09T10:10:14.383738+00:00",
+      "at": "2026-12-09T11:09:25.370239+00:00",
       "detail": "4 cards, 15 NFL cards, 55 NHL cards, 8 teams, 30 NFL teams",
       "name": "build",
       "ok": true
@@ -1334,7 +1335,7 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-09T10:10:14.514182+00:00",
+      "at": "2026-12-09T11:09:25.517156+00:00",
       "detail": "market in 16s",
       "mode": "ordinary",
       "name": "poll",
