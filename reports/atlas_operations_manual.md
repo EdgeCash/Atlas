@@ -1,6 +1,6 @@
 # Atlas Operations Manual
 
-*Generated 2026-12-09 22:09 UTC by `python -m atlas.live check`. Atlas research is
+*Generated 2026-12-09 23:09 UTC by `python -m atlas.live check`. Atlas research is
 complete; this document is about keeping the live tracker alive and honest for
 two seasons.*
 
@@ -17,11 +17,11 @@ two seasons.*
 |---|---|
 | Signals recorded | 1,112 |
 | Grades recorded | 1,104 |
-| Line snapshots | 27,649 |
-| Tracker runs logged | 3,120 |
+| Line snapshots | 27,670 |
+| Tracker runs logged | 3,121 |
 | Blocking data-quality exceptions | 0 |
 | Monitor alerts firing | 2 |
-| Replays clean | 8 of 9 |
+| Replays clean | 9 of 9 |
 
 ---
 
@@ -100,25 +100,25 @@ trace(Store.open(), "<signal_id>")   # signal, grade, full line history, run
 
 | Table | Rows | Columns | Primary key |
 |---|---|---|---|
-| runs | 3,120 | 14 | run_id |
+| runs | 3,121 | 14 | run_id |
 | numbers | 3,544 | 8 | game_id, market, model_version, refreshed_at |
 | projections | 13,453 | 49 | sport, game_id, model_version |
 | nhl_projections | 470 | 42 | game_id, model_version |
 | calibration | 50,209 | 10 | sport, game_id, market |
 | card_grades | 711 | 17 | sport, game_id |
 | other_models | 1,813 | 9 | sport, game_id, model |
-| polymarket_quotes | 236,312 | 26 | token_id, captured_at |
-| polymarket_props | 21,612 | 29 | token_id, captured_at |
-| nba_availability | 2,841 | 13 | player_id, reported_at, status |
-| nfl_availability | 14,780 | 13 | player_id, reported_at, status |
-| nhl_availability | 1,403 | 13 | player_id, reported_at, status |
+| polymarket_quotes | 236,386 | 26 | token_id, captured_at |
+| polymarket_props | 22,006 | 29 | token_id, captured_at |
+| nba_availability | 2,846 | 13 | player_id, reported_at, status |
+| nfl_availability | 14,828 | 13 | player_id, reported_at, status |
+| nhl_availability | 1,405 | 13 | player_id, reported_at, status |
 | favorites | 4,339 | 30 | token_id, threshold |
 | finish | 0 | 28 | token_id |
 | metals | 267 | 28 | market_slug, side, threshold |
 | prop_record | 92,921 | 13 | token_id |
 | availability | 4,233 | 13 | conference, report_id, team, player |
 | games | 1,586 | 17 | game_id |
-| snapshots | 27,649 | 11 | game_id, book, market, captured_at |
+| snapshots | 27,670 | 11 | game_id, book, market, captured_at |
 | signals | 1,112 | 17 | signal_id |
 | grades | 1,104 | 14 | signal_id |
 | market_shape | 486 | 5 | sport, market, point |
