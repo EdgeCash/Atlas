@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-10T22:10:15.791136+00:00",
+      "detail": "market in 20s",
+      "mode": "Thursday night",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-10T22:10:15.596194+00:00",
+      "detail": "4 cards, 16 NFL cards, 60 NHL cards, 8 teams, 30 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-10T21:10:50.120848+00:00",
       "detail": "market in 27s",
       "mode": "ordinary",
@@ -1280,24 +1293,11 @@
       "detail": "3 cards, 15 NFL cards, 61 NHL cards, 6 teams, 30 NFL teams",
       "name": "build",
       "ok": true
-    },
-    {
-      "at": "2026-12-08T16:24:27.178859+00:00",
-      "detail": "market in 17s",
-      "mode": "ordinary",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-12-08T16:24:27.050039+00:00",
-      "detail": "3 cards, 15 NFL cards, 61 NHL cards, 6 teams, 30 NFL teams",
-      "name": "build",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-10T21:10:49.924457+00:00",
+      "at": "2026-12-10T22:10:15.596194+00:00",
       "detail": "4 cards, 16 NFL cards, 60 NHL cards, 8 teams, 30 NFL teams",
       "name": "build",
       "ok": true
@@ -1309,9 +1309,9 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-10T21:10:50.120848+00:00",
-      "detail": "market in 27s",
-      "mode": "ordinary",
+      "at": "2026-12-10T22:10:15.791136+00:00",
+      "detail": "market in 20s",
+      "mode": "Thursday night",
       "name": "poll",
       "ok": true
     },
@@ -1324,7 +1324,7 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-10T21:10:49.924457+00:00",
+      "at": "2026-12-10T22:10:15.596194+00:00",
       "detail": "4 cards, 16 NFL cards, 60 NHL cards, 8 teams, 30 NFL teams",
       "name": "build",
       "ok": true
@@ -1336,9 +1336,9 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-10T21:10:50.120848+00:00",
-      "detail": "market in 27s",
-      "mode": "ordinary",
+      "at": "2026-12-10T22:10:15.791136+00:00",
+      "detail": "market in 20s",
+      "mode": "Thursday night",
       "name": "poll",
       "ok": true
     },

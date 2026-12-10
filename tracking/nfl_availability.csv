@@ -14897,6 +14897,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-10T00:54:02+00:00,2026-12-10T00:25Z,10,Tennessee Titans,TEN,3120464,John Franklin-Myers,DE,Questionable,QUESTIONABLE,Back,2026-12-13,"Franklin-Myers (back) did not participate in Wednesday's practice, John Glennon of NashvillePost.com reports."
 2026-12-10T00:54:02+00:00,2026-12-10T00:28Z,11,Indianapolis Colts,IND,3843843,Arden Key,DE,Questionable,QUESTIONABLE,Ankle,2026-12-13,Key (calf) did not participate in Wednesday's practice.
 2026-12-10T00:54:02+00:00,2026-12-10T00:31Z,33,Baltimore Ravens,BAL,3858276,Jaylinn Hawkins,S,Questionable,QUESTIONABLE,Left Knee,2026-12-13,Hawkins (knee) was a limited participant at the Ravens' practice Wednesday.
+2026-12-10T22:09:08+00:00,2026-12-10T00:31Z,33,Baltimore Ravens,BAL,3858276,Jaylinn Hawkins,S,Active,,,,Hawkins (knee) was a limited participant at the Ravens' practice Wednesday.
 2026-12-10T00:54:02+00:00,2026-12-10T00:31Z,33,Baltimore Ravens,BAL,4035245,Nnamdi Madubuike,DT,Questionable,QUESTIONABLE,Hamstring,2026-12-13,Madubuike (hamstring) was a limited participant in Wednesday's practice.
 2026-12-10T00:54:02+00:00,2026-12-10T00:34Z,5,Cleveland Browns,CLE,4613104,Malachi Corley,WR,Questionable,QUESTIONABLE,Quadriceps,2026-12-13,"Corley (quadriceps) was a limited participant in Wednesday's practice, Mary Kay Cabot of The Cleveland Plain Dealer reports."
 2026-12-10T00:54:02+00:00,2026-12-10T00:34Z,11,Indianapolis Colts,IND,4362523,Will Mallory,TE,Questionable,QUESTIONABLE,Hamstring,2026-12-13,Mallory (hamstring) did not participate in Wednesday's practice.
@@ -15075,3 +15076,36 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-10T21:09:27+00:00,2026-12-10T20:55Z,19,New York Giants,NYG,3115303,Jermaine Eluemunor,OT,Questionable,QUESTIONABLE,Ankle,2026-12-13,questionable
 2026-12-10T21:09:27+00:00,2026-12-10T20:59Z,18,New Orleans Saints,NO,4698597,Barion Brown,WR,Out,OUT,Left Knee,2026-12-20,out
 2026-12-10T21:09:27+00:00,2026-12-10T21:02Z,8,Detroit Lions,DET,4036507,Joe Bachie,LB,Questionable,QUESTIONABLE,Knee,2026-12-13,questionable
+2026-12-10T22:09:08+00:00,2026-12-10T21:06Z,10,Tennessee Titans,TEN,4429607,Cor'Dale Flott,CB,Questionable,QUESTIONABLE,Illness,2026-12-13,questionable
+2026-12-10T22:09:08+00:00,2026-12-10T21:08Z,8,Detroit Lions,DET,4361529,Isiah Pacheco,RB,Injured Reserve,IR-R,Back,2026-12-13,"Pacheco (back) was a full participant in Thursday's practice, Tim Twentyman of the Lions' official site reports."
+2026-12-10T22:09:08+00:00,2026-12-10T21:08Z,10,Tennessee Titans,TEN,4035663,Terrell Burgess,S,Active,,,,
+2026-12-10T22:09:08+00:00,2026-12-10T21:11Z,25,San Francisco 49ers,SF,3126486,Deebo Samuel Sr.,WR,Questionable,QUESTIONABLE,Shoulder Soreness,2026-12-13,"Samuel (shoulder) was back at practice Thursday in a non-contact jersey, Matt Barrows of The Athletic reports."
+2026-12-10T22:09:08+00:00,2026-12-10T21:12Z,19,New York Giants,NYG,4595348,Malik Nabers,WR,Questionable,QUESTIONABLE,Heel,2026-12-13,"Nabers (heel) remained a limited participant in Thursday's practice, Matt Citak of the Giants' official site reports."
+2026-12-10T22:09:08+00:00,2026-12-10T21:17Z,19,New York Giants,NYG,4696981,Cam Skattebo,RB,Questionable,QUESTIONABLE,Right Calf,2026-12-13,"Skattebo (calf) was listed as a limited participant in Thursday's practice, Matt Citak of the Giants' official site reports."
+2026-12-10T22:09:08+00:00,2026-12-10T21:18Z,15,Miami Dolphins,MIA,4682745,Jaylen Wright,RB,Active,,,,Offensive coordinator Bobby Slowik said Thursday that the Dolphins would go with a committee approach featuring Wright and Kaytron Allen in the backfield if Oll
+2026-12-10T22:09:08+00:00,2026-12-10T21:23Z,15,Miami Dolphins,MIA,4685246,Kaytron Allen,RB,Active,,,,Offensive coordinator Bobby Slowik said Thursday that the Dolphins would go with a backfield committee led by Allen and Jaylen Wright if Ollie Gordon (ankle) is
+2026-12-10T22:09:08+00:00,2026-12-10T21:23Z,19,New York Giants,NYG,4430261,Tyler Nubin,S,Questionable,QUESTIONABLE,Foot,2026-12-13,questionable
+2026-12-10T22:09:08+00:00,2026-12-10T21:24Z,19,New York Giants,NYG,4870914,Francis Mauigoa,OT,Active,,,,
+2026-12-10T22:09:08+00:00,2026-12-10T21:24Z,19,New York Giants,NYG,4334405,Tavierre Thomas,S,Active,,,,
+2026-12-10T22:09:08+00:00,2026-12-10T21:26Z,19,New York Giants,NYG,4360516,Tyrone Tracy Jr.,RB,Injured Reserve,IR-R,Hamstring Strain,2026-12-13,"Tracy (hamstring) was a limited participant in Thursday's practice, Matt Citak of the Giants' official site reports."
+2026-12-10T22:09:08+00:00,2026-12-10T21:27Z,33,Baltimore Ravens,BAL,4832793,Olaivavega Ioane,G,Active,,,,
+2026-12-10T22:09:08+00:00,2026-12-10T21:28Z,25,San Francisco 49ers,SF,16737,Mike Evans,WR,Questionable,QUESTIONABLE,Right Achilles Tendinitis,2026-12-13,"Evans (Achilles) isn't practicing Thursday but was spotted working out off to the side, Nick Wagoner of ESPN.com reports."
+2026-12-10T22:09:08+00:00,2026-12-10T21:28Z,27,Tampa Bay Buccaneers,TB,3116165,Chris Godwin Jr.,WR,Questionable,QUESTIONABLE,Shoulder,2026-12-13,Godwin (shoulder) was a limited participant at Thursday's practice.
+2026-12-10T22:09:08+00:00,2026-12-10T21:32Z,34,Houston Texans,HOU,4870893,Kayden McDonald,DT,Questionable,QUESTIONABLE,Knee,2026-12-13,questionable
+2026-12-10T22:09:08+00:00,2026-12-10T21:36Z,15,Miami Dolphins,MIA,4242512,Malik Willis,QB,Injured Reserve,IR-R,Groin,2026-12-13,"Willis (groin) remained a limited participant at practice Thursday, Marcel Louis-Jacques of ESPN.com reports."
+2026-12-10T22:09:08+00:00,2026-12-10T21:36Z,28,Washington Commanders,WSH,4262199,Sam Cosmi,G,Active,,,,
+2026-12-10T22:09:08+00:00,2026-12-10T21:37Z,34,Houston Texans,HOU,4429022,Kayshon Boutte,WR,Questionable,QUESTIONABLE,Hip,2026-12-13,Boutte (hip) remained sidelined at practice Thursday.
+2026-12-10T22:09:08+00:00,2026-12-10T21:38Z,28,Washington Commanders,WSH,2576736,Lucas Patrick,G,Active,,,,
+2026-12-10T22:09:08+00:00,2026-12-10T21:39Z,28,Washington Commanders,WSH,3929865,Charles Omenihu,DE,Questionable,QUESTIONABLE,Calf,2026-12-13,questionable
+2026-12-10T22:09:08+00:00,2026-12-10T21:41Z,12,Kansas City Chiefs,KC,4043041,Jaylon Moore,OT,Active,,,,
+2026-12-10T22:09:08+00:00,2026-12-10T21:41Z,12,Kansas City Chiefs,KC,4373280,Joshua Ezeudu,G,Active,,,,
+2026-12-10T22:09:08+00:00,2026-12-10T21:41Z,28,Washington Commanders,WSH,4426348,Jayden Daniels,QB,Active,,,,Daniels (ankle/hand/elbow) was listed as a full participant in Thursday's practice.
+2026-12-10T22:09:08+00:00,2026-12-10T21:45Z,34,Houston Texans,HOU,4366031,Tank Dell,WR,Questionable,QUESTIONABLE,Shoulder,2026-12-13,Dell (shoulder) was a limtied participant at Thursday's practice.
+2026-12-10T22:09:08+00:00,2026-12-10T21:46Z,14,Los Angeles Rams,LAR,4430737,Kyren Williams,RB,Questionable,QUESTIONABLE,Toe,2026-12-13,"Williams (toe) was in uniform and taking part in the Rams' team stretch ahead of Thursday's practice, Adam Grosbard of The Orange County Register reports."
+2026-12-10T22:09:08+00:00,2026-12-10T21:50Z,30,Jacksonville Jaguars,JAX,4685415,Travis Hunter,WR,Active,,,,"Hunter has set season highs in routes run and offensive snaps during each of Jacksonville's last two games, John Shipley of SI.com reports."
+2026-12-10T22:09:08+00:00,2026-12-10T21:51Z,18,New Orleans Saints,NO,3917660,David Edwards,G,Active,,,,
+2026-12-10T22:09:08+00:00,2026-12-10T21:52Z,18,New Orleans Saints,NO,4428350,Quincy Riley,CB,Active,,,,
+2026-12-10T22:09:08+00:00,2026-12-10T21:53Z,19,New York Giants,NYG,3115303,Jermaine Eluemunor,OT,Questionable,QUESTIONABLE,Ankle,2026-12-13,questionable
+2026-12-10T22:09:08+00:00,2026-12-10T21:54Z,18,New Orleans Saints,NO,5208518,Charlie Smyth,PK,Questionable,QUESTIONABLE,Hip Soreness,2026-12-13,Smyth (hip) was a limited participant in Thursday's practice.
+2026-12-10T22:09:08+00:00,2026-12-10T21:55Z,4,Cincinnati Bengals,CIN,4239993,Tee Higgins,WR,Active,,,,"Higgins (hamstring) upgraded to full participation at Thursday's practice, Charlie Goldsmith of Fox 19 Cincinnati reports."
+2026-12-10T22:09:08+00:00,2026-12-10T22:01Z,4,Cincinnati Bengals,CIN,3915511,Joe Burrow,QB,Active,,,,"Burrow (ankle/ribs) upgraded to full practice participation Thursday, Charlie Goldsmith of FOX19 reports."
