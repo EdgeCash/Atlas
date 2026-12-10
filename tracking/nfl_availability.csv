@@ -14936,6 +14936,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-10T01:38:57+00:00,2026-12-10T01:34Z,13,Las Vegas Raiders,LV,2972342,Adam Butler,DT,Active,,,,
 2026-12-10T01:38:57+00:00,2026-12-10T01:34Z,19,New York Giants,NYG,3115303,Jermaine Eluemunor,OT,Questionable,QUESTIONABLE,Ankle,2026-12-13,questionable
 2026-12-10T01:53:50+00:00,2026-12-10T01:37Z,14,Los Angeles Rams,LAR,4360797,Tutu Atwell,WR,Questionable,QUESTIONABLE,Illness,2026-12-13,"Atwell (illness) did not participate in Wednesday's estimated practice, Adam Caplan of SiriusXM NFL Radio reports."
+2026-12-10T23:54:02+00:00,2026-12-10T01:37Z,14,Los Angeles Rams,LAR,4360797,Tutu Atwell,WR,Active,,,,"Atwell (illness) did not participate in Wednesday's estimated practice, Adam Caplan of SiriusXM NFL Radio reports."
 2026-12-10T01:53:50+00:00,2026-12-10T01:40Z,34,Houston Texans,HOU,4429693,Aireontae Ersery,OT,Doubtful,DOUBTFUL,Groin Strain,2026-12-13,"Ersery could miss at least two weeks due to a Grade 2 groin strain that he sustained against the Steelers on Sunday, Aaron Wilson of KPRC 2 Houston reports."
 2026-12-10T01:53:50+00:00,2026-12-10T01:42Z,7,Denver Broncos,DEN,2612151,Alex Singleton,LB,Active,,,,"Singleton recorded six total tackles (three solo), including 1.0 sacks, during Sunday's 41-10 win over the Dolphins."
 2026-12-10T02:09:06+00:00,2026-12-10T01:43Z,3,Chicago Bears,CHI,4240459,Josh Blackwell,CB,Out,OUT,Left Ankle,2026-12-19,"Head coach Ben Johnson said Wednesday that Blackwell (ankle) will not play against the Dolphins on Sunday, Kevin Fishbain of The Athletic reports."
@@ -15151,3 +15152,15 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-10T23:38:55+00:00,2026-12-10T23:14Z,19,New York Giants,NYG,3115303,Jermaine Eluemunor,OT,Questionable,QUESTIONABLE,Ankle,2026-12-13,questionable
 2026-12-10T23:38:55+00:00,2026-12-10T23:15Z,23,Pittsburgh Steelers,PIT,4430802,Darnell Washington,TE,Questionable,QUESTIONABLE,Knee,2026-12-14,Washington didn't participate in Thursday's practice due to a knee injury.
 2026-12-10T23:38:55+00:00,2026-12-10T23:20Z,5,Cleveland Browns,CLE,4832800,Denzel Boston,WR,Questionable,QUESTIONABLE,Quadriceps,2026-12-13,Boston (quad) remained limited at practice Thursday.
+2026-12-10T23:54:02+00:00,2026-12-10T23:26Z,5,Cleveland Browns,CLE,4870653,KC Concepcion,WR,Questionable,QUESTIONABLE,Hamstring,2026-12-13,Concepcion (hamstring) remained limited at practice Thursday.
+2026-12-10T23:54:02+00:00,2026-12-10T23:30Z,14,Los Angeles Rams,LAR,3052180,Coleman Shelton,C,Active,,,,
+2026-12-10T23:54:02+00:00,2026-12-10T23:31Z,14,Los Angeles Rams,LAR,4429767,Emmanuel Forbes Jr.,CB,Questionable,QUESTIONABLE,Achilles,2026-12-13,questionable
+2026-12-10T23:54:02+00:00,2026-12-10T23:31Z,14,Los Angeles Rams,LAR,4428550,Omar Speights,LB,Questionable,QUESTIONABLE,Knee - MCL Sprain,2026-12-13,questionable
+2026-12-10T23:54:02+00:00,2026-12-10T23:31Z,19,New York Giants,NYG,3115303,Jermaine Eluemunor,OT,Questionable,QUESTIONABLE,Ankle,2026-12-13,questionable
+2026-12-10T23:54:02+00:00,2026-12-10T23:48Z,16,Minnesota Vikings,MIN,3133487,Andrew Van Ginkel,LB,Out,INACTIVE,Right Shoulder Surgery,2027-02-15,inactive
+2026-12-10T23:54:02+00:00,2026-12-10T23:48Z,16,Minnesota Vikings,MIN,3728281,Blake Cashman,LB,Active,,,,
+2026-12-10T23:54:02+00:00,2026-12-10T23:48Z,16,Minnesota Vikings,MIN,2573079,Carson Wentz,QB,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-10T23:54:02+00:00,2026-12-10T23:48Z,16,Minnesota Vikings,MIN,4044540,Isaiah Rodgers,CB,Out,INACTIVE,Thigh,2026-12-20,inactive
+2026-12-10T23:54:02+00:00,2026-12-10T23:48Z,16,Minnesota Vikings,MIN,4710865,Jakobe Thomas,S,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-10T23:54:02+00:00,2026-12-10T23:48Z,16,Minnesota Vikings,MIN,4573398,Max Brosmer,QB,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-10T23:54:02+00:00,2026-12-10T23:48Z,16,Minnesota Vikings,MIN,4430656,Myles Price,WR,Out,INACTIVE,Groin,2026-12-20,inactive
