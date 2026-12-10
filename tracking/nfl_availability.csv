@@ -14940,6 +14940,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-10T01:53:50+00:00,2026-12-10T01:42Z,7,Denver Broncos,DEN,2612151,Alex Singleton,LB,Active,,,,"Singleton recorded six total tackles (three solo), including 1.0 sacks, during Sunday's 41-10 win over the Dolphins."
 2026-12-10T02:09:06+00:00,2026-12-10T01:43Z,3,Chicago Bears,CHI,4240459,Josh Blackwell,CB,Out,OUT,Left Ankle,2026-12-19,"Head coach Ben Johnson said Wednesday that Blackwell (ankle) will not play against the Dolphins on Sunday, Kevin Fishbain of The Athletic reports."
 2026-12-10T01:53:50+00:00,2026-12-10T01:43Z,14,Los Angeles Rams,LAR,4242154,Kam Curl,S,Questionable,QUESTIONABLE,Toe,2026-12-13,"Curl (toe) was a limited participant in Wednesday's estimated practice, Adam Caplan of SiriusXM NFL Radio reports."
+2026-12-10T23:38:55+00:00,2026-12-10T01:43Z,14,Los Angeles Rams,LAR,4242154,Kam Curl,S,Active,,,,"Curl (toe) was a limited participant in Wednesday's estimated practice, Adam Caplan of SiriusXM NFL Radio reports."
 2026-12-10T01:53:50+00:00,2026-12-10T01:44Z,26,Seattle Seahawks,SEA,4887558,Emanuel Wilson,RB,Questionable,QUESTIONABLE,Shoulder,2026-12-13,questionable
 2026-12-10T01:53:50+00:00,2026-12-10T01:46Z,26,Seattle Seahawks,SEA,3929636,Irv Charles,WR,Questionable,QUESTIONABLE,Knee,2026-12-13,questionable
 2026-12-10T02:09:06+00:00,2026-12-10T01:47Z,26,Seattle Seahawks,SEA,4887558,Emanuel Wilson,RB,Questionable,QUESTIONABLE,Shoulder,2026-12-13,"Wilson (shoulder) did not practice Wednesday, Bob Condotta of The Seattle Times reports."
@@ -14960,6 +14961,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-10T02:09:06+00:00,2026-12-10T02:00Z,11,Indianapolis Colts,IND,3863182,Jerry Tillery,DT,Active,,,,Tillery (calf) was a full participant in Wednesday's practice.
 2026-12-10T02:09:06+00:00,2026-12-10T02:01Z,19,New York Giants,NYG,3115303,Jermaine Eluemunor,OT,Questionable,QUESTIONABLE,Ankle,2026-12-13,questionable
 2026-12-10T02:24:15+00:00,2026-12-10T02:03Z,13,Las Vegas Raiders,LV,4430896,JJ Pegues,DT,Active,,,,"Pegues (elbow) was a full participant in Wednesday's practice, Paul Gutierrez of the Raiders' official site reports."
+2026-12-10T23:38:55+00:00,2026-12-10T02:03Z,13,Las Vegas Raiders,LV,4430896,JJ Pegues,DT,Questionable,QUESTIONABLE,Elbow,2026-12-13,"Pegues (elbow) was a full participant in Wednesday's practice, Paul Gutierrez of the Raiders' official site reports."
 2026-12-10T02:24:15+00:00,2026-12-10T02:04Z,11,Indianapolis Colts,IND,4892240,Jalen Travis,OT,Active,,,,Travis (knee) was a full participant in Wednesday's practice.
 2026-12-10T02:24:15+00:00,2026-12-10T02:05Z,9,Green Bay Packers,GB,4428037,Jacob Monk,C,Injured Reserve,IR-R,Quadriceps,2026-12-13,"The Packers designated Monk (quadriceps) to return from injured reserve Wednesday, Aaron Wilson of KPRC 2 Houston reports."
 2026-12-10T02:24:15+00:00,2026-12-10T02:08Z,9,Green Bay Packers,GB,4683059,Collin Oliver,DE,Injured Reserve,IR-R,Achilles,2026-12-13,"The Packers designated Oliver (Achilles/calf) to return from injured reserve Wednesday, per the NFL's transaction log."
@@ -15142,6 +15144,10 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-10T23:09:25+00:00,2026-12-10T23:05Z,24,Los Angeles Chargers,LAC,4374269,Teair Tart,DT,Questionable,QUESTIONABLE,Illness,2026-12-13,questionable
 2026-12-10T23:09:25+00:00,2026-12-10T23:06Z,30,Jacksonville Jaguars,JAX,4431463,Wyatt Milum,G,Active,,,,Milum (concussion) was a full participant in Thursday's practice.
 2026-12-10T23:23:40+00:00,2026-12-10T23:09Z,13,Las Vegas Raiders,LV,3916655,Maxx Crosby,DE,Questionable,QUESTIONABLE,Back,2026-12-13,questionable
+2026-12-10T23:38:55+00:00,2026-12-10T23:10Z,30,Jacksonville Jaguars,JAX,3916433,Jakobi Meyers,WR,Questionable,QUESTIONABLE,Ankle,2026-12-14,Meyers (ankle) was a limited participant in Thursday's practice.
 2026-12-10T23:23:40+00:00,2026-12-10T23:10Z,13,Las Vegas Raiders,LV,4430896,JJ Pegues,DT,Questionable,QUESTIONABLE,Elbow,2026-12-13,questionable
 2026-12-10T23:23:40+00:00,2026-12-10T23:10Z,13,Las Vegas Raiders,LV,5157289,Jermod McCoy,CB,Active,,,,
 2026-12-10T23:23:40+00:00,2026-12-10T23:10Z,19,New York Giants,NYG,3115303,Jermaine Eluemunor,OT,Questionable,QUESTIONABLE,Ankle,2026-12-13,questionable
+2026-12-10T23:38:55+00:00,2026-12-10T23:14Z,19,New York Giants,NYG,3115303,Jermaine Eluemunor,OT,Questionable,QUESTIONABLE,Ankle,2026-12-13,questionable
+2026-12-10T23:38:55+00:00,2026-12-10T23:15Z,23,Pittsburgh Steelers,PIT,4430802,Darnell Washington,TE,Questionable,QUESTIONABLE,Knee,2026-12-14,Washington didn't participate in Thursday's practice due to a knee injury.
+2026-12-10T23:38:55+00:00,2026-12-10T23:20Z,5,Cleveland Browns,CLE,4832800,Denzel Boston,WR,Questionable,QUESTIONABLE,Quadriceps,2026-12-13,Boston (quad) remained limited at practice Thursday.
