@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-10T10:09:44.591898+00:00",
+      "detail": "market in 18s",
+      "mode": "ordinary",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-10T10:09:44.429619+00:00",
+      "detail": "4 cards, 16 NFL cards, 60 NHL cards, 8 teams, 30 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-10T09:12:08.683795+00:00",
       "detail": "4 cards, 16 NFL cards, 60 NHL cards, 8 teams, 30 NFL teams",
       "name": "build",
@@ -1277,24 +1290,11 @@
       "detail": "1 cards, 15 NFL cards, 50 NHL cards, 2 teams, 30 NFL teams",
       "name": "build",
       "ok": true
-    },
-    {
-      "at": "2026-12-08T06:54:59.900479+00:00",
-      "detail": "market in 23s",
-      "mode": "ordinary",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-12-08T06:54:59.719620+00:00",
-      "detail": "1 cards, 15 NFL cards, 50 NHL cards, 2 teams, 30 NFL teams",
-      "name": "build",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-10T09:12:08.683795+00:00",
+      "at": "2026-12-10T10:09:44.429619+00:00",
       "detail": "4 cards, 16 NFL cards, 60 NHL cards, 8 teams, 30 NFL teams",
       "name": "build",
       "ok": true
@@ -1306,8 +1306,9 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-10T09:12:04.288858+00:00",
-      "detail": "captured during the heavy refresh",
+      "at": "2026-12-10T10:09:44.591898+00:00",
+      "detail": "market in 18s",
+      "mode": "ordinary",
       "name": "poll",
       "ok": true
     },
@@ -1320,7 +1321,7 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-10T09:12:08.683795+00:00",
+      "at": "2026-12-10T10:09:44.429619+00:00",
       "detail": "4 cards, 16 NFL cards, 60 NHL cards, 8 teams, 30 NFL teams",
       "name": "build",
       "ok": true
@@ -1332,8 +1333,9 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-10T09:12:04.288858+00:00",
-      "detail": "captured during the heavy refresh",
+      "at": "2026-12-10T10:09:44.591898+00:00",
+      "detail": "market in 18s",
+      "mode": "ordinary",
       "name": "poll",
       "ok": true
     },
