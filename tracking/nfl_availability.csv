@@ -15193,11 +15193,13 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-11T00:38:45+00:00,2026-12-11T00:29Z,16,Minnesota Vikings,MIN,3728281,Blake Cashman,LB,Active,,,,Cashman (back) is active for Thursday's game at New England.
 2026-12-11T00:53:58+00:00,2026-12-11T00:30Z,24,Los Angeles Chargers,LAC,4430968,Kimani Vidal,RB,Doubtful,DOUBTFUL,Knee - MCL Sprain,2026-12-13,Vidal (knee) remained sidelined for Thursday's practice.
 2026-12-11T00:53:58+00:00,2026-12-11T00:30Z,10,Tennessee Titans,TEN,4429607,Cor'Dale Flott,CB,Questionable,QUESTIONABLE,Illness,2026-12-13,"Flott (illness) did not participate at the Titans' practice Thursday, Turron Davenport of ESPN.com reports."
+2026-12-11T22:08:50+00:00,2026-12-11T00:30Z,10,Tennessee Titans,TEN,4429607,Cor'Dale Flott,CB,Active,,,,"Flott (illness) did not participate at the Titans' practice Thursday, Turron Davenport of ESPN.com reports."
 2026-12-11T00:53:58+00:00,2026-12-11T00:34Z,19,New York Giants,NYG,4921249,Colton Hood,CB,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-13,"Hood (concussion) was a limited participant at the Giants' practice Thursday, Matt Citak of the team's official site reports."
 2026-12-11T00:53:58+00:00,2026-12-11T00:35Z,16,Minnesota Vikings,MIN,2573079,Carson Wentz,QB,Out,INACTIVE,Coach's Decision,2026-12-20,Wentz (coach's decision) is inactive as the Vikings' emergency No. 3 quarterback for Thursday's game at New England.
 2026-12-11T00:53:58+00:00,2026-12-11T00:37Z,33,Baltimore Ravens,BAL,3858276,Jaylinn Hawkins,S,Active,,,,"Hawkins (knee) was a full participant at the Ravens' practice Thursday, Cordell Woodland of 105.7 The Fan Baltimore reports."
 2026-12-11T01:08:50+00:00,2026-12-11T00:41Z,14,Los Angeles Rams,LAR,3122132,Myles Garrett,DE,Questionable,QUESTIONABLE,Hamstring Strain,2026-12-13,"Garrett (hamstring/knee) remained sidelined for Thursday's practice, Adam Caplan of SiriusXM NFL Radio reports."
 2026-12-11T01:08:50+00:00,2026-12-11T00:47Z,34,Houston Texans,HOU,2976560,Danielle Hunter,DE,Questionable,QUESTIONABLE,Hamstring Strain,2026-12-13,Hunter (hamstring) was limited in Thursday's practice.
+2026-12-11T22:08:50+00:00,2026-12-11T00:47Z,34,Houston Texans,HOU,2976560,Danielle Hunter,DE,Active,,,,Hunter (hamstring) was limited in Thursday's practice.
 2026-12-11T01:08:50+00:00,2026-12-11T00:50Z,34,Houston Texans,HOU,4372716,Nikko Remigio,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-13,Remigio (concussion) was a full participant at practice Thursday.
 2026-12-11T21:23:55+00:00,2026-12-11T00:50Z,34,Houston Texans,HOU,4372716,Nikko Remigio,WR,Active,,,,Remigio (concussion) was a full participant at practice Thursday.
 2026-12-11T01:23:49+00:00,2026-12-11T00:55Z,15,Miami Dolphins,MIA,4430681,Jared Wayne,WR,Questionable,QUESTIONABLE,Quadriceps,2026-12-13,"Wayne (quadriceps) was a non-participant at the Dolphins' practice Thursday, Barry Jackson of the Miami Herald reports."
@@ -15231,6 +15233,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-11T02:39:05+00:00,2026-12-11T02:09Z,12,Kansas City Chiefs,KC,4373280,Joshua Ezeudu,G,Active,,,,Ezeudu (foot) was a full participant at the Chiefs' practice Thursday.
 2026-12-11T02:39:05+00:00,2026-12-11T02:13Z,9,Green Bay Packers,GB,4242390,Aaron Banks,G,Questionable,QUESTIONABLE,Elbow,2026-12-13,Banks (elbow/shoulder) was a limited participant at practice Thursday.
 2026-12-11T02:39:05+00:00,2026-12-11T02:15Z,13,Las Vegas Raiders,LV,4430896,JJ Pegues,DT,Questionable,QUESTIONABLE,Elbow,2026-12-13,Pegues (elbow) did not practice Thursday.
+2026-12-11T22:08:50+00:00,2026-12-11T02:15Z,13,Las Vegas Raiders,LV,4430896,JJ Pegues,DT,Out,OUT,Elbow,2026-12-20,Pegues (elbow) did not practice Thursday.
 2026-12-11T02:39:05+00:00,2026-12-11T02:18Z,30,Jacksonville Jaguars,JAX,4360502,Kaevon Merriweather,S,Active,,,,Merriweather (foot) was a full participant at the Jaguars' practice Thursday.
 2026-12-11T02:39:05+00:00,2026-12-11T02:21Z,14,Los Angeles Rams,LAR,3052180,Coleman Shelton,C,Active,,,,"Shelton (hamstring) was a full participant in Thursday's practice, Adam Caplan of SiriusXM NFL Radio reports."
 2026-12-11T02:54:04+00:00,2026-12-11T02:25Z,23,Pittsburgh Steelers,PIT,4608004,Donte Kent,CB,Out,PUP-R,Knee - ACL Surgery,2026-12-14,Kent (knee) was a limited participant at the Steelers' practice Thursday.
@@ -15305,6 +15308,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-11T19:24:02+00:00,2026-12-11T18:09Z,16,Minnesota Vikings,MIN,4708049,Gavin Bartholomew,TE,Doubtful,DOUBTFUL,Knee,2026-12-20,"Bartholomew is set to undergo further tests on a knee injury Friday, Ben Goessling of The Minnesota Star Tribune reports."
 2026-12-11T18:24:01+00:00,2026-12-11T18:09Z,19,New York Giants,NYG,3115303,Jermaine Eluemunor,OT,Questionable,QUESTIONABLE,Ankle,2026-12-13,questionable
 2026-12-11T19:24:02+00:00,2026-12-11T18:14Z,23,Pittsburgh Steelers,PIT,4430802,Darnell Washington,TE,Questionable,QUESTIONABLE,Knee,2026-12-14,"Washington (knee) was present for practice Friday, per DK Pittsburgh Sports."
+2026-12-11T22:08:50+00:00,2026-12-11T18:14Z,23,Pittsburgh Steelers,PIT,4430802,Darnell Washington,TE,Active,,,,"Washington (knee) was present for practice Friday, per DK Pittsburgh Sports."
 2026-12-11T18:24:01+00:00,2026-12-11T18:16Z,1,Atlanta Falcons,ATL,4360248,Kyle Pitts Sr.,TE,Questionable,QUESTIONABLE,Foot,2026-12-13,"Pitts (foot) is listed as questionable for Sunday's game at Cleveland, Daniel Flick of The Atlanta Journal-Constitution reports."
 2026-12-11T18:24:01+00:00,2026-12-11T18:17Z,11,Indianapolis Colts,IND,3843843,Arden Key,DE,Out,OUT,Ankle,2026-12-20,out
 2026-12-11T19:24:02+00:00,2026-12-11T18:22Z,33,Baltimore Ravens,BAL,4360939,Rashod Bateman,WR,Questionable,QUESTIONABLE,Illness,2026-12-13,"Bateman (illness) wasn't present for the media-access portion of Friday's practice, Jamison Hensley of ESPN.com reports."
@@ -15387,8 +15391,32 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-11T21:23:55+00:00,2026-12-11T21:10Z,11,Indianapolis Colts,IND,4686468,Seth McGowan,RB,Questionable,QUESTIONABLE,Hamstring,2026-12-13,McGowan (hamstring) is listed as questionable for Sunday's game against the Eagles after he did not practice Friday.
 2026-12-11T21:23:55+00:00,2026-12-11T21:10Z,30,Jacksonville Jaguars,JAX,4432620,Parker Washington,WR,Questionable,QUESTIONABLE,Right Shoulder - AC Joint Sprain,2026-12-14,Washington (shoulder) remained limited at practice Friday.
 2026-12-11T21:23:55+00:00,2026-12-11T21:14Z,3,Chicago Bears,CHI,4240459,Josh Blackwell,CB,Injured Reserve,IR,Left Ankle,2027-01-10,ir
+2026-12-11T22:08:50+00:00,2026-12-11T21:14Z,5,Cleveland Browns,CLE,4241463,Jerry Jeudy,WR,Active,,,,"Jeudy (hip) doesn't have an injury designation for Sunday's game against Atlanta, Mary Kay Cabot of The Cleveland Plain Dealer reports."
 2026-12-11T21:23:55+00:00,2026-12-11T21:14Z,19,New York Giants,NYG,3115303,Jermaine Eluemunor,OT,Questionable,QUESTIONABLE,Ankle,2026-12-13,questionable
 2026-12-11T21:23:55+00:00,2026-12-11T21:16Z,9,Green Bay Packers,GB,4430191,Skyy Moore,WR,Out,OUT,Ribs,2026-12-20,out
 2026-12-11T21:23:55+00:00,2026-12-11T21:17Z,9,Green Bay Packers,GB,4361423,Micah Parsons,DE,Active,,,,
+2026-12-11T22:08:50+00:00,2026-12-11T21:17Z,34,Houston Texans,HOU,4366031,Tank Dell,WR,Questionable,QUESTIONABLE,Shoulder,2026-12-13,Dell (shoulder) is listed as questionable for Sunday's game against Washington after upgrading to full practice participation Friday.
 2026-12-11T21:23:55+00:00,2026-12-11T21:18Z,9,Green Bay Packers,GB,4686906,Lukas Van Ness,DE,Active,,,,
 2026-12-11T21:23:55+00:00,2026-12-11T21:18Z,9,Green Bay Packers,GB,4426411,Sean Rhyan,G,Questionable,QUESTIONABLE,Ankle,2026-12-13,questionable
+2026-12-11T22:08:50+00:00,2026-12-11T21:18Z,34,Houston Texans,HOU,4429022,Kayshon Boutte,WR,Out,OUT,Hip,2026-12-20,Boutte (hip) has been ruled out for Sunday's game against Washington
+2026-12-11T22:08:50+00:00,2026-12-11T21:22Z,34,Houston Texans,HOU,4033812,Jake Hansen,LB,Out,OUT,Back,2026-12-20,out
+2026-12-11T22:08:50+00:00,2026-12-11T21:23Z,34,Houston Texans,HOU,4429693,Aireontae Ersery,OT,Out,OUT,Groin Strain,2026-12-20,out
+2026-12-11T22:08:50+00:00,2026-12-11T21:23Z,34,Houston Texans,HOU,3043109,Trent Brown,OT,Out,OUT,Finger Surgery,2026-12-20,out
+2026-12-11T22:08:50+00:00,2026-12-11T21:24Z,8,Detroit Lions,DET,4036507,Joe Bachie,LB,Out,OUT,Knee,2026-12-20,out
+2026-12-11T22:08:50+00:00,2026-12-11T21:24Z,8,Detroit Lions,DET,4429187,Seth McLaughlin,C,Questionable,QUESTIONABLE,Back,2026-12-13,questionable
+2026-12-11T22:08:50+00:00,2026-12-11T21:24Z,8,Detroit Lions,DET,4361861,Tyler Lacy,DT,Out,OUT,Shoulder,2026-12-20,out
+2026-12-11T22:08:50+00:00,2026-12-11T21:30Z,20,New York Jets,NYJ,3117255,Harrison Phillips,DT,Active,,,,
+2026-12-11T22:08:50+00:00,2026-12-11T21:32Z,20,New York Jets,NYJ,4429636,Blake Freeland,OL,Out,OUT,Back,2026-12-20,out
+2026-12-11T22:08:50+00:00,2026-12-11T21:36Z,20,New York Jets,NYJ,4723820,Omar Cooper Jr.,WR,Active,,,,Cooper (ankle/groin) was a full practice participant all week and doesn't have an injury designation for Sunday's matchup with Denver.
+2026-12-11T22:08:50+00:00,2026-12-11T21:37Z,19,New York Giants,NYG,4595348,Malik Nabers,WR,Active,,,,Nabers (heel/finger) doesn't have a designation for Sunday's game at Seattle.
+2026-12-11T22:08:50+00:00,2026-12-11T21:43Z,8,Detroit Lions,DET,4361529,Isiah Pacheco,RB,Injured Reserve,IR-R,Back,2026-12-13,Pacheco (back) and Jahmyr Gibbs (ankle) are listed as questionable for Sunday's game against Tennessee.
+2026-12-11T22:08:50+00:00,2026-12-11T21:44Z,19,New York Giants,NYG,4696981,Cam Skattebo,RB,Active,,,,Skattebo (calf) doesn't have a designation for Sunday's game in Seattle.
+2026-12-11T22:08:50+00:00,2026-12-11T21:47Z,13,Las Vegas Raiders,LV,4685978,Darrell Luter Jr.,CB,Out,OUT,Knee,2026-12-20,out
+2026-12-11T22:08:50+00:00,2026-12-11T21:50Z,19,New York Giants,NYG,4360516,Tyrone Tracy Jr.,RB,Injured Reserve,IR-R,Hamstring Strain,2026-12-13,"Tracy (hamstring) is listed as questionable for Sunday's game at Seattle, after head coach John Harbaugh said he expects the running back to play, Dan Duggan of"
+2026-12-11T22:08:50+00:00,2026-12-11T21:51Z,26,Seattle Seahawks,SEA,4887558,Emanuel Wilson,RB,Active,,,,"Wilson (shoulder) doesn't have a designation for Sunday's game against the Giants, Bob Condotta of The Seattle Times reports."
+2026-12-11T22:08:50+00:00,2026-12-11T21:53Z,24,Los Angeles Chargers,LAC,4686612,Tre' Harris,WR,Questionable,QUESTIONABLE,Back,2026-12-13,Harris (back) didn't practice Friday and is listed as questionable for Sunday's game against the Raiders.
+2026-12-11T22:08:50+00:00,2026-12-11T21:54Z,30,Jacksonville Jaguars,JAX,3916433,Jakobi Meyers,WR,Questionable,QUESTIONABLE,Ankle,2026-12-14,Meyers (ankle) remained listed as limited at practice Friday.
+2026-12-11T22:08:50+00:00,2026-12-11T21:54Z,24,Los Angeles Chargers,LAC,4430968,Kimani Vidal,RB,Out,OUT,Knee - MCL Sprain,2026-12-17,Vidal (knee) has been ruled out for Sunday's game at Las Vegas.
+2026-12-11T22:08:50+00:00,2026-12-11T21:56Z,24,Los Angeles Chargers,LAC,3123076,David Njoku,TE,Active,,,,"Noku (shoulder) doesn't have an injury designation for Sunday's game against the Raiders, Noah Furtado of The Athletic reports."
+2026-12-11T22:08:50+00:00,2026-12-11T22:01Z,13,Las Vegas Raiders,LV,3916655,Maxx Crosby,DE,Active,,,,
+2026-12-11T22:08:50+00:00,2026-12-11T22:01Z,19,New York Giants,NYG,3115303,Jermaine Eluemunor,OT,Questionable,QUESTIONABLE,Ankle,2026-12-13,questionable
