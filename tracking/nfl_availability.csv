@@ -15205,6 +15205,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-11T01:39:15+00:00,2026-12-11T01:21Z,30,Jacksonville Jaguars,JAX,4429168,Antonio Johnson,S,Questionable,QUESTIONABLE,Shoulder,2026-12-14,Johnson (shoulder) was limited in Thursday's practice.
 2026-12-11T01:53:55+00:00,2026-12-11T01:26Z,30,Jacksonville Jaguars,JAX,4244049,Quintin Morris,TE,Questionable,QUESTIONABLE,Ankle,2026-12-14,Morris (ankle) was a limited participant at the Jaguars' practice Thursday.
 2026-12-11T01:53:55+00:00,2026-12-11T01:29Z,5,Cleveland Browns,CLE,4873232,Mason Graham,DT,Questionable,QUESTIONABLE,Shoulder,2026-12-13,Graham (shoulder) was limited in Thursday's practice.
+2026-12-11T03:53:56+00:00,2026-12-11T01:29Z,15,Miami Dolphins,MIA,4426374,Tyrique Stevenson Sr.,CB,Active,,,,"The Dolphins signed Stevenson on Thursday, Ian Rapoport of NFL Network reports."
 2026-12-11T01:39:15+00:00,2026-12-11T01:33Z,24,Los Angeles Chargers,LAC,4362477,Derius Davis,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-13,Davis (concussion) was a full participant at the Chargers' practice Thursday.
 2026-12-11T02:08:56+00:00,2026-12-11T01:39Z,23,Pittsburgh Steelers,PIT,2975674,Robert Tonyan,TE,Questionable,QUESTIONABLE,Illness,2026-12-14,Tonyan (illness) did not participate at the Steelers' practice Thursday.
 2026-12-11T02:08:56+00:00,2026-12-11T01:41Z,14,Los Angeles Rams,LAR,4242154,Kam Curl,S,Active,,,,"Curl (toe) was a full participant in Thursday's practice, Adam Caplan of SiriusXM NFL Radio reports."
@@ -15234,3 +15235,6 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-11T03:24:08+00:00,2026-12-11T03:11Z,21,Philadelphia Eagles,PHI,4693345,Cole Wisniewski,S,Active,,,,Wisniewski recorded 10 total tackles (three solo) during Sunday's 39-38 loss to Arizona.
 2026-12-11T03:39:03+00:00,2026-12-11T03:18Z,17,New England Patriots,NE,4921438,Caleb Lomu,OT,Questionable,QUESTIONABLE,Knee,2026-12-21,Lomu (knee) will not return to Thursday night's game against the Vikings.
 2026-12-11T03:39:03+00:00,2026-12-11T03:29Z,16,Minnesota Vikings,MIN,4708049,Gavin Bartholomew,TE,Out,OUT,Knee,2026-12-20,out
+2026-12-11T03:53:56+00:00,2026-12-11T03:39Z,16,Minnesota Vikings,MIN,4708049,Gavin Bartholomew,TE,Out,OUT,Knee,2026-12-20,Bartholomew (knee) has been ruled out for the remainder of Thursday night's matchup with the Patriots.
+2026-12-11T03:53:56+00:00,2026-12-11T03:41Z,17,New England Patriots,NE,3916923,Carlton Davis III,CB,Active,,,,
+2026-12-11T03:53:56+00:00,2026-12-11T03:41Z,19,New York Giants,NYG,3115303,Jermaine Eluemunor,OT,Questionable,QUESTIONABLE,Ankle,2026-12-13,questionable
