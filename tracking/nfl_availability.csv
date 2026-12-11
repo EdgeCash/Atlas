@@ -15058,6 +15058,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-10T20:08:49+00:00,2026-12-10T19:22Z,13,Las Vegas Raiders,LV,4432665,Brock Bowers,TE,Questionable,QUESTIONABLE,Ankle,2026-12-13,"Bowers (ankle) was spotted taking part in practice Thursday, Sam Warren of The Athletic reports."
 2026-12-10T20:08:49+00:00,2026-12-10T19:27Z,8,Detroit Lions,DET,4429795,Jahmyr Gibbs,RB,Questionable,QUESTIONABLE,Ankle Sprain,2026-12-13,"Gibbs (ankle) did not practice Thursday, Dave Birkett of the Detroit Free Press reports."
 2026-12-10T20:08:49+00:00,2026-12-10T19:30Z,11,Indianapolis Colts,IND,4362523,Will Mallory,TE,Questionable,QUESTIONABLE,Hamstring,2026-12-13,"Mallory (hamstring) doesn't appear to be practicing Thursday, Nathan Brown of The Indianapolis Star reports."
+2026-12-11T18:24:01+00:00,2026-12-10T19:30Z,11,Indianapolis Colts,IND,4362523,Will Mallory,TE,Out,OUT,Hamstring,2026-12-20,"Mallory (hamstring) doesn't appear to be practicing Thursday, Nathan Brown of The Indianapolis Star reports."
 2026-12-10T20:08:49+00:00,2026-12-10T19:32Z,19,New York Giants,NYG,3115303,Jermaine Eluemunor,OT,Questionable,QUESTIONABLE,Ankle,2026-12-13,questionable
 2026-12-10T20:08:49+00:00,2026-12-10T19:36Z,21,Philadelphia Eagles,PHI,4691903,Mason Reiger,LB,Active,,,,Reiger signed with the Eagles on Thursday.
 2026-12-10T20:08:49+00:00,2026-12-10T19:44Z,23,Pittsburgh Steelers,PIT,4608004,Donte Kent,CB,Out,PUP-R,Knee - ACL Surgery,2026-12-14,Kent (knee) was designated to return from the reserve/PUP list by the Steelers on Thursday.
@@ -15202,6 +15203,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-11T01:39:15+00:00,2026-12-11T01:14Z,13,Las Vegas Raiders,LV,3916655,Maxx Crosby,DE,Questionable,QUESTIONABLE,Back,2026-12-13,Crosby (back) was a limited participant at practice Thursday.
 2026-12-11T01:39:15+00:00,2026-12-11T01:16Z,21,Philadelphia Eagles,PHI,3139368,Marcus Epps,S,Questionable,QUESTIONABLE,Foot,2026-12-13,Epps (foot) was a limited participant at the Eagles' practice Thursday.
 2026-12-11T01:39:15+00:00,2026-12-11T01:17Z,28,Washington Commanders,WSH,4426948,Luke McCaffrey,WR,Questionable,QUESTIONABLE,Neck Stinger,2026-12-13,McCaffrey (neck) remained sidelined at practice Thursday.
+2026-12-11T18:24:01+00:00,2026-12-11T01:17Z,28,Washington Commanders,WSH,4426948,Luke McCaffrey,WR,Out,OUT,Neck Stinger,2026-12-20,McCaffrey (neck) remained sidelined at practice Thursday.
 2026-12-11T01:39:15+00:00,2026-12-11T01:18Z,28,Washington Commanders,WSH,4239694,Amik Robertson,CB,Questionable,QUESTIONABLE,Ankle,2026-12-13,Robertson (ankle) was limited in Thursday's practice.
 2026-12-11T01:39:15+00:00,2026-12-11T01:21Z,30,Jacksonville Jaguars,JAX,4429168,Antonio Johnson,S,Questionable,QUESTIONABLE,Shoulder,2026-12-14,Johnson (shoulder) was limited in Thursday's practice.
 2026-12-11T01:53:55+00:00,2026-12-11T01:26Z,30,Jacksonville Jaguars,JAX,4244049,Quintin Morris,TE,Questionable,QUESTIONABLE,Ankle,2026-12-14,Morris (ankle) was a limited participant at the Jaguars' practice Thursday.
@@ -15278,4 +15280,23 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-11T17:24:26+00:00,2026-12-11T16:57Z,8,Detroit Lions,DET,4429795,Jahmyr Gibbs,RB,Questionable,QUESTIONABLE,Ankle Sprain,2026-12-13,"Gibbs (ankle) will return to practice Friday, per Lions head coach Dan Campbell, Tim Twentyman of the Lions' official site reports."
 2026-12-11T17:24:26+00:00,2026-12-11T17:01Z,19,New York Giants,NYG,3115303,Jermaine Eluemunor,OT,Questionable,QUESTIONABLE,Ankle,2026-12-13,questionable
 2026-12-11T17:24:26+00:00,2026-12-11T17:06Z,5,Cleveland Browns,CLE,4685702,Quinshon Judkins,RB,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-13,"Judkins (concussion) remained sidelined at practice Friday, Scott Petrak of the Elyria Chronicle-Telegram reports."
+2026-12-11T18:24:01+00:00,2026-12-11T17:17Z,11,Indianapolis Colts,IND,4686468,Seth McGowan,RB,Questionable,QUESTIONABLE,Hamstring,2026-12-13,"McGowan (hamstring) isn't participating in Friday's practice, James Boyd of The Athletic reports."
+2026-12-11T18:24:01+00:00,2026-12-11T17:17Z,27,Tampa Bay Buccaneers,TB,3116165,Chris Godwin Jr.,WR,Questionable,QUESTIONABLE,Shoulder,2026-12-13,"Godwin (shoulder) is questionable for Sunday's game against the Ravens, Brianna Dix of the Buccaneers' official site reports."
 2026-12-11T17:24:26+00:00,2026-12-11T17:19Z,1,Atlanta Falcons,ATL,4360248,Kyle Pitts Sr.,TE,Questionable,QUESTIONABLE,Foot,2026-12-13,"Pitts (foot) was spotted at practice Friday after not practicing Thursday, Daniel Flick of The Atlanta Journal-Constitution reports."
+2026-12-11T18:24:01+00:00,2026-12-11T17:25Z,30,Jacksonville Jaguars,JAX,4882093,Bhayshul Tuten,RB,Questionable,QUESTIONABLE,Right Ankle,2026-12-14,"Tuten (ankle/foot) wasn't wearing a helmet during the initial stage of Friday's practice, Ryan O'Halloran of the Florida Times-Union reports."
+2026-12-11T18:24:01+00:00,2026-12-11T17:32Z,19,New York Giants,NYG,4595348,Malik Nabers,WR,Questionable,QUESTIONABLE,Heel,2026-12-13,"Nabers (heel) didn't participate in Friday's practice but may still play Sunday at Seattle, Jordan Raanan of ESPN reports."
+2026-12-11T18:24:01+00:00,2026-12-11T17:34Z,21,Philadelphia Eagles,PHI,3121023,Dallas Goedert,TE,Doubtful,DOUBTFUL,Right Shoulder,2026-12-13,"Goedert (shoulder) remained off to the side during Friday's practice session, Dave Zangaro of NBC Sports Philadelphia reports."
+2026-12-11T18:24:01+00:00,2026-12-11T17:38Z,29,Carolina Panthers,CAR,4362647,Damien Lewis,G,Active,,,,
+2026-12-11T18:24:01+00:00,2026-12-11T17:38Z,29,Carolina Panthers,CAR,4243256,Devin Lloyd,LB,Active,,,,
+2026-12-11T18:24:01+00:00,2026-12-11T17:38Z,29,Carolina Panthers,CAR,4036063,Patrick Jones II,LB,Out,OUT,Ankle,2026-12-20,out
+2026-12-11T18:24:01+00:00,2026-12-11T17:38Z,29,Carolina Panthers,CAR,3917592,Robert Hunt,G,Active,,,,
+2026-12-11T18:24:01+00:00,2026-12-11T17:38Z,29,Carolina Panthers,CAR,4372780,Tommy Tremble,TE,Active,,,,
+2026-12-11T18:24:01+00:00,2026-12-11T17:39Z,4,Cincinnati Bengals,CIN,4239993,Tee Higgins,WR,Active,,,,"Coach Zac Taylor said Friday that Higgins (hamstring) won't need a pregame workout to confirm his availability for Sunday's game against the Chiefs, Jay Morriso"
+2026-12-11T18:24:01+00:00,2026-12-11T17:47Z,4,Cincinnati Bengals,CIN,3915511,Joe Burrow,QB,Active,,,,"Bengals coach Zac Taylor confirmed Friday that Burrow (ankle/ribs) is good to go for Sunday's game against the Chiefs, Kelsey Conway of The Cincinnati Enquirer "
+2026-12-11T18:24:01+00:00,2026-12-11T17:50Z,28,Washington Commanders,WSH,3929865,Charles Omenihu,DE,Out,OUT,Calf,2026-12-20,out
+2026-12-11T18:24:01+00:00,2026-12-11T18:00Z,30,Jacksonville Jaguars,JAX,4432620,Parker Washington,WR,Questionable,QUESTIONABLE,Right Shoulder - AC Joint Sprain,2026-12-14,"After initially going inside following warmups, per Demetrius Harvey of The Florida Times-Union, Washington (shoulder) returned to the field before the end of t"
+2026-12-11T18:24:01+00:00,2026-12-11T18:09Z,2,Buffalo Bills,BUF,4362506,Greg Rousseau,LB,Out,OUT,Knee,2026-12-19,out
+2026-12-11T18:24:01+00:00,2026-12-11T18:09Z,16,Minnesota Vikings,MIN,4708049,Gavin Bartholomew,TE,Questionable,QUESTIONABLE,Knee,2026-12-20,"Bartholomew is set to undergo further tests on a knee injury Friday, Ben Goessling of The Minnesota Star Tribune reports."
+2026-12-11T18:24:01+00:00,2026-12-11T18:09Z,19,New York Giants,NYG,3115303,Jermaine Eluemunor,OT,Questionable,QUESTIONABLE,Ankle,2026-12-13,questionable
+2026-12-11T18:24:01+00:00,2026-12-11T18:16Z,1,Atlanta Falcons,ATL,4360248,Kyle Pitts Sr.,TE,Questionable,QUESTIONABLE,Foot,2026-12-13,"Pitts (foot) is listed as questionable for Sunday's game at Cleveland, Daniel Flick of The Atlanta Journal-Constitution reports."
+2026-12-11T18:24:01+00:00,2026-12-11T18:17Z,11,Indianapolis Colts,IND,3843843,Arden Key,DE,Out,OUT,Ankle,2026-12-20,out
