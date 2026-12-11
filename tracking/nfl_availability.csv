@@ -15174,3 +15174,6 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-11T00:09:06+00:00,2026-12-10T23:51Z,17,New England Patriots,NE,4565293,Marcus Bryant,OT,Out,INACTIVE,Coach's Decision,2026-12-21,inactive
 2026-12-11T00:09:06+00:00,2026-12-10T23:53Z,19,New York Giants,NYG,3115303,Jermaine Eluemunor,OT,Questionable,QUESTIONABLE,Ankle,2026-12-13,questionable
 2026-12-11T00:09:06+00:00,2026-12-10T23:53Z,26,Seattle Seahawks,SEA,4364623,Patrick O'Connell,LB,Active,,,,
+2026-12-11T00:23:51+00:00,2026-12-10T23:58Z,17,New England Patriots,NE,4613202,Kyle Williams,WR,Out,INACTIVE,Coach's Decision,2026-12-21,"Williams is inactive for Thursday night's game against the Vikings, Evan Lazar of the Patriots' official site reports."
+2026-12-11T00:23:51+00:00,2026-12-11T00:00Z,19,New York Giants,NYG,3115303,Jermaine Eluemunor,OT,Questionable,QUESTIONABLE,Ankle,2026-12-13,questionable
+2026-12-11T00:23:51+00:00,2026-12-11T00:06Z,26,Seattle Seahawks,SEA,4887558,Emanuel Wilson,RB,Questionable,QUESTIONABLE,Shoulder,2026-12-13,"Wilson (shoulder) was upgraded to a limited participant on Thursday's injury report, John Boyle of the Seahawks' official site reports."
