@@ -14968,6 +14968,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-10T02:24:15+00:00,2026-12-10T02:08Z,9,Green Bay Packers,GB,4683059,Collin Oliver,DE,Injured Reserve,IR-R,Achilles,2026-12-13,"The Packers designated Oliver (Achilles/calf) to return from injured reserve Wednesday, per the NFL's transaction log."
 2026-12-10T02:24:15+00:00,2026-12-10T02:10Z,15,Miami Dolphins,MIA,4879212,Trey Moore,LB,Injured Reserve,IR-R,Ankle Surgery,2026-12-20,"The Dolphins designated Moore (ankle) to return from injured reserve Wednesday, per the NFL's transaction log."
 2026-12-10T02:24:15+00:00,2026-12-10T02:11Z,26,Seattle Seahawks,SEA,3115312,Jarran Reed,DT,Active,,,,"Reed (toe) was not listed on the Seahawks' official injury report Wednesday, Bob Condotta of The Seattle Times reports."
+2026-12-11T00:09:06+00:00,2026-12-10T02:11Z,26,Seattle Seahawks,SEA,3115312,Jarran Reed,DT,Questionable,QUESTIONABLE,Toe,2026-12-13,"Reed (toe) was not listed on the Seahawks' official injury report Wednesday, Bob Condotta of The Seattle Times reports."
 2026-12-10T02:24:15+00:00,2026-12-10T02:12Z,11,Indianapolis Colts,IND,4240896,Micheal Clemons,DE,Injured Reserve,IR-R,Toe,2026-12-20,"The Colts designated Clemons (toe) to return from injured reserve Wednesday, Abby Halpin of the Colts' official site reports."
 2026-12-10T02:24:15+00:00,2026-12-10T02:15Z,26,Seattle Seahawks,SEA,3929636,Irv Charles,WR,Questionable,QUESTIONABLE,Knee,2026-12-13,"Charles (knee) was estimated as a limited participant on the Seahawks' official injury report Wednesday, Bob Condotta of The Seattle Times reports."
 2026-12-10T02:24:15+00:00,2026-12-10T02:20Z,26,Seattle Seahawks,SEA,4362851,Ernest Jones IV,LB,Questionable,QUESTIONABLE,Knee,2026-12-13,Jones recorded seven tackles (two solo) during Monday's 36-10 win versus the Cowboys.
@@ -15157,6 +15158,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-10T23:54:02+00:00,2026-12-10T23:31Z,14,Los Angeles Rams,LAR,4429767,Emmanuel Forbes Jr.,CB,Questionable,QUESTIONABLE,Achilles,2026-12-13,questionable
 2026-12-10T23:54:02+00:00,2026-12-10T23:31Z,14,Los Angeles Rams,LAR,4428550,Omar Speights,LB,Questionable,QUESTIONABLE,Knee - MCL Sprain,2026-12-13,questionable
 2026-12-10T23:54:02+00:00,2026-12-10T23:31Z,19,New York Giants,NYG,3115303,Jermaine Eluemunor,OT,Questionable,QUESTIONABLE,Ankle,2026-12-13,questionable
+2026-12-11T00:09:06+00:00,2026-12-10T23:41Z,14,Los Angeles Rams,LAR,4430737,Kyren Williams,RB,Questionable,QUESTIONABLE,Toe,2026-12-13,"Williams (toe) upgraded to limited practice participation Thursday, Adam Caplan of SiriusXM NFL Radio reports."
 2026-12-10T23:54:02+00:00,2026-12-10T23:48Z,16,Minnesota Vikings,MIN,3133487,Andrew Van Ginkel,LB,Out,INACTIVE,Right Shoulder Surgery,2027-02-15,inactive
 2026-12-10T23:54:02+00:00,2026-12-10T23:48Z,16,Minnesota Vikings,MIN,3728281,Blake Cashman,LB,Active,,,,
 2026-12-10T23:54:02+00:00,2026-12-10T23:48Z,16,Minnesota Vikings,MIN,2573079,Carson Wentz,QB,Out,INACTIVE,Coach's Decision,,inactive
@@ -15164,3 +15166,11 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-10T23:54:02+00:00,2026-12-10T23:48Z,16,Minnesota Vikings,MIN,4710865,Jakobe Thomas,S,Out,INACTIVE,Coach's Decision,,inactive
 2026-12-10T23:54:02+00:00,2026-12-10T23:48Z,16,Minnesota Vikings,MIN,4573398,Max Brosmer,QB,Out,INACTIVE,Coach's Decision,,inactive
 2026-12-10T23:54:02+00:00,2026-12-10T23:48Z,16,Minnesota Vikings,MIN,4430656,Myles Price,WR,Out,INACTIVE,Groin,2026-12-20,inactive
+2026-12-11T00:09:06+00:00,2026-12-10T23:51Z,17,New England Patriots,NE,4688779,Channing Canada,CB,Out,INACTIVE,Coach's Decision,2026-12-21,inactive
+2026-12-11T00:09:06+00:00,2026-12-10T23:51Z,17,New England Patriots,NE,4431526,Dametrious Crownover,OT,Out,INACTIVE,Coach's Decision,2026-12-21,inactive
+2026-12-11T00:09:06+00:00,2026-12-10T23:51Z,17,New England Patriots,NE,4431452,Drake Maye,QB,Out,INACTIVE,Right Lower Leg Fracture,2027-01-03,inactive
+2026-12-11T00:09:06+00:00,2026-12-10T23:51Z,17,New England Patriots,NE,4567171,Eric Gregory,DT,Out,INACTIVE,Coach's Decision,2026-12-21,inactive
+2026-12-11T00:09:06+00:00,2026-12-10T23:51Z,17,New England Patriots,NE,4613202,Kyle Williams,WR,Out,INACTIVE,Coach's Decision,2026-12-21,inactive
+2026-12-11T00:09:06+00:00,2026-12-10T23:51Z,17,New England Patriots,NE,4565293,Marcus Bryant,OT,Out,INACTIVE,Coach's Decision,2026-12-21,inactive
+2026-12-11T00:09:06+00:00,2026-12-10T23:53Z,19,New York Giants,NYG,3115303,Jermaine Eluemunor,OT,Questionable,QUESTIONABLE,Ankle,2026-12-13,questionable
+2026-12-11T00:09:06+00:00,2026-12-10T23:53Z,26,Seattle Seahawks,SEA,4364623,Patrick O'Connell,LB,Active,,,,
