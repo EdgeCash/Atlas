@@ -1,6 +1,6 @@
 # Atlas on Polymarket US
 
-*Rebuilt every run; this one at 2026-12-12 02:09 UTC.*
+*Rebuilt every run; this one at 2026-12-12 02:23 UTC.*
 
 Polymarket US, the CFTC-regulated exchange, is the one venue Atlas is priced
 against. It lists a moneyline, a ladder of spreads and a ladder of totals on
@@ -57,8 +57,8 @@ side at disagreements this large or larger, never below one half.
 
 | Sport | Market | Games | Atlas, median gap | Atlas, largest gap | Anchored, median gap |
 |---|---|---|---|---|---|
-| NBA | margin | 24 | 1.9 | 10.8 | 0.07 |
-| NBA | total | 9 | 4.7 | 15.8 | 0.25 |
+| NBA | margin | 24 | 1.9 | 10.3 | 0.07 |
+| NBA | total | 9 | 4.7 | 18.7 | 0.27 |
 | NCAAF | margin | 1 | 5.9 | 5.9 | 0.00 |
 | NCAAF | total | 1 | 10.6 | 10.6 | 3.09 |
 | NFL | margin | 14 | 2.0 | 4.6 | 0.00 |
