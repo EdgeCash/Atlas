@@ -1,6 +1,6 @@
 # Atlas Operations Manual
 
-*Generated 2026-12-12 14:53 UTC by `python -m atlas.live check`. Atlas research is
+*Generated 2026-12-12 15:09 UTC by `python -m atlas.live check`. Atlas research is
 complete; this document is about keeping the live tracker alive and honest for
 two seasons.*
 
@@ -17,8 +17,8 @@ two seasons.*
 |---|---|
 | Signals recorded | 1,124 |
 | Grades recorded | 1,104 |
-| Line snapshots | 28,422 |
-| Tracker runs logged | 3,259 |
+| Line snapshots | 28,427 |
+| Tracker runs logged | 3,260 |
 | Blocking data-quality exceptions | 0 |
 | Monitor alerts firing | 2 |
 | Replays clean | 9 of 9 |
@@ -100,16 +100,16 @@ trace(Store.open(), "<signal_id>")   # signal, grade, full line history, run
 
 | Table | Rows | Columns | Primary key |
 |---|---|---|---|
-| runs | 3,259 | 14 | run_id |
+| runs | 3,260 | 14 | run_id |
 | numbers | 3,556 | 8 | game_id, market, model_version, refreshed_at |
 | projections | 13,659 | 49 | sport, game_id, model_version |
 | nhl_projections | 495 | 42 | game_id, model_version |
 | calibration | 50,211 | 10 | sport, game_id, market |
 | card_grades | 720 | 17 | sport, game_id |
 | other_models | 1,828 | 9 | sport, game_id, model |
-| polymarket_quotes | 248,242 | 26 | token_id, captured_at |
-| polymarket_props | 75,020 | 29 | token_id, captured_at |
-| nba_availability | 3,015 | 13 | player_id, reported_at, status |
+| polymarket_quotes | 248,290 | 26 | token_id, captured_at |
+| polymarket_props | 76,032 | 29 | token_id, captured_at |
+| nba_availability | 3,016 | 13 | player_id, reported_at, status |
 | nfl_availability | 15,585 | 13 | player_id, reported_at, status |
 | nhl_availability | 1,467 | 13 | player_id, reported_at, status |
 | favorites | 4,339 | 30 | token_id, threshold |
@@ -118,7 +118,7 @@ trace(Store.open(), "<signal_id>")   # signal, grade, full line history, run
 | prop_record | 97,373 | 13 | token_id |
 | availability | 4,233 | 13 | conference, report_id, team, player |
 | games | 1,639 | 17 | game_id |
-| snapshots | 28,422 | 11 | game_id, book, market, captured_at |
+| snapshots | 28,427 | 11 | game_id, book, market, captured_at |
 | signals | 1,124 | 17 | signal_id |
 | grades | 1,104 | 14 | signal_id |
 | market_shape | 486 | 5 | sport, market, point |

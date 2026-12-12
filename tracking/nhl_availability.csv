@@ -1466,3 +1466,6 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-11T22:54:03+00:00,2026-12-11T22:28Z,11,New Jersey Devils,NJ,4233568,Cody Glass,C,Injured Reserve,IR,Lower Body,2026-12-26,ir
 2026-12-11T22:54:03+00:00,2026-12-11T22:30Z,11,New Jersey Devils,NJ,3025535,Brett Pesce,D,Injured Reserve,IR-LT,Neck,2027-01-30,Pesce (throat) was moved from regular IR to long-term injured reserve Friday.
 2026-12-12T03:08:51+00:00,2026-12-12T02:48Z,8,Los Angeles Kings,LA,4697383,Quinton Byfield,RW,Out,OUT,Undisclosed,2026-12-12,out
+2026-12-12T15:09:07+00:00,2026-12-12T14:53Z,7,Carolina Hurricanes,CAR,3114741,Nikolaj Ehlers,LW,Day-To-Day,Day-To-Day,Lower Body,2026-12-13,day-to-day
+2026-12-12T15:09:07+00:00,2026-12-12T14:53Z,8,Los Angeles Kings,LA,4697383,Quinton Byfield,RW,Day-To-Day,Day-To-Day,Undisclosed,2026-12-12,day-to-day
+2026-12-12T15:09:07+00:00,2026-12-12T14:53Z,15,Philadelphia Flyers,PHI,5291941,Porter Martone,RW,Day-To-Day,Day-To-Day,Illness,2026-12-14,day-to-day
