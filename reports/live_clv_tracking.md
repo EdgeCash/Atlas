@@ -1,6 +1,6 @@
 # Atlas Live CLV Tracking
 
-*Generated 2026-12-12 19:53 UTC by `python -m atlas.live report`. Updated on every run
+*Generated 2026-12-12 20:08 UTC by `python -m atlas.live report`. Updated on every run
 of the tracker. Source tables are the CSVs in `tracking/`, which are committed
 alongside this file so the record can be audited row by row.*
 
@@ -18,7 +18,7 @@ alongside this file so the record can be audited row by row.*
 | Signals recorded | 1,124 |
 | Primary signals | 10 |
 | Graded (decided) | 6 |
-| Awaiting kickoff | 20 |
+| Awaiting kickoff | 18 |
 | Seasons of tracking | 1 of 2 required |
 | Verdict possible at | 124 graded primary signals |
 
@@ -34,8 +34,8 @@ signal existed. They are checked, never tuned.
 | Criterion | Observed | Threshold | Graded | Status | Requirement |
 |---|---|---|---|---|---|
 | CLV beat rate | 1.0000 | 0.55 | 6 | collecting | must stay at or above 55% |
-| Mean CLV | 1.0000 | 0.49 | 6 | collecting | must stay at or above 0.49 points |
-| Execution window | 0.1250 | 0.5 | 6 | collecting | share of signals where the line had already moved 0.5+ points toward Atlas before it spoke |
+| Mean CLV | 0.8889 | 0.49 | 6 | collecting | must stay at or above 0.49 points |
+| Execution window | 0.2222 | 0.5 | 6 | collecting | share of signals where the line had already moved 0.5+ points toward Atlas before it spoke |
 
 ---
 
@@ -45,7 +45,7 @@ signal existed. They are checked, never tuned.
 
 | Season | Signals | Graded | Pushes | Beat rate | 95% low | 95% high | p vs 50% | Mean CLV | Median CLV | Mean CLV (prob) | Flagged |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026 | 8 | 6 | 2 | 1.0000 | 0.6097 | 1.0000 | 0.0156 | 1.0000 | 1 | 0.0308 | 1 |
+| 2026 | 9 | 6 | 3 | 1.0000 | 0.6097 | 1.0000 | 0.0156 | 0.8889 | 1 | 0.0261 | 2 |
 
 ### By week
 
@@ -56,6 +56,7 @@ signal existed. They are checked, never tuned.
 | 2026 | 10.0000 | 1 | 0 | 1 | n/a | 0.0000 | 0 | 0.0040 | 0 |
 | 2026 | 11.0000 | 1 | 0 | 1 | n/a | 0.0000 | 0 | -0.0110 | 0 |
 | 2026 | 13.0000 | 1 | 1 | 0 | 1.0000 | 2.0000 | 2 | 0.0500 | 0 |
+| 2026 | 15.0000 | 1 | 0 | 1 | n/a | 0.0000 | 0 | -0.0110 | 1 |
 
 ### By day
 
@@ -66,21 +67,22 @@ signal existed. They are checked, never tuned.
 | 2026-11-07 | 1 | 0 | 1 | n/a | 0.0000 | 0 | 0.0040 | 0 |
 | 2026-11-15 | 1 | 0 | 1 | n/a | 0.0000 | 0 | -0.0110 | 0 |
 | 2026-11-28 | 1 | 1 | 0 | 1.0000 | 2.0000 | 2 | 0.0500 | 0 |
+| 2026-12-12 | 1 | 0 | 1 | n/a | 0.0000 | 0 | -0.0110 | 1 |
 
 ### By book
 
 | Book | Signals | Graded | Pushes | Beat rate | Mean CLV | Median CLV | Mean CLV (prob) | Flagged |
 |---|---|---|---|---|---|---|---|---|
-| DraftKings | 8 | 6 | 2 | 1.0000 | 1.0000 | 1 | 0.0308 | 1 |
+| DraftKings | 9 | 6 | 3 | 1.0000 | 0.8889 | 1 | 0.0261 | 2 |
 
 ### Every population, including the ones the criteria ignore
 
 | Population | Signals | Graded | Pushes | Beat rate | 95% low | 95% high | p vs 50% | Mean CLV | Median CLV | Mean CLV (prob) | Flagged |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| observed | 1,074 | 874 | 200 | 0.5641 | 0.5310 | 0.5966 | 0.0001 | 0.3073 | 0 | 0.0075 | 130 |
-| primary | 8 | 6 | 2 | 1.0000 | 0.6097 | 1.0000 | 0.0156 | 1.0000 | 1 | 0.0308 | 1 |
+| observed | 1,075 | 875 | 200 | 0.5646 | 0.5315 | 0.5971 | 0.0001 | 0.3112 | 0 | 0.0076 | 130 |
+| primary | 9 | 6 | 3 | 1.0000 | 0.6097 | 1.0000 | 0.0156 | 0.8889 | 1 | 0.0261 | 2 |
 | secondary | 22 | 18 | 4 | 0.6667 | 0.4375 | 0.8372 | 0.1189 | 0.6364 | 0.5 | 0.0156 | 5 |
-| all | 1,104 | 898 | 206 | 0.5690 | 0.5364 | 0.6011 | 0.0000 | 0.3188 | 0 | 0.0079 | 136 |
+| all | 1,106 | 899 | 207 | 0.5695 | 0.5369 | 0.6015 | 0.0000 | 0.3223 | 0 | 0.0080 | 137 |
 
 `primary` is the population the criteria are evaluated on: totals at or above
 the historical 90th percentile of disagreement. `secondary` is the same cut on
@@ -112,9 +114,9 @@ beat rate and reported separately.
 | Table | Rows | What it holds |
 |---|---|---|
 | `tracking/games.csv` | 1,639 | every game seen, with kickoff and status |
-| `tracking/snapshots.csv` | 28,529 | append-on-change line observations, timestamped |
+| `tracking/snapshots.csv` | 28,533 | append-on-change line observations, timestamped |
 | `tracking/signals.csv` | 1,124 | immutable opinions |
-| `tracking/grades.csv` | 1,104 | one row per graded signal |
+| `tracking/grades.csv` | 1,106 | one row per graded signal |
 
 ---
 
