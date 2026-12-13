@@ -15670,6 +15670,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-13T12:23:50+00:00,2026-12-13T12:06Z,9,Green Bay Packers,GB,4047365,Josh Jacobs,RB,Questionable,QUESTIONABLE,Right Finger Surgery,2026-12-13,"Jacobs (finger/ankle) is ""good to go"" for Sunday's matchup with the Bills, Tom Pelissero of Netflix reports."
 2026-12-13T12:38:51+00:00,2026-12-13T12:10Z,25,San Francisco 49ers,SF,3126486,Deebo Samuel Sr.,WR,Questionable,QUESTIONABLE,Shoulder Soreness,2026-12-13,"The 49ers are expecting Samuel (shoulder) to play Sunday against the Rams, per Adam Schefter of ESPN, but the wideout is slated to be tested pregame to make sur"
 2026-12-13T12:38:51+00:00,2026-12-13T12:17Z,1,Atlanta Falcons,ATL,4360248,Kyle Pitts Sr.,TE,Questionable,QUESTIONABLE,Foot,2026-12-13,"Pitts (foot) is expected to play Sunday against the Browns, Ian Rapoport of NFL Network reports."
+2026-12-13T16:38:43+00:00,2026-12-13T12:17Z,1,Atlanta Falcons,ATL,4360248,Kyle Pitts Sr.,TE,Active,,,,"Pitts (foot) is expected to play Sunday against the Browns, Ian Rapoport of NFL Network reports."
 2026-12-13T12:53:53+00:00,2026-12-13T12:31Z,14,Los Angeles Rams,LAR,12483,Matthew Stafford,QB,Active,,,,"Stafford, who does not carry a Week 14 injury designation, has been playing through a UCL sprain in his throwing elbow, according to Ian Rapoport of NFL Network"
 2026-12-13T13:08:49+00:00,2026-12-13T12:48Z,8,Detroit Lions,DET,4912274,Sione Vaki,RB,Active,,,,"With Jahmyr Gibbs (ankle) viewed as unlikely to play Sunday against the Titans, Vaki is trending toward seeing an expanded workload in the contest, Ian Rapoport"
 2026-12-13T13:24:16+00:00,2026-12-13T13:00Z,8,Detroit Lions,DET,4361529,Isiah Pacheco,RB,Questionable,QUESTIONABLE,Back,2026-12-13,"With Jahmyr Gibbs (ankle) considered unlikely to play Sunday against the Titans, Ian Rapoport of NFL Network and Adam Schefter of ESPN note that Sione Vaki is e"
@@ -15686,4 +15687,15 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-13T15:53:55+00:00,2026-12-13T15:32Z,1,Atlanta Falcons,ATL,5344782,Jack Strand,QB,Active,,,,"Strand is set to be inactive for Sunday's game against the Browns, Daniel Flick of The Atlanta Journal-Constitution reports."
 2026-12-13T15:53:55+00:00,2026-12-13T15:37Z,27,Tampa Bay Buccaneers,TB,4248545,Cody Mauch,G,Questionable,QUESTIONABLE,Knee,2026-12-13,"Mauch (knee/hamstring) is expected to suit up for Sunday's game against the Ravens, PewterReport.com states."
 2026-12-13T16:23:47+00:00,2026-12-13T15:59Z,14,Los Angeles Rams,LAR,16800,Davante Adams,WR,Injured Reserve,IR,Left Hamstring Surgery,2026-12-20,"Ian Rapoport of NFL Network noted Sunday on NFL GameDay Morning that ""there's a chance"" Adams  (hamstring), who remains on IR ahead of Week 14, practices this c"
+2026-12-13T16:38:43+00:00,2026-12-13T16:13Z,3,Chicago Bears,CHI,4259545,D'Andre Swift,RB,Questionable,INACTIVE,Knee,2026-12-19,Jeff Darlington noted on NFL GameDay Morning that Swift (knee) is on track to be inactive for Sunday's game against the Dolphins.
 2026-12-13T16:23:47+00:00,2026-12-13T16:16Z,10,Tennessee Titans,TEN,4573318,Dorian Mausi,LB,Questionable,QUESTIONABLE,Illness,2026-12-13,questionable
+2026-12-13T16:38:43+00:00,2026-12-13T16:17Z,10,Tennessee Titans,TEN,4573318,Dorian Mausi,LB,Questionable,QUESTIONABLE,Illness,2026-12-13,Mausi (illness) is listed as questionable for Sunday's game against the Lions.
+2026-12-13T16:38:43+00:00,2026-12-13T16:25Z,17,New England Patriots,NE,4240391,Tommy DeVito,QB,Questionable,QUESTIONABLE,Ribs,2026-12-21,"DeVito sustained a painful rib injury in Thursday's 10-9 loss to the Vikings that has put his availability for a Week 15 matchup with the Chiefs in doubt, Ian R"
+2026-12-13T16:38:43+00:00,2026-12-13T16:33Z,34,Houston Texans,HOU,4429693,Aireontae Ersery,OT,Out,INACTIVE,Groin Strain,2026-12-20,inactive
+2026-12-13T16:38:43+00:00,2026-12-13T16:33Z,34,Houston Texans,HOU,4362504,Brevin Jordan,TE,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-13T16:38:43+00:00,2026-12-13T16:33Z,34,Houston Texans,HOU,4033812,Jake Hansen,LB,Out,INACTIVE,Back,2026-12-20,inactive
+2026-12-13T16:38:43+00:00,2026-12-13T16:33Z,34,Houston Texans,HOU,4575558,Josh Kelly,WR,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-13T16:38:43+00:00,2026-12-13T16:33Z,34,Houston Texans,HOU,4429022,Kayshon Boutte,WR,Out,INACTIVE,Hip,2026-12-20,inactive
+2026-12-13T16:38:43+00:00,2026-12-13T16:33Z,34,Houston Texans,HOU,4366031,Tank Dell,WR,Active,,,,
+2026-12-13T16:38:43+00:00,2026-12-13T16:33Z,34,Houston Texans,HOU,3043109,Trent Brown,OT,Out,INACTIVE,Finger Surgery,2026-12-20,inactive
+2026-12-13T16:38:43+00:00,2026-12-13T16:33Z,34,Houston Texans,HOU,3045474,Wyatt Teller,G,Out,INACTIVE,Coach's Decision,,inactive
