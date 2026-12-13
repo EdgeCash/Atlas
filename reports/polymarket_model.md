@@ -1,6 +1,6 @@
 # Atlas on Polymarket US
 
-*Rebuilt every run; this one at 2026-12-13 04:08 UTC.*
+*Rebuilt every run; this one at 2026-12-13 04:23 UTC.*
 
 Polymarket US, the CFTC-regulated exchange, is the one venue Atlas is priced
 against. It lists a moneyline, a ladder of spreads and a ladder of totals on
@@ -16,7 +16,7 @@ the point-in-time archive of the market Atlas is measured against.
 |---|---|---|---|---|---|---|
 | NCAAF | 9 | 1 | 134 | 4.0¢ | – | 0.1100 |
 | NFL | 17 | 14 | 1988 | 0.5¢ | – | 0.1100 |
-| NBA | 58 | 21 | 1064 | 2.0¢ | – | 0.1100 |
+| NBA | 58 | 21 | 1066 | 2.0¢ | – | 0.1100 |
 | NHL | 58 | 23 | 690 | 2.0¢ | – | 0.1100 |
 
 Spread is the gap between the best bid and the best ask on the contracts
@@ -57,10 +57,10 @@ side at disagreements this large or larger, never below one half.
 
 | Sport | Market | Games | Atlas, median gap | Atlas, largest gap | Anchored, median gap |
 |---|---|---|---|---|---|
-| NBA | margin | 21 | 1.8 | 17.3 | 0.06 |
-| NBA | total | 8 | 5.9 | 28.4 | 0.35 |
+| NBA | margin | 21 | 1.9 | 16.4 | 0.07 |
+| NBA | total | 8 | 5.9 | 26.2 | 0.41 |
 | NCAAF | margin | 1 | 3.5 | 3.5 | 0.00 |
-| NCAAF | total | 1 | 2.0 | 2.0 | 0.96 |
+| NCAAF | total | 1 | 1.9 | 1.9 | 0.86 |
 | NFL | margin | 14 | 1.9 | 4.5 | 0.00 |
 | NFL | total | 14 | 2.5 | 5.7 | 0.22 |
 
