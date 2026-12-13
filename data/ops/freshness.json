@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-13T05:10:03.982430+00:00",
+      "detail": "market in 16s",
+      "mode": "NCAAF Saturday",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-13T05:10:03.779457+00:00",
+      "detail": "9 cards, 29 NFL cards, 49 NHL cards, 18 teams, 31 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-13T04:54:52.415476+00:00",
       "detail": "market in 16s",
       "mode": "NCAAF Saturday",
@@ -1283,24 +1296,11 @@
       "detail": "7 cards, 15 NFL cards, 57 NHL cards, 14 teams, 28 NFL teams",
       "name": "build",
       "ok": true
-    },
-    {
-      "at": "2026-12-11T23:09:29.365861+00:00",
-      "detail": "market in 18s",
-      "mode": "Friday night",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-12-11T23:09:29.234840+00:00",
-      "detail": "7 cards, 15 NFL cards, 57 NHL cards, 14 teams, 28 NFL teams",
-      "name": "build",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-13T04:54:52.265721+00:00",
+      "at": "2026-12-13T05:10:03.779457+00:00",
       "detail": "9 cards, 29 NFL cards, 49 NHL cards, 18 teams, 31 NFL teams",
       "name": "build",
       "ok": true
@@ -1312,7 +1312,7 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-13T04:54:52.415476+00:00",
+      "at": "2026-12-13T05:10:03.982430+00:00",
       "detail": "market in 16s",
       "mode": "NCAAF Saturday",
       "name": "poll",
@@ -1327,7 +1327,7 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-13T04:54:52.265721+00:00",
+      "at": "2026-12-13T05:10:03.779457+00:00",
       "detail": "9 cards, 29 NFL cards, 49 NHL cards, 18 teams, 31 NFL teams",
       "name": "build",
       "ok": true
@@ -1339,7 +1339,7 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-13T04:54:52.415476+00:00",
+      "at": "2026-12-13T05:10:03.982430+00:00",
       "detail": "market in 16s",
       "mode": "NCAAF Saturday",
       "name": "poll",
