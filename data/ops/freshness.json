@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-13T16:54:11.538556+00:00",
+      "detail": "market in 16s",
+      "mode": "NFL Sunday",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-13T16:54:11.378419+00:00",
+      "detail": "40 cards, 29 NFL cards, 57 NHL cards, 80 teams, 31 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-13T16:39:34.958262+00:00",
       "detail": "market in 14s",
       "mode": "NFL Sunday",
@@ -1281,23 +1294,11 @@
       "detail": "warehouse in 27s; nfl-ingest in 3s; nfl-warehouse in 20s; nhl-ingest in 18s; nhl-warehouse in 14s; nba-ingest in 1s; nba-warehouse in 2s; model in 175s; market in 21s; availability in 1s; polymarket in 132s; other-models in 2s; site in 9s",
       "name": "heavy",
       "ok": true
-    },
-    {
-      "at": "2026-12-12T09:15:57.072100+00:00",
-      "detail": "10 cards, 17 NFL cards, 62 NHL cards, 20 teams, 28 NFL teams",
-      "name": "build",
-      "ok": true
-    },
-    {
-      "at": "2026-12-12T09:15:57.069981+00:00",
-      "detail": "12 files",
-      "name": "social",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-13T16:39:34.819037+00:00",
+      "at": "2026-12-13T16:54:11.378419+00:00",
       "detail": "40 cards, 29 NFL cards, 57 NHL cards, 80 teams, 31 NFL teams",
       "name": "build",
       "ok": true
@@ -1309,8 +1310,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-13T16:39:34.958262+00:00",
-      "detail": "market in 14s",
+      "at": "2026-12-13T16:54:11.538556+00:00",
+      "detail": "market in 16s",
       "mode": "NFL Sunday",
       "name": "poll",
       "ok": true
@@ -1324,7 +1325,7 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-13T16:39:34.819037+00:00",
+      "at": "2026-12-13T16:54:11.378419+00:00",
       "detail": "40 cards, 29 NFL cards, 57 NHL cards, 80 teams, 31 NFL teams",
       "name": "build",
       "ok": true
@@ -1336,8 +1337,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-13T16:39:34.958262+00:00",
-      "detail": "market in 14s",
+      "at": "2026-12-13T16:54:11.538556+00:00",
+      "detail": "market in 16s",
       "mode": "NFL Sunday",
       "name": "poll",
       "ok": true
