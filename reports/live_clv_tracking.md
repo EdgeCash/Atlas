@@ -1,6 +1,6 @@
 # Atlas Live CLV Tracking
 
-*Generated 2026-12-13 07:53 UTC by `python -m atlas.live report`. Updated on every run
+*Generated 2026-12-13 08:53 UTC by `python -m atlas.live report`. Updated on every run
 of the tracker. Source tables are the CSVs in `tracking/`, which are committed
 alongside this file so the record can be audited row by row.*
 
@@ -15,10 +15,10 @@ alongside this file so the record can be audited row by row.*
 
 | | |
 |---|---|
-| Signals recorded | 1,124 |
-| Primary signals | 10 |
+| Signals recorded | 1,744 |
+| Primary signals | 20 |
 | Graded (decided) | 6 |
-| Awaiting kickoff | 18 |
+| Awaiting kickoff | 638 |
 | Seasons of tracking | 1 of 2 required |
 | Verdict possible at | 124 graded primary signals |
 
@@ -113,9 +113,9 @@ beat rate and reported separately.
 
 | Table | Rows | What it holds |
 |---|---|---|
-| `tracking/games.csv` | 1,670 | every game seen, with kickoff and status |
-| `tracking/snapshots.csv` | 28,734 | append-on-change line observations, timestamped |
-| `tracking/signals.csv` | 1,124 | immutable opinions |
+| `tracking/games.csv` | 1,708 | every game seen, with kickoff and status |
+| `tracking/snapshots.csv` | 28,797 | append-on-change line observations, timestamped |
+| `tracking/signals.csv` | 1,744 | immutable opinions |
 | `tracking/grades.csv` | 1,106 | one row per graded signal |
 
 ---
