@@ -15605,6 +15605,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-12T18:08:58+00:00,2026-12-12T18:02Z,8,Detroit Lions,DET,2580216,DeAndre Carter,WR,Questionable,QUESTIONABLE,Abdomen,2026-12-13,questionable
 2026-12-12T18:23:55+00:00,2026-12-12T18:11Z,34,Houston Texans,HOU,4575558,Josh Kelly,WR,Active,,,,Kelly was elevated from the practice squad for Sunday's game against the Commanders.
 2026-12-12T18:38:57+00:00,2026-12-12T18:15Z,8,Detroit Lions,DET,2580216,DeAndre Carter,WR,Questionable,QUESTIONABLE,Abdomen,2026-12-13,Carter was added to the injury report Saturday with an abdominal injury and is questionable for Sunday's game against the Titans.
+2026-12-13T17:08:57+00:00,2026-12-12T18:15Z,8,Detroit Lions,DET,2580216,DeAndre Carter,WR,Out,INACTIVE,Abdomen,2026-12-20,Carter was added to the injury report Saturday with an abdominal injury and is questionable for Sunday's game against the Titans.
 2026-12-12T18:53:42+00:00,2026-12-12T18:43Z,30,Jacksonville Jaguars,JAX,4882093,Bhayshul Tuten,RB,Questionable,QUESTIONABLE,Right Ankle,2026-12-14,"Tuten (ankle/foot) said he is ""feeling pretty good"" but is unsure if he will play Monday against the Steelers, John Shipley of SI.com reports."
 2026-12-12T19:08:50+00:00,2026-12-12T18:51Z,10,Tennessee Titans,TEN,3916566,K.J. Osborn,WR,Active,,,,"Osborn was elevated from the practice squad for Sunday's game against the Lions, Jim Wyatt of the Titans' official site reports."
 2026-12-12T19:53:53+00:00,2026-12-12T19:36Z,5,Cleveland Browns,CLE,4372071,Hassan Haskins,RB,Active,,,,"Haskins was elevated from the practice squad for Sunday's game against the Falcons, Chris Easterling of the Akron Beacon Journal reports."
@@ -15654,6 +15655,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-13T00:08:54+00:00,2026-12-13T00:00Z,30,Jacksonville Jaguars,JAX,4244049,Quintin Morris,TE,Active,,,,"Morris (ankle) doesn't have a designation for Monday's game versus the Steelers, Michael DiRocco of ESPN.com reports."
 2026-12-13T00:23:44+00:00,2026-12-13T00:04Z,30,Jacksonville Jaguars,JAX,4429168,Antonio Johnson,S,Active,,,,"Johnson (shoulder) doesn't have a designation for Monday's contest against the Steelers, Michael DiRocco of ESPN.com reports."
 2026-12-13T00:39:07+00:00,2026-12-13T00:17Z,7,Denver Broncos,DEN,4066109,Eyioma Uwazurike,DE,Questionable,QUESTIONABLE,Shoulder,2026-12-13,"The Broncos activated Uwazurike (shoulder) from injured reserve Saturday, but he remains questionable for Sunday's game at the Jets, Aric DiLalla of the team's "
+2026-12-13T17:08:57+00:00,2026-12-13T00:17Z,7,Denver Broncos,DEN,4066109,Eyioma Uwazurike,DE,Active,,,,"The Broncos activated Uwazurike (shoulder) from injured reserve Saturday, but he remains questionable for Sunday's game at the Jets, Aric DiLalla of the team's "
 2026-12-13T00:39:07+00:00,2026-12-13T00:22Z,11,Indianapolis Colts,IND,4240896,Micheal Clemons,DE,Injured Reserve,IR-R,Toe,2026-12-20,The Colts downgraded Clemons (toe) to out ahead of Sunday's game in Philadelphia.
 2026-12-13T00:53:49+00:00,2026-12-13T00:28Z,10,Tennessee Titans,TEN,4876319,Jackson Slater,G,Injured Reserve,IR-R,Foot,2026-12-20,"The Titans didn't activate Slater (foot) from injured reserve Saturday, Jim Wyatt of the team's official site reports."
 2026-12-13T00:39:07+00:00,2026-12-13T00:31Z,8,Detroit Lions,DET,4036507,Joe Bachie,LB,Injured Reserve,IR,Knee,2027-01-10,The Lions placed Bachie (knee) on injured reserve Saturday.
@@ -15689,11 +15691,13 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-13T15:53:55+00:00,2026-12-13T15:32Z,1,Atlanta Falcons,ATL,5344782,Jack Strand,QB,Active,,,,"Strand is set to be inactive for Sunday's game against the Browns, Daniel Flick of The Atlanta Journal-Constitution reports."
 2026-12-13T16:53:49+00:00,2026-12-13T15:32Z,1,Atlanta Falcons,ATL,5344782,Jack Strand,QB,Out,INACTIVE,Coach's Decision,,"Strand is set to be inactive for Sunday's game against the Browns, Daniel Flick of The Atlanta Journal-Constitution reports."
 2026-12-13T15:53:55+00:00,2026-12-13T15:37Z,27,Tampa Bay Buccaneers,TB,4248545,Cody Mauch,G,Questionable,QUESTIONABLE,Knee,2026-12-13,"Mauch (knee/hamstring) is expected to suit up for Sunday's game against the Ravens, PewterReport.com states."
+2026-12-13T17:08:57+00:00,2026-12-13T15:37Z,27,Tampa Bay Buccaneers,TB,4248545,Cody Mauch,G,Active,,,,"Mauch (knee/hamstring) is expected to suit up for Sunday's game against the Ravens, PewterReport.com states."
 2026-12-13T16:23:47+00:00,2026-12-13T15:59Z,14,Los Angeles Rams,LAR,16800,Davante Adams,WR,Injured Reserve,IR,Left Hamstring Surgery,2026-12-20,"Ian Rapoport of NFL Network noted Sunday on NFL GameDay Morning that ""there's a chance"" Adams  (hamstring), who remains on IR ahead of Week 14, practices this c"
 2026-12-13T16:38:43+00:00,2026-12-13T16:13Z,3,Chicago Bears,CHI,4259545,D'Andre Swift,RB,Questionable,INACTIVE,Knee,2026-12-19,Jeff Darlington noted on NFL GameDay Morning that Swift (knee) is on track to be inactive for Sunday's game against the Dolphins.
 2026-12-13T16:53:49+00:00,2026-12-13T16:13Z,3,Chicago Bears,CHI,4259545,D'Andre Swift,RB,Out,INACTIVE,Knee,2026-12-19,Jeff Darlington noted on NFL GameDay Morning that Swift (knee) is on track to be inactive for Sunday's game against the Dolphins.
 2026-12-13T16:23:47+00:00,2026-12-13T16:16Z,10,Tennessee Titans,TEN,4573318,Dorian Mausi,LB,Questionable,QUESTIONABLE,Illness,2026-12-13,questionable
 2026-12-13T16:38:43+00:00,2026-12-13T16:17Z,10,Tennessee Titans,TEN,4573318,Dorian Mausi,LB,Questionable,QUESTIONABLE,Illness,2026-12-13,Mausi (illness) is listed as questionable for Sunday's game against the Lions.
+2026-12-13T17:08:57+00:00,2026-12-13T16:17Z,10,Tennessee Titans,TEN,4573318,Dorian Mausi,LB,Out,INACTIVE,Illness,2026-12-20,Mausi (illness) is listed as questionable for Sunday's game against the Lions.
 2026-12-13T16:38:43+00:00,2026-12-13T16:25Z,17,New England Patriots,NE,4240391,Tommy DeVito,QB,Questionable,QUESTIONABLE,Ribs,2026-12-21,"DeVito sustained a painful rib injury in Thursday's 10-9 loss to the Vikings that has put his availability for a Week 15 matchup with the Chiefs in doubt, Ian R"
 2026-12-13T16:53:49+00:00,2026-12-13T16:32Z,20,New York Jets,NYJ,4429636,Blake Freeland,OL,Out,INACTIVE,Back,2026-12-20,inactive
 2026-12-13T16:53:49+00:00,2026-12-13T16:32Z,20,New York Jets,NYJ,4039485,Jack Heflin,DT,Out,INACTIVE,Coach's Decision,,inactive
@@ -15777,6 +15781,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-13T16:53:49+00:00,2026-12-13T16:39Z,18,New Orleans Saints,NO,3918310,Carl Granderson,DE,Active,,,,
 2026-12-13T16:53:49+00:00,2026-12-13T16:40Z,29,Carolina Panthers,CAR,2576925,Darren Waller,TE,Out,OUT,Knee,2026-12-20,out
 2026-12-13T16:53:49+00:00,2026-12-13T16:40Z,8,Detroit Lions,DET,4361529,Isiah Pacheco,RB,Active,,,,"Pacheco (back) is active for Sunday's game against the Titans, and with Jahmyr Gibbs (ankle) inactive, the Lions may go with the hot hand between Pacheco and Si"
+2026-12-13T17:08:57+00:00,2026-12-13T16:40Z,28,Washington Commanders,WSH,5151317,Robert Henry Jr.,RB,Out,INACTIVE,Coach's Decision,2026-12-20,Henry (coach's decision) is inactive for Sunday's game against the Texans.
 2026-12-13T16:53:49+00:00,2026-12-13T16:41Z,33,Baltimore Ravens,BAL,4685526,Adam Randall,RB,Out,INACTIVE,Coach's Decision,2026-12-20,inactive
 2026-12-13T16:53:49+00:00,2026-12-13T16:41Z,33,Baltimore Ravens,BAL,4565311,Aeneas Peebles,DT,Out,INACTIVE,Coach's Decision,2026-12-20,inactive
 2026-12-13T16:53:49+00:00,2026-12-13T16:41Z,33,Baltimore Ravens,BAL,4702918,Chandler Rivers,CB,Out,INACTIVE,Coach's Decision,2026-12-20,inactive
@@ -15784,6 +15789,18 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-13T16:53:49+00:00,2026-12-13T16:41Z,33,Baltimore Ravens,BAL,4360939,Rashod Bateman,WR,Out,INACTIVE,Illness,2026-12-20,inactive
 2026-12-13T16:53:49+00:00,2026-12-13T16:41Z,33,Baltimore Ravens,BAL,3052743,Trey Hendrickson,LB,Out,INACTIVE,Elbow,2026-12-20,inactive
 2026-12-13T16:53:49+00:00,2026-12-13T16:41Z,34,Houston Texans,HOU,4366031,Tank Dell,WR,Active,,,,Dell (shoulder) is active for Sunday's Week 14 matchup against the Commanders.
+2026-12-13T17:08:57+00:00,2026-12-13T16:42Z,7,Denver Broncos,DEN,5159802,Dallen Bentley,TE,Out,INACTIVE,Coach's Decision,2026-12-20,inactive
+2026-12-13T17:08:57+00:00,2026-12-13T16:42Z,7,Denver Broncos,DEN,4868598,Kage Casey,OT,Out,INACTIVE,Coach's Decision,2026-12-20,inactive
+2026-12-13T17:08:57+00:00,2026-12-13T16:42Z,7,Denver Broncos,DEN,4241820,Sam Ehlinger,QB,Out,INACTIVE,Coach's Decision,2026-12-20,inactive
+2026-12-13T17:08:57+00:00,2026-12-13T16:42Z,7,Denver Broncos,DEN,4683535,Tyler Onyedim,DT,Out,INACTIVE,Coach's Decision,2026-12-20,inactive
+2026-12-13T17:08:57+00:00,2026-12-13T16:43Z,29,Carolina Panthers,CAR,4034948,Feleipe Franks,TE,Active,,,,
+2026-12-13T17:08:57+00:00,2026-12-13T16:43Z,29,Carolina Panthers,CAR,4428993,Haynes King,QB,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-13T17:08:57+00:00,2026-12-13T16:43Z,29,Carolina Panthers,CAR,4036063,Patrick Jones II,LB,Out,INACTIVE,Ankle,2026-12-20,inactive
+2026-12-13T17:08:57+00:00,2026-12-13T16:43Z,29,Carolina Panthers,CAR,4874515,Sam Hecht,C,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-13T17:08:57+00:00,2026-12-13T16:43Z,29,Carolina Panthers,CAR,4431077,TeRah Edwards,DT,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-13T17:08:57+00:00,2026-12-13T16:43Z,8,Detroit Lions,DET,4912274,Sione Vaki,RB,Active,,,,"Vaki is expected to start and be the Lions' primary running back Sunday versus the Titans with Jahmyr Gibbs (ankle) inactive, but Isiah Pacheco (back) also is a"
+2026-12-13T17:08:57+00:00,2026-12-13T16:43Z,28,Washington Commanders,WSH,4432722,Athan Kaliakmanis,QB,Out,INACTIVE,Coach's Decision,2026-12-20,Kaliakmanis (coach's decision) is inactive as the Commanders' emergency third quarterback against the Texans on Sunday.
+2026-12-13T17:08:57+00:00,2026-12-13T16:44Z,3,Chicago Bears,CHI,4259545,D'Andre Swift,RB,Out,INACTIVE,Knee,2026-12-19,Swift (knee) is inactive for Sunday's game against the Dolphins.
 2026-12-13T16:53:49+00:00,2026-12-13T16:45Z,8,Detroit Lions,DET,2580216,DeAndre Carter,WR,Out,INACTIVE,Abdomen,2026-12-13,inactive
 2026-12-13T16:53:49+00:00,2026-12-13T16:45Z,8,Detroit Lions,DET,4685461,Derrick Moore,DE,Active,,,,
 2026-12-13T16:53:49+00:00,2026-12-13T16:45Z,8,Detroit Lions,DET,4566092,Ennis Rakestraw Jr.,CB,Out,INACTIVE,Shoulder,2026-12-13,inactive
@@ -15791,6 +15808,10 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-13T16:53:49+00:00,2026-12-13T16:45Z,8,Detroit Lions,DET,4429187,Seth McLaughlin,C,Out,INACTIVE,Back,2026-12-13,inactive
 2026-12-13T16:53:49+00:00,2026-12-13T16:45Z,8,Detroit Lions,DET,4361861,Tyler Lacy,DT,Out,INACTIVE,Shoulder,2026-12-20,inactive
 2026-12-13T16:53:49+00:00,2026-12-13T16:45Z,18,New Orleans Saints,NO,5208518,Charlie Smyth,PK,Active,,,,Smyth (hip) is active for Sunday's game against the Panthers.
+2026-12-13T17:08:57+00:00,2026-12-13T16:45Z,27,Tampa Bay Buccaneers,TB,4034790,Antoine Winfield Jr.,S,Out,INACTIVE,Ankle,2026-12-20,inactive
+2026-12-13T17:08:57+00:00,2026-12-13T16:45Z,27,Tampa Bay Buccaneers,TB,4429007,DeMonte Capehart,DT,Out,INACTIVE,Coach's Decision,2026-12-20,inactive
+2026-12-13T17:08:57+00:00,2026-12-13T16:45Z,27,Tampa Bay Buccaneers,TB,3120590,Easton Stick,QB,Out,INACTIVE,Coach's Decision,2026-12-20,inactive
+2026-12-13T17:08:57+00:00,2026-12-13T16:45Z,27,Tampa Bay Buccaneers,TB,3915777,Justin Skule,OT,Out,INACTIVE,Calf,2026-12-20,inactive
 2026-12-13T16:53:49+00:00,2026-12-13T16:46Z,12,Kansas City Chiefs,KC,4431561,Bryson Eason,DT,Out,INACTIVE,Coach's Decision,,inactive
 2026-12-13T16:53:49+00:00,2026-12-13T16:46Z,12,Kansas City Chiefs,KC,4602984,Diego Pounds,OT,Out,INACTIVE,Coach's Decision,,inactive
 2026-12-13T16:53:49+00:00,2026-12-13T16:46Z,12,Kansas City Chiefs,KC,4567747,Garrett Nussmeier,QB,Out,INACTIVE,Coach's Decision,,inactive
@@ -15808,3 +15829,10 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-13T16:53:49+00:00,2026-12-13T16:46Z,10,Tennessee Titans,TEN,3120464,John Franklin-Myers,DE,Active,,,,
 2026-12-13T16:53:49+00:00,2026-12-13T16:46Z,10,Tennessee Titans,TEN,4695280,Micah Robinson,CB,Active,,,,
 2026-12-13T16:53:49+00:00,2026-12-13T16:46Z,10,Tennessee Titans,TEN,4367828,Truman Jones,DE,Out,INACTIVE,Hamstring,2026-12-20,inactive
+2026-12-13T17:08:57+00:00,2026-12-13T16:48Z,21,Philadelphia Eagles,PHI,4429013,Tank Bigsby,RB,Active,,,,Bigsby (abdomen) is active for Sunday's game against the Colts.
+2026-12-13T17:08:57+00:00,2026-12-13T16:49Z,33,Baltimore Ravens,BAL,4360939,Rashod Bateman,WR,Out,INACTIVE,Illness,2026-12-20,Bateman (illness) is inactive for Sunday's game against the Buccaneers.
+2026-12-13T17:08:57+00:00,2026-12-13T16:49Z,29,Carolina Panthers,CAR,2576925,Darren Waller,TE,Out,INACTIVE,Knee,2026-12-20,"Waller (knee) is inactive for Sunday's game against the Saints, Joe Person of The Athletic reports."
+2026-12-13T17:08:57+00:00,2026-12-13T16:49Z,4,Cincinnati Bengals,CIN,4690070,Mitchell Tinsley,WR,Out,INACTIVE,Coach's Decision,2026-12-20,Tinsley (coach's decision) is inactive for Sunday's game against the Chiefs.
+2026-12-13T17:08:57+00:00,2026-12-13T16:49Z,5,Cleveland Browns,CLE,4808839,Isaiah Bond,WR,Out,INACTIVE,Coach's Decision,2026-12-20,Bond is inactive for Sunday's game against the Falcons.
+2026-12-13T17:08:57+00:00,2026-12-13T16:50Z,28,Washington Commanders,WSH,4567156,Treylon Burks,WR,Active,,,,Burks is set to operate as the Commanders' No. 2 receiver again in Sunday's Week 14 matchup against the Texans due to Antonio Williams (knee) being listed as in
+2026-12-13T17:08:57+00:00,2026-12-13T16:51Z,15,Miami Dolphins,MIA,4431664,Dante Trader Jr.,S,Active,,,,Trader (groin) is active for Sunday's game against the Bears.
