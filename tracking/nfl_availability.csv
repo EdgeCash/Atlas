@@ -15891,6 +15891,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-13T18:54:04+00:00,2026-12-13T18:35Z,15,Miami Dolphins,MIA,5144457,Chukwuebuka Godrick,OT,Questionable,QUESTIONABLE,Left Elbow,2026-12-13,Godrick is questionable to return to Sunday's game against the Bears due to an elbow injury.
 2026-12-13T18:54:04+00:00,2026-12-13T18:35Z,28,Washington Commanders,WSH,4262199,Sam Cosmi,G,Questionable,QUESTIONABLE,Ankle,2026-12-13,questionable
 2026-12-13T19:09:22+00:00,2026-12-13T18:39Z,28,Washington Commanders,WSH,4361577,Dyami Brown,WR,Questionable,QUESTIONABLE,Right Knee,2026-12-13,Brown suffered a knee injury during Sunday's game against the Texans.
+2026-12-13T19:54:06+00:00,2026-12-13T18:39Z,28,Washington Commanders,WSH,4361577,Dyami Brown,WR,Out,OUT,Right Knee,2026-12-20,Brown suffered a knee injury during Sunday's game against the Texans.
 2026-12-13T18:54:04+00:00,2026-12-13T18:40Z,33,Baltimore Ravens,BAL,3858276,Jaylinn Hawkins,S,Active,,,,Hawkins (head) is being evaluated for a concussion and is questionable to return to Sunday's game against the Buccaneers.
 2026-12-13T19:09:22+00:00,2026-12-13T18:42Z,33,Baltimore Ravens,BAL,3858276,Jaylinn Hawkins,S,Active,,,,"Hawkins (head) has returned to Sunday's game against the Buccaneers, Jonas Shaffer of TheBaltimoreBanner.com reports."
 2026-12-13T19:09:22+00:00,2026-12-13T18:42Z,28,Washington Commanders,WSH,4262199,Sam Cosmi,G,Questionable,QUESTIONABLE,Ankle,2026-12-13,"Cosmi (ankle) is questionable to return to Sunday's game against the Texans, Tashan Reed of The Washington Post reports."
@@ -15903,6 +15904,27 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-13T19:23:58+00:00,2026-12-13T19:16Z,21,Philadelphia Eagles,PHI,4240456,Michael Carter II,CB,Questionable,QUESTIONABLE,Ribs,2026-12-13,questionable
 2026-12-13T19:23:58+00:00,2026-12-13T19:18Z,29,Carolina Panthers,CAR,4243256,Devin Lloyd,LB,Questionable,QUESTIONABLE,Groin,2026-12-13,questionable
 2026-12-13T19:39:14+00:00,2026-12-13T19:19Z,7,Denver Broncos,DEN,3919548,Justin Strnad,LB,Questionable,QUESTIONABLE,Shoulder,2026-12-13,"Strnad (shoulder) is questionable to return to Sunday's game against the Jets, Zac Stevens of TheDNVR.com reports."
+2026-12-13T19:54:06+00:00,2026-12-13T19:23Z,5,Cleveland Browns,CLE,4832800,Denzel Boston,WR,Out,OUT,Concussion Concussion,2026-12-20,"Boston (concussion) has been ruled out for the remainder of Sunday's game against the Falcons, Kelsey Russo of The Athletic reports."
 2026-12-13T19:39:14+00:00,2026-12-13T19:24Z,29,Carolina Panthers,CAR,4243256,Devin Lloyd,LB,Questionable,QUESTIONABLE,Groin,2026-12-13,"Lloyd (groin) is questionable to return to Sunday's contest against the Saints, Steve Reed of the Associated Press reports."
+2026-12-13T19:54:06+00:00,2026-12-13T19:27Z,8,Detroit Lions,DET,3045463,Chuck Clark,S,Active,,,,"Clark was ejected from Sunday's contest against the Titans after throwing a punch, Turron Davenport of ESPN.com reports."
 2026-12-13T19:39:14+00:00,2026-12-13T19:29Z,10,Tennessee Titans,TEN,4240532,Tony Adams,S,Questionable,QUESTIONABLE,Hand,2026-12-13,questionable
 2026-12-13T19:39:14+00:00,2026-12-13T19:30Z,21,Philadelphia Eagles,PHI,4240456,Michael Carter II,CB,Questionable,QUESTIONABLE,Ribs,2026-12-13,Carter (ribs) is questionable to return to Sunday's game against the Colts.
+2026-12-13T19:54:06+00:00,2026-12-13T19:37Z,10,Tennessee Titans,TEN,4240532,Tony Adams,S,Questionable,QUESTIONABLE,Hand,2026-12-13,Adams (hand) is questionable to return to Sunday's game against the Lions.
+2026-12-13T19:54:06+00:00,2026-12-13T19:39Z,13,Las Vegas Raiders,LV,5155825,Carter Runyon,TE,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-13T19:54:06+00:00,2026-12-13T19:39Z,13,Las Vegas Raiders,LV,4682488,Dalton Johnson,S,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-13T19:54:06+00:00,2026-12-13T19:39Z,13,Las Vegas Raiders,LV,4685978,Darrell Luter Jr.,CB,Out,INACTIVE,Hamstring,2026-12-20,inactive
+2026-12-13T19:54:06+00:00,2026-12-13T19:39Z,13,Las Vegas Raiders,LV,4432775,Dont'e Thornton Jr.,WR,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-13T19:54:06+00:00,2026-12-13T19:39Z,13,Las Vegas Raiders,LV,4430896,JJ Pegues,DT,Out,INACTIVE,Elbow,2026-12-20,inactive
+2026-12-13T19:54:06+00:00,2026-12-13T19:39Z,13,Las Vegas Raiders,LV,5150247,Malik Benson,WR,Out,INACTIVE,Coach's Decision,2026-12-20,inactive
+2026-12-13T19:54:06+00:00,2026-12-13T19:39Z,13,Las Vegas Raiders,LV,4360749,Thomas Booker IV,DT,Out,INACTIVE,Coach's Decision,2026-12-20,inactive
+2026-12-13T19:54:06+00:00,2026-12-13T19:39Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Out,OUT,Concussion Concussion,2026-12-20,out
+2026-12-13T19:54:06+00:00,2026-12-13T19:40Z,13,Las Vegas Raiders,LV,4432665,Brock Bowers,TE,Active,,,,"Bowers (ankle) is listed as active for Sunday's game against the Chargers, Ryan McFadden of ESPN.com reports."
+2026-12-13T19:54:06+00:00,2026-12-13T19:43Z,24,Los Angeles Chargers,LAC,5082660,Alex Harkey,G,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-13T19:54:06+00:00,2026-12-13T19:43Z,24,Los Angeles Chargers,LAC,2576702,Bud Dupree,LB,Out,INACTIVE,Coach's Decision,2026-12-17,inactive
+2026-12-13T19:54:06+00:00,2026-12-13T19:43Z,24,Los Angeles Chargers,LAC,4241597,Daiyan Henley,LB,Out,INACTIVE,Knee Soreness,2026-12-17,inactive
+2026-12-13T19:54:06+00:00,2026-12-13T19:43Z,24,Los Angeles Chargers,LAC,3886812,Jake Browning,QB,Out,INACTIVE,Coach's Decision,2026-12-17,inactive
+2026-12-13T19:54:06+00:00,2026-12-13T19:43Z,24,Los Angeles Chargers,LAC,4722893,Jaleel McLaughlin,RB,Out,INACTIVE,Coach's Decision,2026-12-17,inactive
+2026-12-13T19:54:06+00:00,2026-12-13T19:43Z,24,Los Angeles Chargers,LAC,4430968,Kimani Vidal,RB,Out,INACTIVE,Knee - MCL Sprain,2026-12-17,inactive
+2026-12-13T19:54:06+00:00,2026-12-13T19:43Z,24,Los Angeles Chargers,LAC,4876658,Travis Burke,OT,Active,,,,
+2026-12-13T19:54:06+00:00,2026-12-13T19:43Z,24,Los Angeles Chargers,LAC,4686612,Tre' Harris,WR,Out,INACTIVE,Back,2026-12-13,inactive
+2026-12-13T19:54:06+00:00,2026-12-13T19:46Z,3,Chicago Bears,CHI,3916577,Cam Lewis,CB,Questionable,QUESTIONABLE,Ankle,2026-12-19,questionable
