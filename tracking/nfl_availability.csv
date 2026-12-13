@@ -15918,6 +15918,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-13T20:09:04+00:00,2026-12-13T19:37Z,28,Washington Commanders,WSH,4361577,Dyami Brown,WR,Out,OUT,Right Knee,2026-12-20,Brown (knee) won't return to Sunday's game versus the Texans.
 2026-12-13T21:38:53+00:00,2026-12-13T19:37Z,28,Washington Commanders,WSH,4361577,Dyami Brown,WR,Questionable,QUESTIONABLE,Right Knee,2026-12-20,Brown (knee) won't return to Sunday's game versus the Texans.
 2026-12-13T20:09:04+00:00,2026-12-13T19:38Z,28,Washington Commanders,WSH,4262199,Sam Cosmi,G,Active,,,,"Cosmi (ankle) has been cleared to return to Sunday's game against the Texans, Nicki Jhabvala of The Athletic reports."
+2026-12-13T22:09:01+00:00,2026-12-13T19:38Z,28,Washington Commanders,WSH,4262199,Sam Cosmi,G,Questionable,QUESTIONABLE,Left Ankle,2026-12-20,"Cosmi (ankle) has been cleared to return to Sunday's game against the Texans, Nicki Jhabvala of The Athletic reports."
 2026-12-13T19:54:06+00:00,2026-12-13T19:39Z,13,Las Vegas Raiders,LV,5155825,Carter Runyon,TE,Out,INACTIVE,Coach's Decision,,inactive
 2026-12-13T19:54:06+00:00,2026-12-13T19:39Z,13,Las Vegas Raiders,LV,4682488,Dalton Johnson,S,Out,INACTIVE,Coach's Decision,,inactive
 2026-12-13T19:54:06+00:00,2026-12-13T19:39Z,13,Las Vegas Raiders,LV,4685978,Darrell Luter Jr.,CB,Out,INACTIVE,Hamstring,2026-12-20,inactive
@@ -16039,3 +16040,10 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-13T21:53:45+00:00,2026-12-13T21:37Z,11,Indianapolis Colts,IND,4431459,Tyler Warren,TE,Active,,,,Warren caught three of six targets for 34 yards in Sunday's 27-0 rout of the Eagles.
 2026-12-13T21:53:45+00:00,2026-12-13T21:41Z,8,Detroit Lions,DET,4429795,Jahmyr Gibbs,RB,Out,INACTIVE,Ankle Sprain,2026-12-20,"Nolan Bianchi of the Detroit News notes that Gibbs (ankle) didn't play Sunday against the Titans because his ankle ""did not feel as good"" after he practiced on "
 2026-12-13T21:53:45+00:00,2026-12-13T21:41Z,11,Indianapolis Colts,IND,3051889,Laquon Treadwell,WR,Active,,,,Treadwell caught five of seven targets for 56 yards in Sunday's 27-0 win over the Eagles.
+2026-12-13T22:09:01+00:00,2026-12-13T21:46Z,21,Philadelphia Eagles,PHI,3929630,Saquon Barkley,RB,Active,,,,Barkley carried the ball 10 times for 43 yards and caught his only target for eight yards in Sunday's 27-0 loss to the Colts.
+2026-12-13T22:09:01+00:00,2026-12-13T21:48Z,1,Atlanta Falcons,ATL,4430807,Bijan Robinson,RB,Active,,,,Robinson rushed eight times for 31 yards while catching three of four targets for 23 yards and a touchdown in Sunday's 27-13 loss to the Browns.
+2026-12-13T22:09:01+00:00,2026-12-13T21:51Z,1,Atlanta Falcons,ATL,4426502,Drake London,WR,Active,,,,London caught eight of 12 targets for 126 yards and a touchdown in Sunday's 27-13 loss to the Browns.
+2026-12-13T22:09:01+00:00,2026-12-13T21:52Z,21,Philadelphia Eagles,PHI,4241478,DeVonta Smith,WR,Active,,,,Smith failed to catch any of his four targets in Sunday's 27-0 loss to the Colts.
+2026-12-13T22:09:01+00:00,2026-12-13T21:53Z,1,Atlanta Falcons,ATL,14012,Andy Dalton,QB,Active,,,,"Coach Kevin Stefanski said after Sunday's 27-13 loss to the Browns, that he expects Dalton to be Falcons starting QB again next weekend against the Commanders, "
+2026-12-13T22:09:01+00:00,2026-12-13T21:54Z,26,Seattle Seahawks,SEA,3929636,Irv Charles,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-13,questionable
+2026-12-13T22:09:01+00:00,2026-12-13T22:01Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
