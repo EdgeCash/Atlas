@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-13T21:25:15.361507+00:00",
+      "detail": "market in 18s",
+      "mode": "NFL Sunday",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-13T21:25:15.215610+00:00",
+      "detail": "40 cards, 17 NFL cards, 56 NHL cards, 80 teams, 30 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-13T21:09:34.460839+00:00",
       "detail": "market in 17s",
       "mode": "NFL Sunday",
@@ -1283,25 +1296,12 @@
       "detail": "10 cards, 17 NFL cards, 62 NHL cards, 20 teams, 28 NFL teams",
       "name": "build",
       "ok": true
-    },
-    {
-      "at": "2026-12-12T16:10:03.273831+00:00",
-      "detail": "market in 18s",
-      "mode": "NCAAF Saturday",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-12-12T16:10:03.130288+00:00",
-      "detail": "10 cards, 17 NFL cards, 62 NHL cards, 20 teams, 28 NFL teams",
-      "name": "build",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-13T21:09:34.295147+00:00",
-      "detail": "40 cards, 19 NFL cards, 56 NHL cards, 80 teams, 30 NFL teams",
+      "at": "2026-12-13T21:25:15.215610+00:00",
+      "detail": "40 cards, 17 NFL cards, 56 NHL cards, 80 teams, 30 NFL teams",
       "name": "build",
       "ok": true
     },
@@ -1312,8 +1312,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-13T21:09:34.460839+00:00",
-      "detail": "market in 17s",
+      "at": "2026-12-13T21:25:15.361507+00:00",
+      "detail": "market in 18s",
       "mode": "NFL Sunday",
       "name": "poll",
       "ok": true
@@ -1327,8 +1327,8 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-13T21:09:34.295147+00:00",
-      "detail": "40 cards, 19 NFL cards, 56 NHL cards, 80 teams, 30 NFL teams",
+      "at": "2026-12-13T21:25:15.215610+00:00",
+      "detail": "40 cards, 17 NFL cards, 56 NHL cards, 80 teams, 30 NFL teams",
       "name": "build",
       "ok": true
     },
@@ -1339,8 +1339,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-13T21:09:34.460839+00:00",
-      "detail": "market in 17s",
+      "at": "2026-12-13T21:25:15.361507+00:00",
+      "detail": "market in 18s",
       "mode": "NFL Sunday",
       "name": "poll",
       "ok": true

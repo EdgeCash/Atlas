@@ -15907,6 +15907,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-13T19:39:14+00:00,2026-12-13T19:19Z,7,Denver Broncos,DEN,3919548,Justin Strnad,LB,Questionable,QUESTIONABLE,Shoulder,2026-12-13,"Strnad (shoulder) is questionable to return to Sunday's game against the Jets, Zac Stevens of TheDNVR.com reports."
 2026-12-13T20:09:04+00:00,2026-12-13T19:19Z,7,Denver Broncos,DEN,3919548,Justin Strnad,LB,Active,,,,"Strnad (shoulder) is questionable to return to Sunday's game against the Jets, Zac Stevens of TheDNVR.com reports."
 2026-12-13T19:54:06+00:00,2026-12-13T19:23Z,5,Cleveland Browns,CLE,4832800,Denzel Boston,WR,Out,OUT,Concussion Concussion,2026-12-20,"Boston (concussion) has been ruled out for the remainder of Sunday's game against the Falcons, Kelsey Russo of The Athletic reports."
+2026-12-13T21:24:06+00:00,2026-12-13T19:23Z,5,Cleveland Browns,CLE,4832800,Denzel Boston,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,"Boston (concussion) has been ruled out for the remainder of Sunday's game against the Falcons, Kelsey Russo of The Athletic reports."
 2026-12-13T19:39:14+00:00,2026-12-13T19:24Z,29,Carolina Panthers,CAR,4243256,Devin Lloyd,LB,Questionable,QUESTIONABLE,Groin,2026-12-13,"Lloyd (groin) is questionable to return to Sunday's contest against the Saints, Steve Reed of the Associated Press reports."
 2026-12-13T19:54:06+00:00,2026-12-13T19:27Z,8,Detroit Lions,DET,3045463,Chuck Clark,S,Active,,,,"Clark was ejected from Sunday's contest against the Titans after throwing a punch, Turron Davenport of ESPN.com reports."
 2026-12-13T19:39:14+00:00,2026-12-13T19:29Z,10,Tennessee Titans,TEN,4240532,Tony Adams,S,Questionable,QUESTIONABLE,Hand,2026-12-13,questionable
@@ -16017,5 +16018,13 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-13T21:08:46+00:00,2026-12-13T20:56Z,33,Baltimore Ravens,BAL,4694334,Keyon Martin,CB,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-13,questionable
 2026-12-13T21:08:46+00:00,2026-12-13T20:56Z,33,Baltimore Ravens,BAL,4601278,Nate Wiggins,CB,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-13,Wiggins is being evaluated for a concussion and is questionable to return to Sunday's game against the Buccaneers.
 2026-12-13T21:08:46+00:00,2026-12-13T20:57Z,18,New Orleans Saints,NO,4241993,Pete Werner,LB,Questionable,QUESTIONABLE,Hamstring,2026-12-13,questionable
+2026-12-13T21:24:06+00:00,2026-12-13T20:58Z,3,Chicago Bears,CHI,4683553,Austin Booker,DE,Questionable,QUESTIONABLE,Oblique,2026-12-13,Booker (oblique) is questionable to return to Sunday's game against the Dolphins.
 2026-12-13T21:08:46+00:00,2026-12-13T20:58Z,8,Detroit Lions,DET,4912274,Sione Vaki,RB,Out,OUT,Ribs,2026-12-20,out
+2026-12-13T21:24:06+00:00,2026-12-13T21:00Z,34,Houston Texans,HOU,4432699,Blake Fisher,OT,Questionable,QUESTIONABLE,Hamstring,2026-12-13,questionable
+2026-12-13T21:24:06+00:00,2026-12-13T21:00Z,15,Miami Dolphins,MIA,4880236,Will Kacmarek,TE,Questionable,QUESTIONABLE,Ankle,2026-12-20,Kacmarek (ankle) is questionable to return to Sunday's game against the Bears.
+2026-12-13T21:24:06+00:00,2026-12-13T21:01Z,8,Detroit Lions,DET,4912274,Sione Vaki,RB,Questionable,QUESTIONABLE,Ribs,2026-12-20,Vaki (ribs/neck) won't return to Sunday's game against the Titans.
+2026-12-13T21:24:06+00:00,2026-12-13T21:02Z,33,Baltimore Ravens,BAL,4694334,Keyon Martin,CB,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-13,Martin is being evaluated for a concussion and is questionable to return to Sunday's game against the Buccaneers.
 2026-12-13T21:08:46+00:00,2026-12-13T21:02Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Out,OUT,Concussion Concussion,2026-12-20,out
+2026-12-13T21:24:06+00:00,2026-12-13T21:06Z,18,New Orleans Saints,NO,4241993,Pete Werner,LB,Questionable,QUESTIONABLE,Hamstring,2026-12-13,Werner (hamstring) is questionable to return to Sunday's game against the Panthers.
+2026-12-13T21:24:06+00:00,2026-12-13T21:10Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Out,OUT,Concussion Concussion,2026-12-20,out
+2026-12-13T21:24:06+00:00,2026-12-13T21:10Z,28,Washington Commanders,WSH,4361577,Dyami Brown,WR,Questionable,QUESTIONABLE,Right Knee,2026-12-20,questionable
