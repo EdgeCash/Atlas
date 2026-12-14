@@ -1,6 +1,6 @@
 # Atlas on Polymarket US
 
-*Rebuilt every run; this one at 2026-12-14 01:39 UTC.*
+*Rebuilt every run; this one at 2026-12-14 01:54 UTC.*
 
 Polymarket US, the CFTC-regulated exchange, is the one venue Atlas is priced
 against. It lists a moneyline, a ladder of spreads and a ladder of totals on
@@ -14,10 +14,10 @@ the point-in-time archive of the market Atlas is measured against.
 
 | Sport | Games ahead | On Polymarket US | Contracts | Median spread (main lines) | Median depth (where read) | Fee coefficient |
 |---|---|---|---|---|---|---|
-| NCAAF | 11 | 1 | 134 | 2.0¢ | – | 0.1100 |
+| NCAAF | 11 | 1 | 134 | 2.8¢ | – | 0.1100 |
 | NFL | 20 | 2 | 284 | 0.5¢ | – | 0.1100 |
 | NBA | 61 | 25 | 428 | 1.0¢ | – | 0.1100 |
-| NHL | 57 | 20 | 600 | 1.0¢ | – | 0.1100 |
+| NHL | 57 | 19 | 570 | 1.0¢ | – | 0.1100 |
 
 Spread is the gap between the best bid and the best ask on the contracts
 priced near even; depth is the dollars resting at the best ask, read from
@@ -58,11 +58,11 @@ side at disagreements this large or larger, never below one half.
 | Sport | Market | Games | Atlas, median gap | Atlas, largest gap | Anchored, median gap |
 |---|---|---|---|---|---|
 | NBA | margin | 24 | 2.5 | 7.0 | 0.09 |
-| NBA | total | 3 | 3.4 | 11.8 | 0.29 |
-| NCAAF | margin | 1 | 3.8 | 3.8 | 0.00 |
-| NCAAF | total | 1 | 1.9 | 1.9 | 0.84 |
-| NFL | margin | 2 | 1.9 | 2.5 | 0.00 |
-| NFL | total | 2 | 6.6 | 7.6 | 0.23 |
+| NBA | total | 3 | 3.4 | 11.8 | 0.10 |
+| NCAAF | margin | 1 | 3.9 | 3.9 | 0.00 |
+| NCAAF | total | 1 | 2.0 | 2.0 | 0.97 |
+| NFL | margin | 2 | 1.7 | 2.4 | 0.00 |
+| NFL | total | 2 | 5.9 | 6.1 | 0.19 |
 
 In points of margin or total, per game: Atlas's own projection against
 the market's centre, and the anchored number the contracts are priced from.
@@ -71,7 +71,7 @@ construction.
 
 ## Player props
 
-Player props this run: NBA (points, rebounds, assists, threes, steals, blocks, the three combined): 466 contracts on 2 games, 466 with an Atlas projection beside them, 55422 graded so far; NHL (points, goals, assists): 643 contracts on 6 games, 642 with an Atlas projection beside them, 29736 graded so far; NFL (yards, receptions, touchdowns, attempts, completions, carries): 496 contracts on 2 games, 494 with an Atlas projection beside them, 13834 graded so far. Atlas's numbers are `atlas/models/nba_props.py` (`reports/nba_props.md`) and `atlas/models/nhl_props.py` (`reports/nhl_props.md`). Each player-stat's main line is kept in `tracking/polymarket_props.csv` with Atlas's probability as it stood, and graded against the box score and the close into `tracking/prop_record.csv`, the record that decides, a sport at a time, what Atlas's disagreement is worth there.
+Player props this run: NBA (points, rebounds, assists, threes, steals, blocks, the three combined): 466 contracts on 2 games, 466 with an Atlas projection beside them, 55422 graded so far; NHL (points, goals, assists): 495 contracts on 5 games, 494 with an Atlas projection beside them, 29736 graded so far; NFL (yards, receptions, touchdowns, attempts, completions, carries): 496 contracts on 2 games, 494 with an Atlas projection beside them, 13834 graded so far. Atlas's numbers are `atlas/models/nba_props.py` (`reports/nba_props.md`) and `atlas/models/nhl_props.py` (`reports/nhl_props.md`). Each player-stat's main line is kept in `tracking/polymarket_props.csv` with Atlas's probability as it stood, and graded against the box score and the close into `tracking/prop_record.csv`, the record that decides, a sport at a time, what Atlas's disagreement is worth there.
 
 ## The favorites rule
 
