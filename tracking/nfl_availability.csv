@@ -16218,6 +16218,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-14T03:38:45+00:00,2026-12-14T03:24Z,9,Green Bay Packers,GB,4373423,Karl Brooks,DT,Questionable,QUESTIONABLE,Knee,2026-12-20,Brooks (knee) has been ruled out for the remainder of Sunday night's contest against the Bills.
 2026-12-14T03:53:44+00:00,2026-12-14T03:30Z,9,Green Bay Packers,GB,5076652,Brandon Cisse,CB,Questionable,QUESTIONABLE,Left Ankle,2026-12-20,Cisse (ankle) has been ruled out for the rest of Sunday's contest against the Bills.
 2026-12-14T03:53:44+00:00,2026-12-14T03:31Z,2,Buffalo Bills,BUF,4401823,Dee Alford,CB,Out,OUT,Right Arm,2026-12-19,Alford (arm) has been ruled out for the rest of Sunday's game against the Packers.
+2026-12-14T06:53:58+00:00,2026-12-14T03:31Z,2,Buffalo Bills,BUF,4401823,Dee Alford,CB,Questionable,QUESTIONABLE,Right Arm,2026-12-19,Alford (arm) has been ruled out for the rest of Sunday's game against the Packers.
 2026-12-14T03:53:44+00:00,2026-12-14T03:32Z,2,Buffalo Bills,BUF,4033748,Connor McGovern,C,Active,,,,"McGovern (ribs) returned to Sunday's game against the Packers, Sal Capaccio of WGR Sports Radio 550 Buffalo reports."
 2026-12-14T03:38:45+00:00,2026-12-14T03:32Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
 2026-12-14T03:53:44+00:00,2026-12-14T03:37Z,13,Las Vegas Raiders,LV,4686658,Mike Washington Jr.,RB,Active,,,,Washington rushed eight times for 58 yards during Sunday's 41-18 loss to the Chargers.
@@ -16254,3 +16255,6 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-14T05:53:55+00:00,2026-12-14T05:25Z,2,Buffalo Bills,BUF,4373678,Khalil Shakir,WR,Active,,,,Shakir caught all nine of his targets for 68 yards and a touchdown in Sunday's 40-37 win over the Packers. He also rushed once for minus-5 yards.
 2026-12-14T05:53:55+00:00,2026-12-14T05:27Z,2,Buffalo Bills,BUF,4385690,Dalton Kincaid,TE,Active,,,,Kincaid caught four of five targets for 38 yards in Sunday's 40-37 win over the Packers.
 2026-12-14T05:53:55+00:00,2026-12-14T05:33Z,15,Miami Dolphins,MIA,3051909,Daniel Carlson,PK,Active,,,,Carlson went 3-for-3 on field-goal tries and made both of his PATs during Sunday's 29-23 loss to the Bears.
+2026-12-14T06:53:58+00:00,2026-12-14T05:44Z,13,Las Vegas Raiders,LV,4249087,Matt Gay,PK,Active,,,,Gay went 4-for-5 on field-goal attempts during Sunday's 41-18 loss to the Chargers.
+2026-12-14T06:53:58+00:00,2026-12-14T06:22Z,9,Green Bay Packers,GB,4572680,Tucker Kraft,TE,Questionable,QUESTIONABLE,Left Knee,2026-12-20,"Head coach Matt LaFleur said after Sunday's 40-37 loss to the Bills that Kraft didn't damage the ACL in his left knee, but the injury may be season ending consi"
+2026-12-14T06:53:58+00:00,2026-12-14T06:31Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
