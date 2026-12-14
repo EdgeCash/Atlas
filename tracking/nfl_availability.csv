@@ -15664,7 +15664,9 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-13T00:53:49+00:00,2026-12-13T00:41Z,20,New York Jets,NYJ,4905597,Anez Cooper,G,Injured Reserve,IR-R,Shoulder,2026-12-20,The Jets didn't activate Cooper (shoulder) from injured reserve Saturday.
 2026-12-13T00:53:49+00:00,2026-12-13T00:44Z,30,Jacksonville Jaguars,JAX,4035791,Cole Van Lanen,OT,Active,,,,"Van Lanen (knee) doesn't have a designation for Monday's game against the Steelers, Michael DiRocco of ESPN.com reports."
 2026-12-13T01:23:48+00:00,2026-12-13T00:55Z,9,Green Bay Packers,GB,4259762,Jonathan Ford,DT,Questionable,QUESTIONABLE,Calf,2026-12-13,"The Packers activated Ford (calf) from injured reserve Saturday, but he remains questionable for Sunday's game against the Bills."
+2026-12-14T00:09:04+00:00,2026-12-13T00:55Z,9,Green Bay Packers,GB,4259762,Jonathan Ford,DT,Active,,,,"The Packers activated Ford (calf) from injured reserve Saturday, but he remains questionable for Sunday's game against the Bills."
 2026-12-13T01:23:48+00:00,2026-12-13T00:59Z,9,Green Bay Packers,GB,4428037,Jacob Monk,C,Questionable,QUESTIONABLE,Quadriceps,2026-12-13,"The Packers activated Monk (quadriceps) from injured reserve Saturday, but he remains questionable for Sunday's game versus the Bills."
+2026-12-14T00:09:04+00:00,2026-12-13T00:59Z,9,Green Bay Packers,GB,4428037,Jacob Monk,C,Active,,,,"The Packers activated Monk (quadriceps) from injured reserve Saturday, but he remains questionable for Sunday's game versus the Bills."
 2026-12-13T01:38:52+00:00,2026-12-13T01:25Z,12,Kansas City Chiefs,KC,15683,Justin Tucker,PK,Active,,,,"The Chiefs elevated Tucker from the practice squad to the active roster Saturday ahead of Sunday's game in Cincinnati, Matt Derrick of ChiefsDigest.com reports."
 2026-12-13T01:53:58+00:00,2026-12-13T01:41Z,29,Carolina Panthers,CAR,4427132,Ikem Ekwonu,OT,Out,PUP-R,Right Knee Surgery,2026-12-20,"The Panthers didn't activate Ekwonu (knee) from injured reserve Saturday, per the NFL's transaction log."
 2026-12-13T12:08:52+00:00,2026-12-13T11:38Z,8,Detroit Lions,DET,4429795,Jahmyr Gibbs,RB,Questionable,QUESTIONABLE,Ankle Sprain,2026-12-13,"Gibbs (ankle) is ""unlikely to play"" Sunday against the Titans, but the Lions ""are holding out hope he feels good"" during warmups, according to Ian Rapoport of N"
@@ -16100,3 +16102,18 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-13T23:54:04+00:00,2026-12-13T23:40Z,12,Kansas City Chiefs,KC,4688813,Josh Downs,WR,Active,,,,Downs brought in two of five targets for 17 yards in the Chiefs' 30-20 loss to the Bengals on Sunday.
 2026-12-13T23:54:04+00:00,2026-12-13T23:41Z,29,Carolina Panthers,CAR,4685472,Tetairoa McMillan,WR,Active,,,,McMillan caught five of six targets for 71 yards and a touchdown in Sunday's 52-35 win over the Saints.
 2026-12-13T23:54:04+00:00,2026-12-13T23:44Z,13,Las Vegas Raiders,LV,4362999,Spencer Burford,G,Questionable,QUESTIONABLE,Head,2026-12-13,questionable
+2026-12-14T00:09:04+00:00,2026-12-13T23:47Z,29,Carolina Panthers,CAR,4372780,Tommy Tremble,TE,Active,,,,Tremble caught five of seven targets for 87 yards and two touchdowns in Sunday's 52-35 win over the Saints.
+2026-12-14T00:09:04+00:00,2026-12-13T23:49Z,13,Las Vegas Raiders,LV,4362999,Spencer Burford,G,Questionable,QUESTIONABLE,Head,2026-12-13,Burford (head) is questionable to return to Sunday's game against the Chargers.
+2026-12-14T00:09:04+00:00,2026-12-13T23:50Z,29,Carolina Panthers,CAR,4695883,Jalen Coker,WR,Active,,,,Coker caught eight of nine targets for 90 yards in Sunday's 52-35 win over the Saints.
+2026-12-14T00:09:04+00:00,2026-12-13T23:52Z,9,Green Bay Packers,GB,4047365,Josh Jacobs,RB,Active,,,,Jacobs (finger/ankle) is active for Sunday's contest against the Bills.
+2026-12-14T00:09:04+00:00,2026-12-13T23:53Z,1,Atlanta Falcons,ATL,14012,Andy Dalton,QB,Active,,,,Dalton completed 23 of 41 passes for 250 yards and two touchdowns in Sunday's 27-13 loss to the Browns.
+2026-12-14T00:09:04+00:00,2026-12-13T23:53Z,1,Atlanta Falcons,ATL,4360248,Kyle Pitts Sr.,TE,Active,,,,Pitts (foot) caught four of seven targets for 28 yards in Sunday's 27-13 loss to the Browns.
+2026-12-14T00:09:04+00:00,2026-12-13T23:55Z,9,Green Bay Packers,GB,4242390,Aaron Banks,G,Out,INACTIVE,Elbow,2026-12-20,inactive
+2026-12-14T00:09:04+00:00,2026-12-13T23:55Z,9,Green Bay Packers,GB,4887255,Anthony Campbell,DT,Out,INACTIVE,Coach's Decision,2026-12-20,inactive
+2026-12-14T00:09:04+00:00,2026-12-13T23:55Z,9,Green Bay Packers,GB,4258206,Benjamin St-Juste,CB,Out,INACTIVE,Coach's Decision,2026-12-20,inactive
+2026-12-14T00:09:04+00:00,2026-12-13T23:55Z,9,Green Bay Packers,GB,4360887,Donovan Jennings,G,Out,INACTIVE,Coach's Decision,2026-12-20,inactive
+2026-12-14T00:09:04+00:00,2026-12-13T23:55Z,9,Green Bay Packers,GB,4569661,Jager Burton,C,Out,INACTIVE,Coach's Decision,2026-12-20,inactive
+2026-12-14T00:09:04+00:00,2026-12-13T23:55Z,9,Green Bay Packers,GB,4429023,MarShawn Lloyd,RB,Out,INACTIVE,Coach's Decision,2026-12-20,inactive
+2026-12-14T00:09:04+00:00,2026-12-13T23:55Z,9,Green Bay Packers,GB,4426411,Sean Rhyan,G,Active,,,,
+2026-12-14T00:09:04+00:00,2026-12-13T23:55Z,9,Green Bay Packers,GB,4430191,Skyy Moore,WR,Out,INACTIVE,Ribs,2026-12-20,inactive
+2026-12-14T00:09:04+00:00,2026-12-14T00:01Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
