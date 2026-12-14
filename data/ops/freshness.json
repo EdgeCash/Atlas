@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-14T00:54:45.290948+00:00",
+      "detail": "market in 15s",
+      "mode": "NFL Sunday",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-14T00:54:45.125084+00:00",
+      "detail": "40 cards, 17 NFL cards, 54 NHL cards, 80 teams, 32 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-14T00:39:49.033822+00:00",
       "detail": "market in 15s",
       "mode": "NFL Sunday",
@@ -1283,24 +1296,11 @@
       "detail": "10 cards, 17 NFL cards, 60 NHL cards, 20 teams, 28 NFL teams",
       "name": "build",
       "ok": true
-    },
-    {
-      "at": "2026-12-12T19:40:08.896452+00:00",
-      "detail": "market in 28s",
-      "mode": "NCAAF Saturday",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-12-12T19:40:08.738792+00:00",
-      "detail": "10 cards, 17 NFL cards, 60 NHL cards, 20 teams, 28 NFL teams",
-      "name": "build",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-14T00:39:48.772210+00:00",
+      "at": "2026-12-14T00:54:45.125084+00:00",
       "detail": "40 cards, 17 NFL cards, 54 NHL cards, 80 teams, 32 NFL teams",
       "name": "build",
       "ok": true
@@ -1312,7 +1312,7 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-14T00:39:49.033822+00:00",
+      "at": "2026-12-14T00:54:45.290948+00:00",
       "detail": "market in 15s",
       "mode": "NFL Sunday",
       "name": "poll",
@@ -1327,7 +1327,7 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-14T00:39:48.772210+00:00",
+      "at": "2026-12-14T00:54:45.125084+00:00",
       "detail": "40 cards, 17 NFL cards, 54 NHL cards, 80 teams, 32 NFL teams",
       "name": "build",
       "ok": true
@@ -1339,7 +1339,7 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-14T00:39:49.033822+00:00",
+      "at": "2026-12-14T00:54:45.290948+00:00",
       "detail": "market in 15s",
       "mode": "NFL Sunday",
       "name": "poll",
