@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-14T20:25:04.637317+00:00",
+      "detail": "market in 18s",
+      "mode": "ordinary",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-14T20:25:04.500814+00:00",
+      "detail": "11 cards, 17 NFL cards, 57 NHL cards, 22 teams, 32 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-14T19:24:42.869282+00:00",
       "detail": "market in 15s",
       "mode": "ordinary",
@@ -1280,24 +1293,11 @@
       "detail": "9 cards, 29 NFL cards, 49 NHL cards, 18 teams, 31 NFL teams",
       "name": "build",
       "ok": true
-    },
-    {
-      "at": "2026-12-13T05:10:03.982430+00:00",
-      "detail": "market in 16s",
-      "mode": "NCAAF Saturday",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-12-13T05:10:03.779457+00:00",
-      "detail": "9 cards, 29 NFL cards, 49 NHL cards, 18 teams, 31 NFL teams",
-      "name": "build",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-14T19:24:42.631721+00:00",
+      "at": "2026-12-14T20:25:04.500814+00:00",
       "detail": "11 cards, 17 NFL cards, 57 NHL cards, 22 teams, 32 NFL teams",
       "name": "build",
       "ok": true
@@ -1309,8 +1309,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-14T19:24:42.869282+00:00",
-      "detail": "market in 15s",
+      "at": "2026-12-14T20:25:04.637317+00:00",
+      "detail": "market in 18s",
       "mode": "ordinary",
       "name": "poll",
       "ok": true
@@ -1324,7 +1324,7 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-14T19:24:42.631721+00:00",
+      "at": "2026-12-14T20:25:04.500814+00:00",
       "detail": "11 cards, 17 NFL cards, 57 NHL cards, 22 teams, 32 NFL teams",
       "name": "build",
       "ok": true
@@ -1336,8 +1336,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-14T19:24:42.869282+00:00",
-      "detail": "market in 15s",
+      "at": "2026-12-14T20:25:04.637317+00:00",
+      "detail": "market in 18s",
       "mode": "ordinary",
       "name": "poll",
       "ok": true
