@@ -1,6 +1,6 @@
 # Atlas Data Quality
 
-*Generated 2026-12-14 21:24 UTC by `python -m atlas.live check`. Regenerated on every
+*Generated 2026-12-14 22:09 UTC by `python -m atlas.live check`. Regenerated on every
 tracker run against the live record in `tracking/`.*
 
 ---
