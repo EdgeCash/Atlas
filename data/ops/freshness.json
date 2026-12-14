@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-14T23:40:10.250266+00:00",
+      "detail": "market in 28s",
+      "mode": "Monday night",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-14T23:40:10.103397+00:00",
+      "detail": "11 cards, 17 NFL cards, 57 NHL cards, 22 teams, 32 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-14T23:25:10.119667+00:00",
       "detail": "market in 24s",
       "mode": "Monday night",
@@ -1282,23 +1295,11 @@
       "detail": "12 files",
       "name": "social",
       "ok": true
-    },
-    {
-      "at": "2026-12-13T09:15:20.141496+00:00",
-      "detail": "captured during the heavy refresh",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-12-13T09:15:20.138912+00:00",
-      "detail": "warehouse in 28s; nfl-ingest in 2s; nfl-warehouse in 20s; nhl-ingest in 12s; nhl-warehouse in 14s; nba-ingest in 1s; nba-warehouse in 2s; model in 176s; market in 25s; availability in 1s; polymarket in 106s; other-models in 5s; site in 12s",
-      "name": "heavy",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-14T23:25:09.970868+00:00",
+      "at": "2026-12-14T23:40:10.103397+00:00",
       "detail": "11 cards, 17 NFL cards, 57 NHL cards, 22 teams, 32 NFL teams",
       "name": "build",
       "ok": true
@@ -1310,8 +1311,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-14T23:25:10.119667+00:00",
-      "detail": "market in 24s",
+      "at": "2026-12-14T23:40:10.250266+00:00",
+      "detail": "market in 28s",
       "mode": "Monday night",
       "name": "poll",
       "ok": true
@@ -1325,7 +1326,7 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-14T23:25:09.970868+00:00",
+      "at": "2026-12-14T23:40:10.103397+00:00",
       "detail": "11 cards, 17 NFL cards, 57 NHL cards, 22 teams, 32 NFL teams",
       "name": "build",
       "ok": true
@@ -1337,8 +1338,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-14T23:25:10.119667+00:00",
-      "detail": "market in 24s",
+      "at": "2026-12-14T23:40:10.250266+00:00",
+      "detail": "market in 28s",
       "mode": "Monday night",
       "name": "poll",
       "ok": true
