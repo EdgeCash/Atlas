@@ -16591,6 +16591,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-15T02:24:35+00:00,2026-12-15T02:14Z,18,New Orleans Saints,NO,5208518,Charlie Smyth,PK,Active,,,,Smyth did not attempt a field goal and went 5-for-5 on extra-point tries during Sunday's 52-35 loss to the Panthers.
 2026-12-15T02:24:35+00:00,2026-12-15T02:16Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
 2026-12-15T02:38:58+00:00,2026-12-15T02:17Z,23,Pittsburgh Steelers,PIT,4037457,Travis Homer,RB,Out,OUT,Ankle,2026-12-20,"Homer (ankle) has been ruled out for the remainder of Monday night's game against the Jaguars, Burt Lauten of the Steelers' official site reports."
+2026-12-15T04:24:05+00:00,2026-12-15T02:17Z,23,Pittsburgh Steelers,PIT,4037457,Travis Homer,RB,Questionable,QUESTIONABLE,Ankle,2026-12-20,"Homer (ankle) has been ruled out for the remainder of Monday night's game against the Jaguars, Burt Lauten of the Steelers' official site reports."
 2026-12-15T02:24:35+00:00,2026-12-15T02:18Z,2,Buffalo Bills,BUF,3917232,Tyler Bass,PK,Active,,,,Bass went 4-for-6 on point-after tries during the Bills' 40-37 win over the Packers on Sunday.
 2026-12-15T02:38:58+00:00,2026-12-15T02:21Z,21,Philadelphia Eagles,PHI,3050478,Jake Elliott,PK,Active,,,,Elliott did not attempt a kick during Sunday's 27-0 loss to the Colts.
 2026-12-15T02:54:04+00:00,2026-12-15T02:25Z,1,Atlanta Falcons,ATL,4372066,Jake Moody,PK,Active,,,,Moody missed his lone field-goal attempt and went 1-for-2 on extra-point tries during the Falcons' 27-13 loss to the Browns on Sunday.
@@ -16615,4 +16616,6 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-15T04:09:04+00:00,2026-12-15T03:45Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
 2026-12-15T04:09:04+00:00,2026-12-15T03:48Z,21,Philadelphia Eagles,PHI,4715355,Darius Cooper,WR,Active,,,,Cooper caught two of his three targets for two yards in the Eagles' 27-0 loss to the Colts on Sunday.
 2026-12-15T04:09:04+00:00,2026-12-15T03:48Z,23,Pittsburgh Steelers,PIT,3932886,Sean Murphy-Bunting,CB,Questionable,QUESTIONABLE,Quadriceps,2026-12-14,Murphy-Bunting (quadriceps) is questionable to return to Monday night's contest against the Jaguars.
+2026-12-15T04:24:05+00:00,2026-12-15T03:56Z,18,New Orleans Saints,NO,4036131,Noah Fant,TE,Active,,,,Fant didn't garner a target during Sunday's 52-35 loss to the Panthers.
 2026-12-15T04:09:04+00:00,2026-12-15T04:00Z,21,Philadelphia Eagles,PHI,4431574,Eli Stowers,TE,Active,,,,Stowers was targeted two times for no catches in the Eagles' 27-0 loss to the Colts on Sunday.
+2026-12-15T04:24:05+00:00,2026-12-15T04:18Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
