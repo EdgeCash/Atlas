@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-15T02:10:24.557098+00:00",
+      "detail": "market in 24s",
+      "mode": "Monday night",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-15T02:10:24.400267+00:00",
+      "detail": "14 cards, 16 NFL cards, 54 NHL cards, 28 teams, 32 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-15T01:54:56.005356+00:00",
       "detail": "market in 26s",
       "mode": "Monday night",
@@ -1283,25 +1296,12 @@
       "detail": "40 cards, 29 NFL cards, 57 NHL cards, 80 teams, 31 NFL teams",
       "name": "build",
       "ok": true
-    },
-    {
-      "at": "2026-12-13T13:40:17.315705+00:00",
-      "detail": "market in 20s",
-      "mode": "NFL Sunday",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-12-13T13:40:17.071523+00:00",
-      "detail": "40 cards, 29 NFL cards, 57 NHL cards, 80 teams, 31 NFL teams",
-      "name": "build",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-15T01:54:55.838363+00:00",
-      "detail": "14 cards, 16 NFL cards, 55 NHL cards, 28 teams, 32 NFL teams",
+      "at": "2026-12-15T02:10:24.400267+00:00",
+      "detail": "14 cards, 16 NFL cards, 54 NHL cards, 28 teams, 32 NFL teams",
       "name": "build",
       "ok": true
     },
@@ -1312,8 +1312,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-15T01:54:56.005356+00:00",
-      "detail": "market in 26s",
+      "at": "2026-12-15T02:10:24.557098+00:00",
+      "detail": "market in 24s",
       "mode": "Monday night",
       "name": "poll",
       "ok": true
@@ -1327,8 +1327,8 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-15T01:54:55.838363+00:00",
-      "detail": "14 cards, 16 NFL cards, 55 NHL cards, 28 teams, 32 NFL teams",
+      "at": "2026-12-15T02:10:24.400267+00:00",
+      "detail": "14 cards, 16 NFL cards, 54 NHL cards, 28 teams, 32 NFL teams",
       "name": "build",
       "ok": true
     },
@@ -1339,8 +1339,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-15T01:54:56.005356+00:00",
-      "detail": "market in 26s",
+      "at": "2026-12-15T02:10:24.557098+00:00",
+      "detail": "market in 24s",
       "mode": "Monday night",
       "name": "poll",
       "ok": true
