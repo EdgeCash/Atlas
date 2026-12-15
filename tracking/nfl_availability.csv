@@ -16584,6 +16584,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-15T01:54:16+00:00,2026-12-15T01:43Z,15,Miami Dolphins,MIA,5144457,Chukwuebuka Godrick,OT,Injured Reserve,IR,Left Elbow Surgery,2027-02-15,The Dolphins placed Godrick (elbow) on injured reserve Monday.
 2026-12-15T01:54:16+00:00,2026-12-15T01:46Z,26,Seattle Seahawks,SEA,2473037,Jason Myers,PK,Active,,,,Myers made his lone field-goal attempt and went 5-for-5 on extra-point tries during the Seahawks' 38-10 win over the Giants on Sunday.
 2026-12-15T02:09:08+00:00,2026-12-15T01:49Z,34,Houston Texans,HOU,4432699,Blake Fisher,OT,Questionable,QUESTIONABLE,Hamstring,2026-12-20,"Fisher (hamstring) is still being evaluated following his injury in Sunday's overtime loss to the Commanders, Aaron Wilson of KPRC 2 Houston reports."
+2026-12-15T22:24:09+00:00,2026-12-15T01:49Z,34,Houston Texans,HOU,4432699,Blake Fisher,OT,Out,OUT,Hamstring Strain,2027-02-15,"Fisher (hamstring) is still being evaluated following Sunday's overtime loss to the Commanders, Aaron Wilson of KPRC 2 Houston reports."
 2026-12-15T02:09:08+00:00,2026-12-15T01:51Z,11,Indianapolis Colts,IND,4571557,Spencer Shrader,PK,Active,,,,Shrader went 2-for-4 on field-goal tries and made all three of his PATs during Sunday's 27-0 win over the Eagles.
 2026-12-15T02:09:08+00:00,2026-12-15T01:54Z,9,Green Bay Packers,GB,4869461,Trey Smack,PK,Active,,,,Smack went 1-for-2 on field-goal attempts and 4-for-5 on extra-point tries during the Packers' 40-37 loss to the Bills on Sunday.
 2026-12-15T02:09:08+00:00,2026-12-15T01:54Z,24,Los Angeles Chargers,LAC,4574105,Isas Waxter,CB,Active,,,,The Chargers reinstated Waxter (personal) from his suspension.
@@ -16771,3 +16772,14 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-15T21:24:21+00:00,2026-12-15T20:38Z,2,Buffalo Bills,BUF,4427348,Te'Cory Couch,CB,Active,,,,The Bills signed Couch to the active roster Tuesday.
 2026-12-15T21:24:21+00:00,2026-12-15T21:12Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
 2026-12-15T21:24:21+00:00,2026-12-15T21:12Z,20,New York Jets,NYJ,4429636,Blake Freeland,OL,Injured Reserve,IR,Back,2027-02-15,ir
+2026-12-15T22:24:09+00:00,2026-12-15T21:18Z,17,New England Patriots,NE,4047646,A.J. Brown,WR,Injured Reserve,IR,Hamstring,2027-01-16,"Brown is in the midst of a projected six-week recovery timeline for the hamstring injury he sustained Nov. 15, potentially putting him on pace to return from in"
+2026-12-15T22:24:09+00:00,2026-12-15T21:41Z,3,Chicago Bears,CHI,4036261,Devin Bush,LB,Injured Reserve,IR,Right Knee - ACL Surgery,2027-02-15,ir
+2026-12-15T22:24:09+00:00,2026-12-15T21:41Z,3,Chicago Bears,CHI,3948283,Stephen Carlson,TE,Injured Reserve,IR,Knee - ACL Surgery,2027-02-15,ir
+2026-12-15T22:24:09+00:00,2026-12-15T21:47Z,16,Minnesota Vikings,MIN,3133487,Andrew Van Ginkel,LB,Injured Reserve,IR,Right Shoulder Surgery,2027-02-15,ir
+2026-12-15T22:24:09+00:00,2026-12-15T21:47Z,16,Minnesota Vikings,MIN,4708049,Gavin Bartholomew,TE,Injured Reserve,IR,Knee - MCL Sprain,2027-01-16,ir
+2026-12-15T22:24:09+00:00,2026-12-15T21:50Z,21,Philadelphia Eagles,PHI,3916409,Jonathan Greenard,LB,Injured Reserve,IR,Ankle Surgery,2027-02-15,ir
+2026-12-15T22:24:09+00:00,2026-12-15T21:52Z,25,San Francisco 49ers,SF,16737,Mike Evans,WR,Questionable,QUESTIONABLE,Right Achilles Tendinitis,2026-12-17,"San Francisco head coach Kyle Shanahan said that Evans (Achilles) will practice on a limited basis Tuesday, Matt Barrows of The Athletic reports."
+2026-12-15T22:24:09+00:00,2026-12-15T21:56Z,25,San Francisco 49ers,SF,3126486,Deebo Samuel Sr.,WR,Questionable,QUESTIONABLE,Shoulder,2026-12-17,"San Francisco head coach Kyle Shanahan said that Samuel (shoulder) will be listed as a limited participant in Tuesday's practice, Matt Barrows of The Athletic r"
+2026-12-15T22:24:09+00:00,2026-12-15T22:02Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
+2026-12-15T22:24:09+00:00,2026-12-15T22:02Z,21,Philadelphia Eagles,PHI,4571162,Jalyx Hunt,LB,Injured Reserve,IR,Right Hand Fracture,2027-02-15,ir
+2026-12-15T22:24:09+00:00,2026-12-15T22:07Z,25,San Francisco 49ers,SF,4710714,De'Zhaun Stribling,WR,Injured Reserve,IR,Left Ankle Surgery,2026-12-27,"San Francisco head coach Kyle Shanahan reiterated Tuesday that Stribling (ankle) remains on track to be designated for return from injured reserve in Week 16, J"
