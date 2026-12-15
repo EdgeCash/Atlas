@@ -1531,3 +1531,5 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-14T22:09:23+00:00,2026-12-14T21:58Z,16,Pittsburgh Penguins,PIT,3025524,Trevor van Riemsdyk,D,Injured Reserve,IR,Upper Body,2026-12-17,ir
 2026-12-15T00:39:21+00:00,2026-12-15T00:17Z,10,Montreal Canadiens,MTL,5216860,Ivan Demidov,RW,Out,OUT,Undisclosed,2026-12-18,out
 2026-12-15T04:09:04+00:00,2026-12-15T03:57Z,6,Edmonton Oilers,EDM,4024997,Trent Frederic,C,Day-To-Day,Day-To-Day,Undisclosed,2026-12-17,day-to-day
+2026-12-15T15:24:20+00:00,2026-12-15T14:24Z,15,Philadelphia Flyers,PHI,5291941,Porter Martone,RW,Day-To-Day,Day-To-Day,Illness,2026-12-16,day-to-day
+2026-12-15T15:24:20+00:00,2026-12-15T14:24Z,18,San Jose Sharks,SJ,5550,Tyler Toffoli,C,Day-To-Day,Day-To-Day,Illness,2026-12-16,day-to-day
