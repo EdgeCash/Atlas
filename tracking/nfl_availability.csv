@@ -16622,6 +16622,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-15T03:53:58+00:00,2026-12-15T03:44Z,23,Pittsburgh Steelers,PIT,3932886,Sean Murphy-Bunting,CB,Questionable,QUESTIONABLE,Quadriceps,2026-12-14,questionable
 2026-12-15T04:09:04+00:00,2026-12-15T03:45Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
 2026-12-15T04:09:04+00:00,2026-12-15T03:48Z,21,Philadelphia Eagles,PHI,4715355,Darius Cooper,WR,Active,,,,Cooper caught two of his three targets for two yards in the Eagles' 27-0 loss to the Colts on Sunday.
+2026-12-16T00:54:01+00:00,2026-12-15T03:48Z,21,Philadelphia Eagles,PHI,4715355,Darius Cooper,WR,Questionable,QUESTIONABLE,Knee,2026-12-19,Cooper caught two of his three targets for two yards in the Eagles' 27-0 loss to the Colts on Sunday.
 2026-12-15T04:09:04+00:00,2026-12-15T03:48Z,23,Pittsburgh Steelers,PIT,3932886,Sean Murphy-Bunting,CB,Questionable,QUESTIONABLE,Quadriceps,2026-12-14,Murphy-Bunting (quadriceps) is questionable to return to Monday night's contest against the Jaguars.
 2026-12-15T04:24:05+00:00,2026-12-15T03:56Z,18,New Orleans Saints,NO,4036131,Noah Fant,TE,Active,,,,Fant didn't garner a target during Sunday's 52-35 loss to the Panthers.
 2026-12-15T04:09:04+00:00,2026-12-15T04:00Z,21,Philadelphia Eagles,PHI,4431574,Eli Stowers,TE,Active,,,,Stowers was targeted two times for no catches in the Eagles' 27-0 loss to the Colts on Sunday.
@@ -16801,5 +16802,15 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-16T00:39:00+00:00,2026-12-16T00:20Z,2,Buffalo Bills,BUF,4688552,Keleki Latu,TE,Questionable,QUESTIONABLE,Thumb,2026-12-19,questionable
 2026-12-16T00:24:33+00:00,2026-12-16T00:24Z,21,Philadelphia Eagles,PHI,4715355,Darius Cooper,WR,Questionable,QUESTIONABLE,Knee,2026-12-19,questionable
 2026-12-16T00:24:33+00:00,2026-12-16T00:24Z,21,Philadelphia Eagles,PHI,4567802,Drew Kendall,C,Questionable,QUESTIONABLE,Knee,2026-12-19,questionable
+2026-12-16T00:54:01+00:00,2026-12-16T00:25Z,30,Jacksonville Jaguars,JAX,4685415,Travis Hunter,WR,Active,,,,"Hunter recorded five tackles (all solo) and two defensed passes, including an interception, in Monday's 27-9 win over Pittsburgh. He didn't log any targets or t"
 2026-12-16T00:39:00+00:00,2026-12-16T00:25Z,21,Philadelphia Eagles,PHI,4685287,Jihaad Campbell,LB,Questionable,QUESTIONABLE,Knee,2026-12-19,questionable
 2026-12-16T00:39:00+00:00,2026-12-16T00:27Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
+2026-12-16T00:54:01+00:00,2026-12-16T00:27Z,21,Philadelphia Eagles,PHI,4685759,Jalen Carter,DT,Questionable,QUESTIONABLE,Neck,2026-12-19,questionable
+2026-12-16T00:54:01+00:00,2026-12-16T00:33Z,2,Buffalo Bills,BUF,4362506,Greg Rousseau,LB,Questionable,QUESTIONABLE,Knee,2026-12-19,Rousseau (knee) was a limited participant in Tuesday's walkthrough practice.
+2026-12-16T00:54:01+00:00,2026-12-16T00:36Z,2,Buffalo Bills,BUF,4688552,Keleki Latu,TE,Questionable,QUESTIONABLE,Thumb,2026-12-19,Latu (thumb) did not participate in Tuesday's walkthrough practice.
+2026-12-16T00:54:01+00:00,2026-12-16T00:36Z,30,Jacksonville Jaguars,JAX,4686361,Cam Little,PK,Active,,,,Little made both of his field-goal attempts and all three of his PATs during Monday night's 27-9 win over the Steelers.
+2026-12-16T00:54:01+00:00,2026-12-16T00:37Z,3,Chicago Bears,CHI,4429067,Clark Phillips III,CB,Questionable,QUESTIONABLE,Knee,2026-12-19,questionable
+2026-12-16T00:54:01+00:00,2026-12-16T00:37Z,3,Chicago Bears,CHI,4432595,Ozzy Trapilo,OT,Questionable,QUESTIONABLE,Foot,2026-12-19,questionable
+2026-12-16T00:54:01+00:00,2026-12-16T00:39Z,3,Chicago Bears,CHI,4259545,D'Andre Swift,RB,Active,,,,
+2026-12-16T00:54:01+00:00,2026-12-16T00:39Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
+2026-12-16T00:54:01+00:00,2026-12-16T00:40Z,23,Pittsburgh Steelers,PIT,17372,Chris Boswell,PK,Active,,,,Boswell went 3-for-3 on field-goal attempts during Monday night's 27-9 loss to the Jaguars.
