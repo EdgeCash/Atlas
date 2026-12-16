@@ -16798,6 +16798,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-16T00:24:33+00:00,2026-12-16T00:10Z,21,Philadelphia Eagles,PHI,3916409,Jonathan Greenard,LB,Injured Reserve,IR,Ankle Surgery,2027-02-15,Greenard (ankle) was placed on injured reserve by the Eagles on Tuesday.
 2026-12-16T00:24:33+00:00,2026-12-16T00:12Z,23,Pittsburgh Steelers,PIT,4430802,Darnell Washington,TE,Active,,,,Washington caught one of two passes for six yards in a 27-9 loss to the Jaguars on Monday.
 2026-12-16T00:24:33+00:00,2026-12-16T00:15Z,25,San Francisco 49ers,SF,4241464,Mac Jones,QB,Questionable,QUESTIONABLE,Ankle,2026-12-17,"Jones (ankle) was a limited participant at the 49ers' practice Tuesday, Cam Inman of The San Jose Mercury News reports."
+2026-12-16T22:23:57+00:00,2026-12-16T00:15Z,25,San Francisco 49ers,SF,4241464,Mac Jones,QB,Active,,,,"Jones (ankle) was a limited participant at the 49ers' practice Tuesday, Cam Inman of The San Jose Mercury News reports."
 2026-12-16T00:24:33+00:00,2026-12-16T00:16Z,21,Philadelphia Eagles,PHI,4571162,Jalyx Hunt,LB,Injured Reserve,IR,Right Hand Fracture,2027-02-15,The Eagles placed Hunt (hand) on injured reserve Tuesday.
 2026-12-16T00:39:00+00:00,2026-12-16T00:20Z,2,Buffalo Bills,BUF,4688552,Keleki Latu,TE,Questionable,QUESTIONABLE,Thumb,2026-12-19,questionable
 2026-12-16T00:24:33+00:00,2026-12-16T00:24Z,21,Philadelphia Eagles,PHI,4715355,Darius Cooper,WR,Questionable,QUESTIONABLE,Knee,2026-12-19,questionable
@@ -16833,6 +16834,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-16T01:39:16+00:00,2026-12-16T01:19Z,24,Los Angeles Chargers,LAC,3123076,David Njoku,TE,Questionable,QUESTIONABLE,Shoulder,2026-12-17,Njoku (shoulder) was a limited participant in Tuesday's practice.
 2026-12-16T01:39:16+00:00,2026-12-16T01:20Z,24,Los Angeles Chargers,LAC,4430968,Kimani Vidal,RB,Doubtful,DOUBTFUL,Knee - MCL Sprain,2026-12-17,Vidal (knee) did not participate at the Chargers' practice Tuesday.
 2026-12-16T01:39:16+00:00,2026-12-16T01:22Z,24,Los Angeles Chargers,LAC,4241597,Daiyan Henley,LB,Questionable,QUESTIONABLE,Knee Soreness,2026-12-17,Henley (knee) did not practice Tuesday.
+2026-12-16T22:23:57+00:00,2026-12-16T01:22Z,24,Los Angeles Chargers,LAC,4241597,Daiyan Henley,LB,Out,INACTIVE,Knee Soreness,2026-12-27,Henley (knee) did not practice Tuesday.
 2026-12-16T01:39:16+00:00,2026-12-16T01:25Z,24,Los Angeles Chargers,LAC,3691739,Derwin James Jr.,S,Injured Reserve,IR-R,Hamstring,2026-12-17,James (hamstring) was a limited participant in Tuesday's practice.
 2026-12-16T01:54:00+00:00,2026-12-16T01:29Z,16,Minnesota Vikings,MIN,3917315,Kyler Murray,QB,Active,,,,Murray was active as Minnesota's backup quarterback but didn't play any snaps during the Vikings' 10-9 win over the Patriots on Thursday night.
 2026-12-16T01:39:16+00:00,2026-12-16T01:31Z,20,New York Jets,NYJ,4429636,Blake Freeland,OL,Injured Reserve,IR,Back,2027-01-17,"The Jets placed Freeland (back) on injured reserve Tuesday, Eric Allen of the team's official site reports."
@@ -16973,3 +16975,39 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-16T21:24:17+00:00,2026-12-16T21:11Z,10,Tennessee Titans,TEN,4573318,Dorian Mausi,LB,Active,,,,
 2026-12-16T21:24:17+00:00,2026-12-16T21:13Z,28,Washington Commanders,WSH,4697815,Rachaad White,RB,Questionable,QUESTIONABLE,Illness,2026-12-20,questionable
 2026-12-16T21:24:17+00:00,2026-12-16T21:15Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
+2026-12-16T22:23:57+00:00,2026-12-16T21:16Z,11,Indianapolis Colts,IND,4722908,Drew Ogletree,TE,Questionable,QUESTIONABLE,Knee,2026-12-20,Ogletree (knee) did not practice Wednesday.
+2026-12-16T22:23:57+00:00,2026-12-16T21:17Z,10,Tennessee Titans,TEN,3916148,Tony Pollard,RB,Questionable,QUESTIONABLE,Ankle,2026-12-20,Pollard (ankle) didn't practice Wednesday.
+2026-12-16T22:23:57+00:00,2026-12-16T21:19Z,14,Los Angeles Rams,LAR,3122132,Myles Garrett,DE,Questionable,QUESTIONABLE,Knee,2026-12-20,Garrett (knee) will be listed as a non-participant on Wednesday's injury report NFL.com's Taylor Bisciotti reports.
+2026-12-16T22:23:57+00:00,2026-12-16T21:20Z,5,Cleveland Browns,CLE,4427963,Isaiah McGuire,DE,Questionable,QUESTIONABLE,Finger,2026-12-20,questionable
+2026-12-16T22:23:57+00:00,2026-12-16T21:22Z,5,Cleveland Browns,CLE,4685702,Quinshon Judkins,RB,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,"Judkins (concussion) was listed as a non-participant on Wednesday's injury report, Chris Easterling of the Akron Beacon Journal reports."
+2026-12-16T22:23:57+00:00,2026-12-16T21:22Z,28,Washington Commanders,WSH,4697815,Rachaad White,RB,Questionable,QUESTIONABLE,Illness,2026-12-20,White (illness) did not practice  Wednesday.
+2026-12-16T22:23:57+00:00,2026-12-16T21:23Z,5,Cleveland Browns,CLE,5083076,Harold Fannin Jr.,TE,Questionable,QUESTIONABLE,Groin,2026-12-20,"Fannin (groin) was a limited participant in Wednesday's practice, Chris Easterling of the Akron Beacon Journalreports."
+2026-12-16T22:23:57+00:00,2026-12-16T21:26Z,14,Los Angeles Rams,LAR,16800,Davante Adams,WR,Injured Reserve,IR,Left Hamstring Surgery,2026-12-25,"Head coach Sean McVay said Wednesday that Adams (hamstring) won't practice this week, but he ""wouldn't rule out next week,"" Gary Klein of the Los Angeles Times "
+2026-12-16T22:23:57+00:00,2026-12-16T21:28Z,5,Cleveland Browns,CLE,4832800,Denzel Boston,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,"Boston (concussion/quadriceps) didn't practice Wednesday, Chris Easterling of the Akron Beacon Journal reports."
+2026-12-16T22:23:57+00:00,2026-12-16T21:28Z,6,Dallas Cowboys,DAL,4361579,Javonte Williams,RB,Active,,,,"Williams (ankle) is not on the injury report Wednesday, Tommy Yarrish of the Cowboys' official site reports."
+2026-12-16T22:23:57+00:00,2026-12-16T21:35Z,14,Los Angeles Rams,LAR,4430737,Kyren Williams,RB,Questionable,QUESTIONABLE,Toe,2026-12-20,"Williams (toe) practiced a limited capacity Wednesday, Tommy Yarrish of the Cowboys' official site reports."
+2026-12-16T22:23:57+00:00,2026-12-16T21:36Z,12,Kansas City Chiefs,KC,5278708,Melvin Smith Jr.,CB,Injured Reserve,IR,Undisclosed,2026-12-21,ir
+2026-12-16T22:23:57+00:00,2026-12-16T21:37Z,25,San Francisco 49ers,SF,16737,Mike Evans,WR,Questionable,QUESTIONABLE,Right Achilles Tendinitis,2026-12-17,"Evans (Achilles) is listed as questionable for Thursday's game against the Chargers, Matt Maiocco of NBC Sports Bay Area reports."
+2026-12-16T22:23:57+00:00,2026-12-16T21:39Z,12,Kansas City Chiefs,KC,15683,Justin Tucker,PK,Active,,,,"Tucker signed with Kansas City's active roster Wednesday, Mike Garafolo of NFL Network reports."
+2026-12-16T22:23:57+00:00,2026-12-16T21:39Z,17,New England Patriots,NE,4240391,Tommy DeVito,QB,Questionable,QUESTIONABLE,Ribs,2026-12-21,"DeVito (ribs) said Wednesday that he is ready to play Monday against the Chiefs, Doug Kyed of the Boston Herald reports. ""I'd go out there if one leg if I had t"
+2026-12-16T22:23:57+00:00,2026-12-16T21:40Z,24,Los Angeles Chargers,LAC,4373684,Scott Matlock,FB,Active,,,,
+2026-12-16T22:23:57+00:00,2026-12-16T21:40Z,24,Los Angeles Chargers,LAC,4686612,Tre' Harris,WR,Questionable,QUESTIONABLE,Back,2026-12-17,Harris (back) is listed as questionable for Thursday's game against San Francisco.
+2026-12-16T22:23:57+00:00,2026-12-16T21:40Z,25,San Francisco 49ers,SF,3126486,Deebo Samuel Sr.,WR,Questionable,QUESTIONABLE,Shoulder,2026-12-17,"Samuel (shoulder) is listed as questionable for Thursday's game at the Chargers, Matt Maiocco of NBC Sports Bay Area reports."
+2026-12-16T22:23:57+00:00,2026-12-16T21:41Z,24,Los Angeles Chargers,LAC,4430968,Kimani Vidal,RB,Out,OUT,Knee - MCL Sprain,2026-12-27,Vidal (knee)  is ruled out for Thursday's game against San Francisco.
+2026-12-16T22:23:57+00:00,2026-12-16T21:42Z,24,Los Angeles Chargers,LAC,3123076,David Njoku,TE,Active,,,,Njoku (shoulder)  is doesn't have an injury designation for Thursday's game against San Francisco.
+2026-12-16T22:23:57+00:00,2026-12-16T21:49Z,27,Tampa Bay Buccaneers,TB,4596448,Bucky Irving,RB,Questionable,QUESTIONABLE,Right Ankle,2026-12-20,"Irving (ankle/personal) was listed as a non-participant on Wednesday's injury report, Scott Smith of the Buccaneers' official site reports."
+2026-12-16T22:23:57+00:00,2026-12-16T21:51Z,11,Indianapolis Colts,IND,3843843,Arden Key,DE,Questionable,QUESTIONABLE,Ankle,2026-12-20,Key (ankle) did not practice Wednesday.
+2026-12-16T22:23:57+00:00,2026-12-16T21:58Z,23,Pittsburgh Steelers,PIT,3116689,Cole Holcomb,LB,Questionable,QUESTIONABLE,Knee,2026-12-20,questionable
+2026-12-16T22:23:57+00:00,2026-12-16T21:58Z,23,Pittsburgh Steelers,PIT,4429775,Zach Frazier,C,Doubtful,DOUBTFUL,Knee,2026-12-20,doubtful
+2026-12-16T22:23:57+00:00,2026-12-16T21:59Z,9,Green Bay Packers,GB,4047365,Josh Jacobs,RB,Questionable,QUESTIONABLE,Finger,2026-12-20,"Jacobs (finger/quadricep) practiced on a limited basis Wednesday, Rob Demovsky of ESPN.com reports."
+2026-12-16T22:23:57+00:00,2026-12-16T22:03Z,15,Miami Dolphins,MIA,4869645,Caleb Douglas,WR,Questionable,QUESTIONABLE,Quadriceps,2026-12-20,"Douglas (quadriceps) was listed as  a limited participant in Wednesday's practice, Rob Demovsky of ESPN.comreports."
+2026-12-16T22:23:57+00:00,2026-12-16T22:05Z,15,Miami Dolphins,MIA,4367209,Greg Dulcich,TE,Questionable,QUESTIONABLE,Ankle,2026-12-20,questionable
+2026-12-16T22:23:57+00:00,2026-12-16T22:06Z,8,Detroit Lions,DET,4912274,Sione Vaki,RB,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,Vaki (concussion) didn't take part in Wednesday's walkthrough.
+2026-12-16T22:23:57+00:00,2026-12-16T22:07Z,15,Miami Dolphins,MIA,4431586,Chop Robinson,LB,Questionable,QUESTIONABLE,Knee,2026-12-20,questionable
+2026-12-16T22:23:57+00:00,2026-12-16T22:07Z,15,Miami Dolphins,MIA,4431664,Dante Trader Jr.,S,Questionable,QUESTIONABLE,Groin,2026-12-20,questionable
+2026-12-16T22:23:57+00:00,2026-12-16T22:07Z,15,Miami Dolphins,MIA,3932335,Zayne Anderson,S,Questionable,QUESTIONABLE,Neck,2026-12-20,questionable
+2026-12-16T22:23:57+00:00,2026-12-16T22:08Z,15,Miami Dolphins,MIA,4271632,Austin Jackson,OT,Active,,,,
+2026-12-16T22:23:57+00:00,2026-12-16T22:08Z,15,Miami Dolphins,MIA,4046528,Josh Uche,LB,Questionable,QUESTIONABLE,Hand,2026-12-20,questionable
+2026-12-16T22:23:57+00:00,2026-12-16T22:12Z,33,Baltimore Ravens,BAL,4429615,Zay Flowers,WR,Questionable,QUESTIONABLE,Foot,2026-12-20,questionable
+2026-12-16T22:23:57+00:00,2026-12-16T22:14Z,33,Baltimore Ravens,BAL,4360939,Rashod Bateman,WR,Active,,,,Bateman (illness) was a full participant in Wednesday's practice.
+2026-12-16T22:23:57+00:00,2026-12-16T22:17Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
