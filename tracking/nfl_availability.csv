@@ -16844,6 +16844,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-16T02:09:10+00:00,2026-12-16T01:45Z,21,Philadelphia Eagles,PHI,4240585,A.J. Epenesa,DE,Active,,,,Epenesa was re-signed by the Eagles on Tuesday.
 2026-12-16T02:09:10+00:00,2026-12-16T01:48Z,24,Los Angeles Chargers,LAC,4242283,Rashawn Slater,OT,Injured Reserve,IR,Ankle Surgery,2026-12-27,"Head coach Jim Harbaugh said Tuesday that Slater (ankle) is progressing well in his recovery and that there's ""a really good chance"" that he returns in 2026, Al"
 2026-12-16T02:24:11+00:00,2026-12-16T01:54Z,34,Houston Texans,HOU,4432699,Blake Fisher,OT,Out,OUT,Hamstring Strain,2027-01-17,"The Texans placed Fisher (hamstring) on injured reserve Tuesday, Aaron Wilson of KPRC 2 Houston reports."
+2026-12-16T16:24:15+00:00,2026-12-16T01:54Z,34,Houston Texans,HOU,4432699,Blake Fisher,OT,Injured Reserve,IR,Hamstring Strain,2027-01-17,"The Texans placed Fisher (hamstring) on injured reserve Tuesday, Aaron Wilson of KPRC 2 Houston reports."
 2026-12-16T02:09:10+00:00,2026-12-16T01:55Z,26,Seattle Seahawks,SEA,16802,DeMarcus Lawrence,LB,Questionable,QUESTIONABLE,Shoulder,2026-12-19,questionable
 2026-12-16T02:09:10+00:00,2026-12-16T01:57Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
 2026-12-16T02:09:10+00:00,2026-12-16T01:57Z,26,Seattle Seahawks,SEA,4032473,Rashid Shaheed,WR,Questionable,QUESTIONABLE,Ankle,2026-12-19,questionable
@@ -16913,3 +16914,5 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-16T15:24:08+00:00,2026-12-16T14:58Z,27,Tampa Bay Buccaneers,TB,5097554,Kameron Johnson,WR,Active,,,,Johnson went without a target while playing two of the Buccaneers' 78 snaps on offense in Sunday's 33-32 win over the Ravens. He also returned three kickoffs fo
 2026-12-16T15:24:08+00:00,2026-12-16T15:01Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
 2026-12-16T15:24:08+00:00,2026-12-16T15:05Z,26,Seattle Seahawks,SEA,4432734,Jalen Milroe,QB,Active,,,,Milroe played the Seahawks' final 10 offensive snaps of Sunday's 38-10 win over the Giants and threw an incompletion on his lone pass attempt.
+2026-12-16T16:24:15+00:00,2026-12-16T16:11Z,14,Los Angeles Rams,LAR,4428550,Omar Speights,LB,Doubtful,DOUBTFUL,Knee - MCL Sprain,2026-12-20,doubtful
+2026-12-16T16:24:15+00:00,2026-12-16T16:11Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
