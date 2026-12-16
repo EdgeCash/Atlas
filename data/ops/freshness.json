@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-16T05:09:52.487593+00:00",
+      "detail": "market in 18s",
+      "mode": "NHL Tuesday night",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-16T05:09:52.352954+00:00",
+      "detail": "16 cards, 16 NFL cards, 53 NHL cards, 32 teams, 32 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-16T04:54:48.151243+00:00",
       "detail": "market in 15s",
       "mode": "NHL Tuesday night",
@@ -1280,24 +1293,11 @@
       "detail": "40 cards, 17 NFL cards, 53 NHL cards, 80 teams, 32 NFL teams",
       "name": "build",
       "ok": true
-    },
-    {
-      "at": "2026-12-14T04:24:30.793965+00:00",
-      "detail": "market in 11s",
-      "mode": "NBA Sunday night",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-12-14T04:24:30.650290+00:00",
-      "detail": "40 cards, 17 NFL cards, 53 NHL cards, 80 teams, 32 NFL teams",
-      "name": "build",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-16T04:54:47.944361+00:00",
+      "at": "2026-12-16T05:09:52.352954+00:00",
       "detail": "16 cards, 16 NFL cards, 53 NHL cards, 32 teams, 32 NFL teams",
       "name": "build",
       "ok": true
@@ -1309,8 +1309,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-16T04:54:48.151243+00:00",
-      "detail": "market in 15s",
+      "at": "2026-12-16T05:09:52.487593+00:00",
+      "detail": "market in 18s",
       "mode": "NHL Tuesday night",
       "name": "poll",
       "ok": true
@@ -1324,7 +1324,7 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-16T04:54:47.944361+00:00",
+      "at": "2026-12-16T05:09:52.352954+00:00",
       "detail": "16 cards, 16 NFL cards, 53 NHL cards, 32 teams, 32 NFL teams",
       "name": "build",
       "ok": true
@@ -1336,8 +1336,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-16T04:54:48.151243+00:00",
-      "detail": "market in 15s",
+      "at": "2026-12-16T05:09:52.487593+00:00",
+      "detail": "market in 18s",
       "mode": "NHL Tuesday night",
       "name": "poll",
       "ok": true
