@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-16T11:24:42.500194+00:00",
+      "detail": "market in 14s",
+      "mode": "ordinary",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-16T11:24:42.335256+00:00",
+      "detail": "16 cards, 16 NFL cards, 53 NHL cards, 32 teams, 32 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-16T10:25:02.956738+00:00",
       "detail": "market in 24s",
       "mode": "ordinary",
@@ -1279,23 +1292,11 @@
       "detail": "12 files",
       "name": "social",
       "ok": true
-    },
-    {
-      "at": "2026-12-14T09:14:06.051301+00:00",
-      "detail": "captured during the heavy refresh",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-12-14T09:14:06.049389+00:00",
-      "detail": "warehouse in 21s; nfl-ingest in 2s; nfl-warehouse in 15s; nhl-ingest in 11s; nhl-warehouse in 11s; nba-ingest in 1s; nba-warehouse in 2s; model in 121s; market in 17s; availability in 1s; polymarket in 110s; other-models in 2s; site in 9s",
-      "name": "heavy",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-16T10:25:02.788409+00:00",
+      "at": "2026-12-16T11:24:42.335256+00:00",
       "detail": "16 cards, 16 NFL cards, 53 NHL cards, 32 teams, 32 NFL teams",
       "name": "build",
       "ok": true
@@ -1307,8 +1308,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-16T10:25:02.956738+00:00",
-      "detail": "market in 24s",
+      "at": "2026-12-16T11:24:42.500194+00:00",
+      "detail": "market in 14s",
       "mode": "ordinary",
       "name": "poll",
       "ok": true
@@ -1322,7 +1323,7 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-16T10:25:02.788409+00:00",
+      "at": "2026-12-16T11:24:42.335256+00:00",
       "detail": "16 cards, 16 NFL cards, 53 NHL cards, 32 teams, 32 NFL teams",
       "name": "build",
       "ok": true
@@ -1334,8 +1335,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-16T10:25:02.956738+00:00",
-      "detail": "market in 24s",
+      "at": "2026-12-16T11:24:42.500194+00:00",
+      "detail": "market in 14s",
       "mode": "ordinary",
       "name": "poll",
       "ok": true
