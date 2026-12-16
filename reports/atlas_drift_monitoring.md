@@ -1,6 +1,6 @@
 # Atlas Drift Monitoring
 
-*Generated 2026-12-16 16:24 UTC by `python -m atlas.live check`. Every alarm compares
+*Generated 2026-12-16 17:24 UTC by `python -m atlas.live check`. Every alarm compares
 the most recent week of the record against its own history.*
 
 ---
@@ -14,7 +14,7 @@ worse problem than the drift it was watching for.
 | Alarm | Severity | Observed | Threshold | Detail |
 |---|---|---|---|---|
 | signal volume | alarm | -0.9000 | 0.5 | week 15: 2 signals against 20 the week before (-90%) |
-| silence | ok | 3.3127 | 7 | last signal 3.3 days ago (2026-12-13) |
+| silence | ok | 3.3544 | 7 | last signal 3.4 days ago (2026-12-13) |
 | single book | alarm | 1.0000 | 1 | 100% of signals from book 'DraftKings' (1 distinct) |
 | single market | ok | 0.5000 | 1 | 50% of signals from market 'margin' (2 distinct) |
 | model output (margin) | ok | n/a | 3 | 1 recent / 871 prior rows; too few to compare |
@@ -22,7 +22,7 @@ worse problem than the drift it was watching for.
 | disagreement shape (margin) | ok | n/a | 0.01 | 1 recent / 871 prior rows; too few to compare |
 | disagreement shape (total) | ok | n/a | 0.01 | 1 recent / 871 prior rows; too few to compare |
 | primary rate | ok | n/a | 0.5 | 2 recent / 1742 prior rows; too few to compare |
-| college state | watch | -54.0000 | 1 | the latest refresh (Wed 09:11 UTC) has assimilated no game since the refresh before Saturday (Sat 09:10 UTC): the season file is not refreshing |
+| college state | alarm | -54.0000 | 1 | the latest refresh (Wed 09:11 UTC) has assimilated no game since the refresh before Saturday (Sat 09:10 UTC): the season file is not refreshing |
 
 ---
 
@@ -62,15 +62,15 @@ newest week never finds.
 
 | Period | Scope | Rows | Matched | Mismatched | Missing | Clean | Detail |
 |---|---|---|---|---|---|---|---|
+| 2026-w04 | signals | 116 | 116 | 0 | 0 | yes | exact match |
+| 2026-w04 | grades | 116 | 116 | 0 | 0 | yes | exact match |
+| 2026-w04 | statistics | 12 | 12 | 0 | 0 | yes | recomputed from the replayed grades |
 | 2026-w09 | signals | 112 | 112 | 0 | 0 | yes | exact match |
 | 2026-w09 | grades | 112 | 112 | 0 | 0 | yes | exact match |
 | 2026-w09 | statistics | 12 | 12 | 0 | 0 | yes | recomputed from the replayed grades |
-| 2026-w12 | signals | 132 | 132 | 0 | 0 | yes | exact match |
-| 2026-w12 | grades | 132 | 132 | 0 | 0 | yes | exact match |
-| 2026-w12 | statistics | 8 | 8 | 0 | 0 | yes | recomputed from the replayed grades |
-| 2026-w14 | signals | 20 | 4 | 16 | 0 | no | entry_line: 7; disagreement: 7; direction: 2 |
-| 2026-w14 | grades | 20 | 20 | 0 | 0 | yes | exact match |
-| 2026-w14 | statistics | 8 | 8 | 0 | 0 | yes | recomputed from the replayed grades |
+| 2026-w11 | signals | 134 | 133 | 0 | 1 | no | exact match |
+| 2026-w11 | grades | 134 | 134 | 0 | 0 | yes | exact match |
+| 2026-w11 | statistics | 16 | 16 | 0 | 0 | yes | recomputed from the replayed grades |
 
 A **signals** mismatch means the record is not reproducible. A **grades**
 mismatch means the grading logic changed under a published number. A
