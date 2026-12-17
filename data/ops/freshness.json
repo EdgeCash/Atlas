@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-17T10:25:12.427481+00:00",
+      "detail": "market in 19s",
+      "mode": "ordinary",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-17T10:25:12.283207+00:00",
+      "detail": "17 cards, 17 NFL cards, 49 NHL cards, 34 teams, 32 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-17T09:13:54.859588+00:00",
       "detail": "17 cards, 17 NFL cards, 49 NHL cards, 34 teams, 32 NFL teams",
       "name": "build",
@@ -1277,24 +1290,11 @@
       "detail": "14 cards, 16 NFL cards, 53 NHL cards, 28 teams, 32 NFL teams",
       "name": "build",
       "ok": true
-    },
-    {
-      "at": "2026-12-15T06:54:45.055083+00:00",
-      "detail": "market in 16s",
-      "mode": "ordinary",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-12-15T06:54:44.903398+00:00",
-      "detail": "14 cards, 16 NFL cards, 53 NHL cards, 28 teams, 32 NFL teams",
-      "name": "build",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-17T09:13:54.859588+00:00",
+      "at": "2026-12-17T10:25:12.283207+00:00",
       "detail": "17 cards, 17 NFL cards, 49 NHL cards, 34 teams, 32 NFL teams",
       "name": "build",
       "ok": true
@@ -1306,8 +1306,9 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-17T09:13:49.769883+00:00",
-      "detail": "captured during the heavy refresh",
+      "at": "2026-12-17T10:25:12.427481+00:00",
+      "detail": "market in 19s",
+      "mode": "ordinary",
       "name": "poll",
       "ok": true
     },
@@ -1320,7 +1321,7 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-17T09:13:54.859588+00:00",
+      "at": "2026-12-17T10:25:12.283207+00:00",
       "detail": "17 cards, 17 NFL cards, 49 NHL cards, 34 teams, 32 NFL teams",
       "name": "build",
       "ok": true
@@ -1332,8 +1333,9 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-17T09:13:49.769883+00:00",
-      "detail": "captured during the heavy refresh",
+      "at": "2026-12-17T10:25:12.427481+00:00",
+      "detail": "market in 19s",
+      "mode": "ordinary",
       "name": "poll",
       "ok": true
     },
