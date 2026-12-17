@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-17T00:10:17.515437+00:00",
+      "detail": "market in 19s",
+      "mode": "NHL Wednesday night",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-17T00:10:17.327474+00:00",
+      "detail": "17 cards, 17 NFL cards, 53 NHL cards, 34 teams, 32 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-16T23:55:23.959464+00:00",
       "detail": "market in 20s",
       "mode": "NHL Wednesday night",
@@ -1280,25 +1293,12 @@
       "detail": "11 cards, 17 NFL cards, 57 NHL cards, 22 teams, 32 NFL teams",
       "name": "build",
       "ok": true
-    },
-    {
-      "at": "2026-12-14T22:39:54.733489+00:00",
-      "detail": "market in 23s",
-      "mode": "Monday night",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-12-14T22:39:54.580985+00:00",
-      "detail": "11 cards, 17 NFL cards, 57 NHL cards, 22 teams, 32 NFL teams",
-      "name": "build",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-16T23:55:23.823942+00:00",
-      "detail": "16 cards, 16 NFL cards, 53 NHL cards, 32 teams, 32 NFL teams",
+      "at": "2026-12-17T00:10:17.327474+00:00",
+      "detail": "17 cards, 17 NFL cards, 53 NHL cards, 34 teams, 32 NFL teams",
       "name": "build",
       "ok": true
     },
@@ -1309,8 +1309,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-16T23:55:23.959464+00:00",
-      "detail": "market in 20s",
+      "at": "2026-12-17T00:10:17.515437+00:00",
+      "detail": "market in 19s",
       "mode": "NHL Wednesday night",
       "name": "poll",
       "ok": true
@@ -1324,8 +1324,8 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-16T23:55:23.823942+00:00",
-      "detail": "16 cards, 16 NFL cards, 53 NHL cards, 32 teams, 32 NFL teams",
+      "at": "2026-12-17T00:10:17.327474+00:00",
+      "detail": "17 cards, 17 NFL cards, 53 NHL cards, 34 teams, 32 NFL teams",
       "name": "build",
       "ok": true
     },
@@ -1336,8 +1336,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-16T23:55:23.959464+00:00",
-      "detail": "market in 20s",
+      "at": "2026-12-17T00:10:17.515437+00:00",
+      "detail": "market in 19s",
       "mode": "NHL Wednesday night",
       "name": "poll",
       "ok": true
