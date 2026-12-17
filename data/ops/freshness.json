@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-17T12:25:16.338554+00:00",
+      "detail": "market in 26s",
+      "mode": "ordinary",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-17T12:25:16.134452+00:00",
+      "detail": "17 cards, 17 NFL cards, 49 NHL cards, 34 teams, 32 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-17T11:25:43.796869+00:00",
       "detail": "market in 16s",
       "mode": "ordinary",
@@ -1277,24 +1290,11 @@
       "detail": "12 files",
       "name": "social",
       "ok": true
-    },
-    {
-      "at": "2026-12-15T08:55:37.562845+00:00",
-      "detail": "market in 24s",
-      "mode": "ordinary",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-12-15T08:55:37.420830+00:00",
-      "detail": "14 cards, 16 NFL cards, 53 NHL cards, 28 teams, 32 NFL teams",
-      "name": "build",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-17T11:25:43.657345+00:00",
+      "at": "2026-12-17T12:25:16.134452+00:00",
       "detail": "17 cards, 17 NFL cards, 49 NHL cards, 34 teams, 32 NFL teams",
       "name": "build",
       "ok": true
@@ -1306,8 +1306,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-17T11:25:43.796869+00:00",
-      "detail": "market in 16s",
+      "at": "2026-12-17T12:25:16.338554+00:00",
+      "detail": "market in 26s",
       "mode": "ordinary",
       "name": "poll",
       "ok": true
@@ -1321,7 +1321,7 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-17T11:25:43.657345+00:00",
+      "at": "2026-12-17T12:25:16.134452+00:00",
       "detail": "17 cards, 17 NFL cards, 49 NHL cards, 34 teams, 32 NFL teams",
       "name": "build",
       "ok": true
@@ -1333,8 +1333,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-17T11:25:43.796869+00:00",
-      "detail": "market in 16s",
+      "at": "2026-12-17T12:25:16.338554+00:00",
+      "detail": "market in 26s",
       "mode": "ordinary",
       "name": "poll",
       "ok": true
