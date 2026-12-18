@@ -17555,6 +17555,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-18T21:39:06+00:00,2026-12-18T20:23Z,33,Baltimore Ravens,BAL,4696882,Devontez Walker,WR,Out,OUT,Knee,2026-12-27,out
 2026-12-18T21:39:06+00:00,2026-12-18T20:30Z,33,Baltimore Ravens,BAL,4429615,Zay Flowers,WR,Active,,,,Flowers (foot) doesn't have an injury designation for Sunday's game against the Steelers.
 2026-12-18T21:39:06+00:00,2026-12-18T20:30Z,13,Las Vegas Raiders,LV,4432665,Brock Bowers,TE,Questionable,QUESTIONABLE,Ankle,2026-12-20,Coach Klint Kubiak noted Friday that Bowers (ankle) is in line to play more snaps Sunday against the Broncos than he did in his return to action versus the Char
+2026-12-18T22:24:25+00:00,2026-12-18T20:30Z,13,Las Vegas Raiders,LV,4432665,Brock Bowers,TE,Active,,,,Coach Klint Kubiak noted Friday that Bowers (ankle) is in line to play more snaps Sunday against the Broncos than he did in his return to action versus the Char
 2026-12-18T21:39:06+00:00,2026-12-18T20:33Z,33,Baltimore Ravens,BAL,4035245,Nnamdi Madubuike,DT,Active,,,,
 2026-12-18T21:39:06+00:00,2026-12-18T20:34Z,33,Baltimore Ravens,BAL,3701582,Chuma Edoga,OT,Active,,,,
 2026-12-18T21:39:06+00:00,2026-12-18T20:37Z,11,Indianapolis Colts,IND,4682909,Justin Walley,CB,Questionable,QUESTIONABLE,Hip,2026-12-20,questionable
@@ -17622,3 +17623,14 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-18T22:09:15+00:00,2026-12-18T22:02Z,9,Green Bay Packers,GB,4427356,Kamal Hadden,CB,Questionable,QUESTIONABLE,Hamstring,2026-12-20,questionable
 2026-12-18T22:09:15+00:00,2026-12-18T22:03Z,9,Green Bay Packers,GB,4686906,Lukas Van Ness,DE,Active,,,,
 2026-12-18T22:09:15+00:00,2026-12-18T22:03Z,9,Green Bay Packers,GB,4361423,Micah Parsons,DE,Active,,,,
+2026-12-18T22:24:25+00:00,2026-12-18T22:08Z,22,Arizona Cardinals,ARI,4429071,Cody Simon,LB,Active,,,,
+2026-12-18T22:24:25+00:00,2026-12-18T22:08Z,22,Arizona Cardinals,ARI,4361272,Eku Leota,LB,Active,,,,
+2026-12-18T22:24:25+00:00,2026-12-18T22:08Z,22,Arizona Cardinals,ARI,4367199,Jon Gaines II,G,Active,,,,
+2026-12-18T22:24:25+00:00,2026-12-18T22:08Z,22,Arizona Cardinals,ARI,4698113,Max Melton,CB,Active,,,,
+2026-12-18T22:24:25+00:00,2026-12-18T22:08Z,22,Arizona Cardinals,ARI,4374045,Teagan Quitoriano,TE,Questionable,QUESTIONABLE,Hamstring,2026-12-20,questionable
+2026-12-18T22:24:25+00:00,2026-12-18T22:08Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
+2026-12-18T22:24:25+00:00,2026-12-18T22:14Z,13,Las Vegas Raiders,LV,4382466,Jalen Nailor,WR,Active,,,,
+2026-12-18T22:24:25+00:00,2026-12-18T22:15Z,29,Carolina Panthers,CAR,4034948,Feleipe Franks,TE,Out,OUT,Wrist,2026-12-27,Franks (wrist) has been ruled out for Sunday's game against the Bengals.
+2026-12-18T22:24:25+00:00,2026-12-18T22:17Z,13,Las Vegas Raiders,LV,4241961,Connor Heyward,FB,Active,,,,
+2026-12-18T22:24:25+00:00,2026-12-18T22:17Z,13,Las Vegas Raiders,LV,4362999,Spencer Burford,G,Active,,,,
+2026-12-18T22:24:25+00:00,2026-12-18T22:18Z,13,Las Vegas Raiders,LV,4430896,JJ Pegues,DT,Questionable,QUESTIONABLE,Elbow,2026-12-20,questionable
