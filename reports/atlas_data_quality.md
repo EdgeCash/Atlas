@@ -1,6 +1,6 @@
 # Atlas Data Quality
 
-*Generated 2026-12-18 15:24 UTC by `python -m atlas.live check`. Regenerated on every
+*Generated 2026-12-18 16:24 UTC by `python -m atlas.live check`. Regenerated on every
 tracker run against the live record in `tracking/`.*
 
 ---
@@ -12,7 +12,7 @@ tracker run against the live record in `tracking/`.*
 | | |
 |---|---|
 | Signals checked | 1,744 |
-| Grades checked | 1,112 |
+| Grades checked | 1,114 |
 | Checks run | 19 |
 | Blocking exceptions | 620 |
 | Warnings | 0 |
@@ -39,12 +39,12 @@ complaints. Every check is listed here on every run.
 | signal is an opinion | blocking | signals | 1,744 | 0 | yes |
 | signal id is unique | blocking | signals | 1,744 | 620 | no |
 | model version recorded | warning | signals | 1,744 | 0 | yes |
-| grade references a signal | blocking | grades | 1,112 | 0 | yes |
-| clv is consistent | blocking | grades | 1,112 | 0 | yes |
-| result matches clv | blocking | grades | 1,112 | 0 | yes |
-| one grade per signal | blocking | grades | 1,112 | 0 | yes |
-| probabilities in range | blocking | grades | 1,112 | 0 | yes |
-| clv_prob is consistent | blocking | grades | 1,112 | 0 | yes |
+| grade references a signal | blocking | grades | 1,114 | 0 | yes |
+| clv is consistent | blocking | grades | 1,114 | 0 | yes |
+| result matches clv | blocking | grades | 1,114 | 0 | yes |
+| one grade per signal | blocking | grades | 1,114 | 0 | yes |
+| probabilities in range | blocking | grades | 1,114 | 0 | yes |
+| clv_prob is consistent | blocking | grades | 1,114 | 0 | yes |
 
 ### What each severity means
 
