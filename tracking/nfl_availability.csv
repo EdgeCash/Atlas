@@ -17545,4 +17545,58 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-18T20:24:24+00:00,2026-12-18T20:08Z,23,Pittsburgh Steelers,PIT,4429775,Zach Frazier,C,Active,,,,
 2026-12-18T20:24:24+00:00,2026-12-18T20:09Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
 2026-12-18T20:24:24+00:00,2026-12-18T20:09Z,23,Pittsburgh Steelers,PIT,3932886,Sean Murphy-Bunting,CB,Out,OUT,Quadriceps,2026-12-27,out
+2026-12-18T21:39:06+00:00,2026-12-18T20:13Z,10,Tennessee Titans,TEN,4917635,Joshua Williams,CB,Active,,,,
 2026-12-18T20:24:24+00:00,2026-12-18T20:14Z,19,New York Giants,NYG,3115303,Jermaine Eluemunor,OT,Questionable,QUESTIONABLE,Chest,2026-12-20,questionable
+2026-12-18T21:39:06+00:00,2026-12-18T20:14Z,10,Tennessee Titans,TEN,4240920,Dan Moore Jr.,OT,Active,,,,
+2026-12-18T21:39:06+00:00,2026-12-18T20:14Z,10,Tennessee Titans,TEN,4367828,Truman Jones,DE,Out,OUT,Hamstring,2026-12-27,out
+2026-12-18T21:39:06+00:00,2026-12-18T20:18Z,25,San Francisco 49ers,SF,4710714,De'Zhaun Stribling,WR,Injured Reserve,IR,Left Ankle Surgery,2026-12-27,"Stribling (ankle) could have his practice window opened next week, as David Lombardi of SFStandard.com reports."
+2026-12-18T21:39:06+00:00,2026-12-18T20:21Z,25,San Francisco 49ers,SF,16737,Mike Evans,WR,Questionable,QUESTIONABLE,Left Achilles,2026-12-27,"Head coach Kyle Shanahan said Friday that the left Achilles injury suffered by Evans during Thursday's win at the Chargers ""doesn't seem as bad"" as his previous"
+2026-12-18T21:39:06+00:00,2026-12-18T20:22Z,23,Pittsburgh Steelers,PIT,17372,Chris Boswell,PK,Questionable,QUESTIONABLE,Back,2026-12-20,"Boswell (back) is questionable for Sunday's game against the Ravens, Brooke Pryor of ESPN.com reports."
+2026-12-18T21:39:06+00:00,2026-12-18T20:23Z,33,Baltimore Ravens,BAL,4696882,Devontez Walker,WR,Out,OUT,Knee,2026-12-27,out
+2026-12-18T21:39:06+00:00,2026-12-18T20:30Z,33,Baltimore Ravens,BAL,4429615,Zay Flowers,WR,Active,,,,Flowers (foot) doesn't have an injury designation for Sunday's game against the Steelers.
+2026-12-18T21:39:06+00:00,2026-12-18T20:30Z,13,Las Vegas Raiders,LV,4432665,Brock Bowers,TE,Questionable,QUESTIONABLE,Ankle,2026-12-20,Coach Klint Kubiak noted Friday that Bowers (ankle) is in line to play more snaps Sunday against the Broncos than he did in his return to action versus the Char
+2026-12-18T21:39:06+00:00,2026-12-18T20:33Z,33,Baltimore Ravens,BAL,4035245,Nnamdi Madubuike,DT,Active,,,,
+2026-12-18T21:39:06+00:00,2026-12-18T20:34Z,33,Baltimore Ravens,BAL,3701582,Chuma Edoga,OT,Active,,,,
+2026-12-18T21:39:06+00:00,2026-12-18T20:37Z,11,Indianapolis Colts,IND,4682909,Justin Walley,CB,Questionable,QUESTIONABLE,Hip,2026-12-20,questionable
+2026-12-18T21:39:06+00:00,2026-12-18T20:38Z,13,Las Vegas Raiders,LV,4603186,Jack Bech,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,"Bech (concussion/neck) is listed as questionable for Sunday's game against the Broncos, Levi Edwards of the Raiders' official site reports."
+2026-12-18T21:39:06+00:00,2026-12-18T20:39Z,11,Indianapolis Colts,IND,4686468,Seth McGowan,RB,Active,,,,McGowan (hamstring) doesn't have an injury designation for Sunday's game against the Titans.
+2026-12-18T21:39:06+00:00,2026-12-18T20:40Z,20,New York Jets,NYJ,3117255,Harrison Phillips,DT,Active,,,,
+2026-12-18T21:39:06+00:00,2026-12-18T20:49Z,30,Jacksonville Jaguars,JAX,4576129,Jalen McLeod,LB,Out,OUT,Concussion Concussion,2026-12-27,out
+2026-12-18T21:39:06+00:00,2026-12-18T20:50Z,30,Jacksonville Jaguars,JAX,4429168,Antonio Johnson,S,Active,,,,
+2026-12-18T21:39:06+00:00,2026-12-18T20:50Z,30,Jacksonville Jaguars,JAX,4334300,Dennis Gardeck,LB,Active,,,,
+2026-12-18T21:39:06+00:00,2026-12-18T20:50Z,30,Jacksonville Jaguars,JAX,4360502,Kaevon Merriweather,S,Questionable,QUESTIONABLE,Foot,2026-12-20,questionable
+2026-12-18T21:39:06+00:00,2026-12-18T20:51Z,8,Detroit Lions,DET,4429795,Jahmyr Gibbs,RB,Active,,,,"Gibbs (ankle) doesn't have a designation for Sunday's game at Minnesota, Eric Woodyard of ESPN.com reports."
+2026-12-18T21:39:06+00:00,2026-12-18T20:52Z,8,Detroit Lions,DET,4361529,Isiah Pacheco,RB,Out,OUT,Ankle,2026-12-28,"Pacheco (ankle) and Sione Vaki (concussion) have been ruled out for Sunday's game at Minnesota, while starter Jahmyr Gibbs (ankle) has been cleared to play, Eri"
+2026-12-18T21:39:06+00:00,2026-12-18T20:53Z,34,Houston Texans,HOU,4695705,Marlin Klein,TE,Out,OUT,Concussion Concussion,2026-12-24,out
+2026-12-18T21:39:06+00:00,2026-12-18T20:54Z,8,Detroit Lions,DET,4912274,Sione Vaki,RB,Out,OUT,Concussion Concussion,2026-12-28,"Vaki (concussion) and Isiah Pacheco (concussion) have been ruled out for Sunday's game at Minnesota, while starter Jahmyr Gibbs (ankle) has been cleared to play"
+2026-12-18T21:39:06+00:00,2026-12-18T20:55Z,8,Detroit Lions,DET,4361861,Tyler Lacy,DT,Out,OUT,Shoulder,2026-12-28,out
+2026-12-18T21:39:06+00:00,2026-12-18T20:56Z,8,Detroit Lions,DET,4429187,Seth McLaughlin,C,Active,,,,
+2026-12-18T21:39:06+00:00,2026-12-18T21:01Z,30,Jacksonville Jaguars,JAX,4882093,Bhayshul Tuten,RB,Active,,,,Tuten (ankle/foot) doesn't carry an injury designation ahead of Sunday's game against the Texans.
+2026-12-18T21:39:06+00:00,2026-12-18T21:02Z,34,Houston Texans,HOU,4366031,Tank Dell,WR,Active,,,,Dell (shoulder) doesn't have an injury designation for Sunday's game against the Jaguars.
+2026-12-18T21:39:06+00:00,2026-12-18T21:02Z,30,Jacksonville Jaguars,JAX,3916433,Jakobi Meyers,WR,Active,,,,"With Trevor Lawrence (concussion) ruled out this week, Meyers and Parker Washington will catch passes from backup quarterback Quinn Ewers against the Texans."
+2026-12-18T21:39:06+00:00,2026-12-18T21:05Z,34,Houston Texans,HOU,4686422,Xavier Hutchinson,WR,Active,,,,Hutchinson (hip) doesn't have an injury designation for Sunday's game against the Jaguars.
+2026-12-18T21:39:06+00:00,2026-12-18T21:06Z,28,Washington Commanders,WSH,5081432,Antonio Williams,WR,Questionable,QUESTIONABLE,Right Knee - Meniscus Surgery,2026-12-20,Williams (knee) is listed as questionable for Sunday's game against the Falcons.
+2026-12-18T21:39:06+00:00,2026-12-18T21:07Z,34,Houston Texans,HOU,4242227,Ed Ingram,G,Out,OUT,Ankle,2026-12-24,out
+2026-12-18T21:39:06+00:00,2026-12-18T21:08Z,19,New York Giants,NYG,4870914,Francis Mauigoa,OT,Out,OUT,Shoulder,2026-12-28,out
+2026-12-18T21:39:06+00:00,2026-12-18T21:09Z,8,Detroit Lions,DET,4383429,Jacob Saylors,RB,Active,,,,"With Sione Vaki (concussion) and Isiah Pacheco (ankle) ruled out for Sunday night's game against the Vikings, Saylors is projected to handle RB2 duties behind J"
+2026-12-18T21:39:06+00:00,2026-12-18T21:10Z,34,Houston Texans,HOU,4046716,Naquan Jones,DT,Active,,,,
+2026-12-18T21:39:06+00:00,2026-12-18T21:13Z,19,New York Giants,NYG,4040655,Darnell Mooney,WR,Out,OUT,Knee,2026-12-28,Mooney (knee) has been ruled out  for Sunday's game against the Browns.
+2026-12-18T21:39:06+00:00,2026-12-18T21:14Z,30,Jacksonville Jaguars,JAX,4432620,Parker Washington,WR,Active,,,,Washington (shoulder) was a full participant on Friday's injury report and doesn't have an injury designation for Sunday's game against the Texans.
+2026-12-18T21:39:06+00:00,2026-12-18T21:16Z,15,Miami Dolphins,MIA,4242512,Malik Willis,QB,Injured Reserve,IR-R,Groin,2026-12-20,"Willis (groin) is listed as questionable for Sunday's game against the Packers, Barry Jackson of the Miami Herald reports."
+2026-12-18T21:39:06+00:00,2026-12-18T21:17Z,15,Miami Dolphins,MIA,4431664,Dante Trader Jr.,S,Doubtful,DOUBTFUL,Groin,2026-12-20,doubtful
+2026-12-18T21:39:06+00:00,2026-12-18T21:17Z,15,Miami Dolphins,MIA,4711533,Ollie Gordon II,RB,Questionable,QUESTIONABLE,Left Ankle Soreness,2026-12-20,"Gordon (ankle) is listed as questionable for Sunday's game against the Packers, Barry Jackson of the Miami Herald reports."
+2026-12-18T21:39:06+00:00,2026-12-18T21:19Z,9,Green Bay Packers,GB,4047365,Josh Jacobs,RB,Active,,,,"Jacobs (finger/quadriceps/illness) doesn't have a designation for Sunday's game versus the Dolphins, Wes Hodkiewicz of the Packers' official site reports."
+2026-12-18T21:39:06+00:00,2026-12-18T21:19Z,15,Miami Dolphins,MIA,4880236,Will Kacmarek,TE,Active,,,,
+2026-12-18T21:39:06+00:00,2026-12-18T21:19Z,15,Miami Dolphins,MIA,3932335,Zayne Anderson,S,Questionable,QUESTIONABLE,Neck,2026-12-20,questionable
+2026-12-18T21:39:06+00:00,2026-12-18T21:22Z,15,Miami Dolphins,MIA,4367209,Greg Dulcich,TE,Active,,,,"Dulcich (ankle) doesn't have an injury designation for Sunday's game at Green Bay, David Furones of the South Florida Sun Sentinel reports."
+2026-12-18T21:39:06+00:00,2026-12-18T21:27Z,5,Cleveland Browns,CLE,5083076,Harold Fannin Jr.,TE,Active,,,,
+2026-12-18T21:39:06+00:00,2026-12-18T21:27Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
+2026-12-18T21:39:06+00:00,2026-12-18T21:28Z,5,Cleveland Browns,CLE,3115485,Elgton Jenkins,C,Active,,,,
+2026-12-18T21:39:06+00:00,2026-12-18T21:28Z,5,Cleveland Browns,CLE,3040471,Maliek Collins,DT,Active,,,,
+2026-12-18T21:39:06+00:00,2026-12-18T21:28Z,5,Cleveland Browns,CLE,3131498,Tytus Howard,OT,Active,,,,
+2026-12-18T21:39:06+00:00,2026-12-18T21:28Z,19,New York Giants,NYG,3115303,Jermaine Eluemunor,OT,Questionable,QUESTIONABLE,Chest,2026-12-20,questionable
+2026-12-18T21:39:06+00:00,2026-12-18T21:30Z,22,Arizona Cardinals,ARI,4870808,Jeremiyah Love,RB,Injured Reserve,IR-R,Right Ankle Sprain,2026-12-20,"Love (ankle) is listed as questionable for Sunday's game against the Jets, according to Darren Urban of the Cardinals&#39; official site."
+2026-12-18T21:39:06+00:00,2026-12-18T21:32Z,17,New England Patriots,NE,4432710,TreVeyon Henderson,RB,Injured Reserve,IR-R,Illness,2026-12-21,Henderson (illness) was listed as a limited participant on Friday's injury report.
+2026-12-18T21:39:06+00:00,2026-12-18T21:33Z,6,Dallas Cowboys,DAL,4242355,Jake Ferguson,TE,Questionable,QUESTIONABLE,Left Knee - MCL Sprain,2026-12-20,"Ferguson (knee/ankle) is listed as questionable for Sunday's game at the Rams, Patrik Walker of the Cowboys' official site reports."
+2026-12-18T21:39:06+00:00,2026-12-18T21:33Z,17,New England Patriots,NE,4569173,Rhamondre Stevenson,RB,Questionable,QUESTIONABLE,Knee,2026-12-21,"Stevenson (knee) remained a limited participant on Friday's injury report, according to Matt McMullen of the Chiefs' official site."
+2026-12-18T21:39:06+00:00,2026-12-18T21:35Z,17,New England Patriots,NE,4240391,Tommy DeVito,QB,Questionable,QUESTIONABLE,Chest,2026-12-21,"DeVito (chest) remained a limited participant on Friday's injury report, according to Matt McMullen of the Chiefs' official site."
