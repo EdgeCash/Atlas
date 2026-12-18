@@ -17357,6 +17357,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-17T23:09:19+00:00,2026-12-17T22:54Z,34,Houston Texans,HOU,4426350,Henry To'oTo'o,LB,Questionable,QUESTIONABLE,Hand,2026-12-20,To'oTo'o (hand) was limited in practice Thursday.
 2026-12-17T23:09:19+00:00,2026-12-17T22:57Z,22,Arizona Cardinals,ARI,4427728,Bam Knight,RB,Questionable,QUESTIONABLE,Back,2026-12-20,"Knight (back) practiced in a limited capacity Thursday, Darren Urban of the Cardinals' official site reports."
 2026-12-17T23:24:06+00:00,2026-12-17T22:58Z,27,Tampa Bay Buccaneers,TB,4428522,Tykee Smith,S,Questionable,QUESTIONABLE,Ankle,2026-12-20,Smith (ankle) logged limited participation in practice Thursday.
+2026-12-18T20:24:24+00:00,2026-12-17T22:58Z,27,Tampa Bay Buccaneers,TB,4428522,Tykee Smith,S,Active,,,,Smith (ankle) logged limited participation in practice Thursday.
 2026-12-17T23:09:19+00:00,2026-12-17T23:00Z,22,Arizona Cardinals,ARI,5099542,Wydett Williams Jr.,S,Questionable,QUESTIONABLE,Knee,2026-12-20,questionable
 2026-12-17T23:09:19+00:00,2026-12-17T23:02Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
 2026-12-17T23:24:06+00:00,2026-12-17T23:02Z,19,New York Giants,NYG,3115303,Jermaine Eluemunor,OT,Questionable,QUESTIONABLE,Chest,2026-12-20,questionable
@@ -17406,6 +17407,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-18T01:24:17+00:00,2026-12-18T01:11Z,26,Seattle Seahawks,SEA,16802,DeMarcus Lawrence,LB,Out,OUT,Shoulder,2026-12-25,"Lawrence (shoulder) is officially listed as out for Saturday's game at Philadelphia, John Boyle of the Seahawks' official site reports."
 2026-12-18T01:24:17+00:00,2026-12-18T01:15Z,26,Seattle Seahawks,SEA,3115312,Jarran Reed,DT,Questionable,QUESTIONABLE,Toe,2026-12-19,"Reed (toe) is officially listed as questionable for Saturday's game at Philadelphia, John Boyle of the Seahawks' official site reports."
 2026-12-18T01:39:11+00:00,2026-12-18T01:23Z,14,Los Angeles Rams,LAR,4426405,Trent McDuffie,CB,Questionable,QUESTIONABLE,Ankle,2026-12-20,"McDuffie (ankle) was a limited participant at practice Thursday, Adam Grosbard of The Orange County Register reports."
+2026-12-18T20:24:24+00:00,2026-12-18T01:23Z,14,Los Angeles Rams,LAR,4426405,Trent McDuffie,CB,Active,,,,"McDuffie (ankle) was a limited participant at practice Thursday, Adam Grosbard of The Orange County Register reports."
 2026-12-18T01:54:12+00:00,2026-12-18T01:30Z,21,Philadelphia Eagles,PHI,4428992,Kelee Ringo,CB,Out,OUT,Hamstring,2026-12-24,Ringo (hamstring) is officially listed as out for Saturday's game versus Seattle.
 2026-12-18T01:54:12+00:00,2026-12-18T01:39Z,5,Cleveland Browns,CLE,4600415,Mike Hall Jr.,DT,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,Hall (concussion) did not participate at practice Thursday.
 2026-12-18T19:24:52+00:00,2026-12-18T01:39Z,5,Cleveland Browns,CLE,4600415,Mike Hall Jr.,DT,Out,OUT,Concussion Concussion,2026-12-27,Hall (concussion) did not participate at practice Thursday.
@@ -17526,4 +17528,21 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-18T19:24:52+00:00,2026-12-18T19:04Z,18,New Orleans Saints,NO,4428350,Quincy Riley,CB,Active,,,,
 2026-12-18T19:24:52+00:00,2026-12-18T19:05Z,19,New York Giants,NYG,3115303,Jermaine Eluemunor,OT,Questionable,QUESTIONABLE,Chest,2026-12-20,questionable
 2026-12-18T19:24:52+00:00,2026-12-18T19:10Z,33,Baltimore Ravens,BAL,3052743,Trey Hendrickson,LB,Injured Reserve,IR,Elbow,2027-02-15,The Ravens placed Hendrickson (elbow) on injured reserve Friday.
+2026-12-18T20:24:24+00:00,2026-12-18T19:16Z,16,Minnesota Vikings,MIN,4036133,T.J. Hockenson,TE,Questionable,QUESTIONABLE,Illness,2026-12-20,Hockenson (chest/illness) is listed as questionable for Sunday's game against the Lions.
+2026-12-18T20:24:24+00:00,2026-12-18T19:17Z,33,Baltimore Ravens,BAL,4243371,Riley Patterson,PK,Active,,,,"With Tyler Loop (groin) set to return from injured reserve for Sunday's game against the Steelers, Patterson is not expected to kick for Baltimore in Week 15, J"
+2026-12-18T20:24:24+00:00,2026-12-18T19:18Z,16,Minnesota Vikings,MIN,4430656,Myles Price,WR,Active,,,,
 2026-12-18T19:24:52+00:00,2026-12-18T19:18Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
+2026-12-18T20:24:24+00:00,2026-12-18T19:20Z,1,Atlanta Falcons,ATL,4870612,Zachariah Branch,WR,Active,,,,Branch (hamstring) doesn't have an injury designation for Sunday's game against the Commanders.
+2026-12-18T20:24:24+00:00,2026-12-18T19:33Z,14,Los Angeles Rams,LAR,3122132,Myles Garrett,DE,Questionable,QUESTIONABLE,Knee,2026-12-20,"Head coach Sean McVay said Friday that Garrett (knee) is expected to play Sunday against the Cowboys, Greg Beacham of the Associated Press reports."
+2026-12-18T20:24:24+00:00,2026-12-18T19:37Z,14,Los Angeles Rams,LAR,4572371,Josh Wallace,CB,Out,OUT,Hamstring,2026-12-25,out
+2026-12-18T20:24:24+00:00,2026-12-18T19:37Z,14,Los Angeles Rams,LAR,4428550,Omar Speights,LB,Out,OUT,Knee - MCL Sprain,2026-12-25,out
+2026-12-18T20:24:24+00:00,2026-12-18T19:38Z,4,Cincinnati Bengals,CIN,3915511,Joe Burrow,QB,Active,,,,Burrow (ribs) doesn't have an injury designation for Sunday's game against the Panthers.
+2026-12-18T20:24:24+00:00,2026-12-18T19:40Z,4,Cincinnati Bengals,CIN,3116748,B.J. Hill,DT,Active,,,,
+2026-12-18T20:24:24+00:00,2026-12-18T19:43Z,4,Cincinnati Bengals,CIN,3116389,Samaje Perine,RB,Questionable,QUESTIONABLE,Hip,2026-12-20,Perine (hip) didn't practice Friday and is listed as questionable for Sunday's game at Carolina.
+2026-12-18T20:24:24+00:00,2026-12-18T19:47Z,9,Green Bay Packers,GB,4373423,Karl Brooks,DT,Out,OUT,Knee,2026-12-25,"Brooks (knee) has been ruled out for Sunday's game against the Dolphins, Weston Hodkiewicz of the Packers' official site reports."
+2026-12-18T20:24:24+00:00,2026-12-18T19:58Z,18,New Orleans Saints,NO,3054850,Alvin Kamara,RB,Active,,,,"Kamara (rest/illness) doesn't have a designation for Sunday's contest at Tampa Bay, Greg Auman of Fox Sports reports."
+2026-12-18T20:24:24+00:00,2026-12-18T20:08Z,23,Pittsburgh Steelers,PIT,4431590,Jack Sawyer,LB,Out,OUT,Knee,2026-12-27,out
+2026-12-18T20:24:24+00:00,2026-12-18T20:08Z,23,Pittsburgh Steelers,PIT,4429775,Zach Frazier,C,Active,,,,
+2026-12-18T20:24:24+00:00,2026-12-18T20:09Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
+2026-12-18T20:24:24+00:00,2026-12-18T20:09Z,23,Pittsburgh Steelers,PIT,3932886,Sean Murphy-Bunting,CB,Out,OUT,Quadriceps,2026-12-27,out
+2026-12-18T20:24:24+00:00,2026-12-18T20:14Z,19,New York Giants,NYG,3115303,Jermaine Eluemunor,OT,Questionable,QUESTIONABLE,Chest,2026-12-20,questionable
