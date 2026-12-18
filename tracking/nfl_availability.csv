@@ -17485,6 +17485,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-18T17:24:16+00:00,2026-12-18T17:01Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
 2026-12-18T17:24:16+00:00,2026-12-18T17:01Z,19,New York Giants,NYG,3115303,Jermaine Eluemunor,OT,Questionable,QUESTIONABLE,Chest,2026-12-20,questionable
 2026-12-18T17:24:16+00:00,2026-12-18T17:14Z,5,Cleveland Browns,CLE,4685702,Quinshon Judkins,RB,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,"Judkins (concussion) wasn't spotted at Friday's practice, Scott Petrak of the Elyria Chronicle-Telegram reports."
+2026-12-18T23:24:45+00:00,2026-12-18T17:14Z,5,Cleveland Browns,CLE,4685702,Quinshon Judkins,RB,Out,OUT,Concussion Concussion,2026-12-27,"Judkins (concussion) wasn't spotted at Friday's practice, Scott Petrak of the Elyria Chronicle-Telegram reports."
 2026-12-18T18:24:10+00:00,2026-12-18T17:19Z,5,Cleveland Browns,CLE,4832800,Denzel Boston,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,"Boston (concussion/quad) returned to practice Friday, Scott Petrak of the Elyria Chronicle-Telegram reports."
 2026-12-18T18:24:10+00:00,2026-12-18T17:30Z,27,Tampa Bay Buccaneers,TB,4034790,Antoine Winfield Jr.,S,Out,OUT,Ankle,2026-12-27,out
 2026-12-18T18:24:10+00:00,2026-12-18T17:30Z,27,Tampa Bay Buccaneers,TB,3915777,Justin Skule,OT,Out,OUT,Calf,2026-12-27,out
@@ -17650,3 +17651,4 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-18T23:09:37+00:00,2026-12-18T22:55Z,1,Atlanta Falcons,ATL,4567111,DeMarcco Hellams,S,Questionable,QUESTIONABLE,Foot,2026-12-20,"Hellams (foot) is questionable for Sunday's game against the Commanders, Tori McElhaney of the Falcons' official site reports."
 2026-12-18T23:09:37+00:00,2026-12-18T23:00Z,1,Atlanta Falcons,ATL,4376288,LaCale London,DE,Questionable,QUESTIONABLE,Hip,2026-12-20,"London (hip) is questionable for Sunday's game against the Commanders, Tori McElhaney of the Falcons' official site reports."
 2026-12-18T23:09:37+00:00,2026-12-18T23:01Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
+2026-12-18T23:24:45+00:00,2026-12-18T23:03Z,33,Baltimore Ravens,BAL,4696882,Devontez Walker,WR,Out,OUT,Knee,2026-12-27,Walker (knee) has been ruled out for Sunday's game against the Steelers.
