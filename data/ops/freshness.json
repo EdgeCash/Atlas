@@ -1,6 +1,42 @@
 {
   "history": [
     {
+      "at": "2026-12-18T09:14:55.493266+00:00",
+      "detail": "17 cards, 19 NFL cards, 41 NHL cards, 34 teams, 30 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
+      "at": "2026-12-18T09:14:55.491364+00:00",
+      "detail": "12 files",
+      "name": "social",
+      "ok": true
+    },
+    {
+      "at": "2026-12-18T09:14:49.494670+00:00",
+      "detail": "captured during the heavy refresh",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-18T09:14:49.492736+00:00",
+      "detail": "warehouse in 22s; nfl-ingest in 3s; nfl-warehouse in 16s; nhl-ingest in 2s; nhl-warehouse in 11s; nba-ingest in 1s; nba-warehouse in 2s; model in 123s; market in 23s; availability in 1s; polymarket in 117s; other-models in 2s; site in 10s",
+      "name": "heavy",
+      "ok": true
+    },
+    {
+      "at": "2026-12-18T09:14:49.273460+00:00",
+      "detail": "17 cards, 19 NFL cards, 41 NHL cards, 34 teams, 30 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
+      "at": "2026-12-18T09:14:49.271628+00:00",
+      "detail": "12 files",
+      "name": "social",
+      "ok": true
+    },
+    {
       "at": "2026-12-18T08:56:18.180000+00:00",
       "detail": "market in 16s",
       "mode": "ordinary",
@@ -1254,69 +1290,29 @@
       "detail": "12 files",
       "name": "social",
       "ok": true
-    },
-    {
-      "at": "2026-12-16T08:55:25.524320+00:00",
-      "detail": "market in 17s",
-      "mode": "ordinary",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-12-16T08:55:25.379849+00:00",
-      "detail": "16 cards, 16 NFL cards, 53 NHL cards, 32 teams, 32 NFL teams",
-      "name": "build",
-      "ok": true
-    },
-    {
-      "at": "2026-12-16T07:54:53.896733+00:00",
-      "detail": "market in 16s",
-      "mode": "ordinary",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-12-16T07:54:53.757392+00:00",
-      "detail": "16 cards, 16 NFL cards, 53 NHL cards, 32 teams, 32 NFL teams",
-      "name": "build",
-      "ok": true
-    },
-    {
-      "at": "2026-12-16T06:55:03.635839+00:00",
-      "detail": "market in 19s",
-      "mode": "ordinary",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-12-16T06:55:03.502374+00:00",
-      "detail": "16 cards, 16 NFL cards, 53 NHL cards, 32 teams, 32 NFL teams",
-      "name": "build",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-18T08:56:18.046205+00:00",
+      "at": "2026-12-18T09:14:55.493266+00:00",
       "detail": "17 cards, 19 NFL cards, 41 NHL cards, 34 teams, 30 NFL teams",
       "name": "build",
       "ok": true
     },
     "heavy": {
-      "at": "2026-12-17T09:13:49.768291+00:00",
-      "detail": "warehouse in 19s; nfl-ingest in 3s; nfl-warehouse in 14s; nhl-ingest in 19s; nhl-warehouse in 11s; nba-ingest in 1s; nba-warehouse in 1s; model in 105s; market in 18s; availability in 1s; polymarket in 71s; other-models in 2s; site in 9s",
+      "at": "2026-12-18T09:14:49.492736+00:00",
+      "detail": "warehouse in 22s; nfl-ingest in 3s; nfl-warehouse in 16s; nhl-ingest in 2s; nhl-warehouse in 11s; nba-ingest in 1s; nba-warehouse in 2s; model in 123s; market in 23s; availability in 1s; polymarket in 117s; other-models in 2s; site in 10s",
       "name": "heavy",
       "ok": true
     },
     "poll": {
-      "at": "2026-12-18T08:56:18.180000+00:00",
-      "detail": "market in 16s",
-      "mode": "ordinary",
+      "at": "2026-12-18T09:14:49.494670+00:00",
+      "detail": "captured during the heavy refresh",
       "name": "poll",
       "ok": true
     },
     "social": {
-      "at": "2026-12-17T09:13:54.858246+00:00",
+      "at": "2026-12-18T09:14:55.491364+00:00",
       "detail": "12 files",
       "name": "social",
       "ok": true
@@ -1324,26 +1320,25 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-18T08:56:18.046205+00:00",
+      "at": "2026-12-18T09:14:55.493266+00:00",
       "detail": "17 cards, 19 NFL cards, 41 NHL cards, 34 teams, 30 NFL teams",
       "name": "build",
       "ok": true
     },
     "heavy": {
-      "at": "2026-12-17T09:13:49.768291+00:00",
-      "detail": "warehouse in 19s; nfl-ingest in 3s; nfl-warehouse in 14s; nhl-ingest in 19s; nhl-warehouse in 11s; nba-ingest in 1s; nba-warehouse in 1s; model in 105s; market in 18s; availability in 1s; polymarket in 71s; other-models in 2s; site in 9s",
+      "at": "2026-12-18T09:14:49.492736+00:00",
+      "detail": "warehouse in 22s; nfl-ingest in 3s; nfl-warehouse in 16s; nhl-ingest in 2s; nhl-warehouse in 11s; nba-ingest in 1s; nba-warehouse in 2s; model in 123s; market in 23s; availability in 1s; polymarket in 117s; other-models in 2s; site in 10s",
       "name": "heavy",
       "ok": true
     },
     "poll": {
-      "at": "2026-12-18T08:56:18.180000+00:00",
-      "detail": "market in 16s",
-      "mode": "ordinary",
+      "at": "2026-12-18T09:14:49.494670+00:00",
+      "detail": "captured during the heavy refresh",
       "name": "poll",
       "ok": true
     },
     "social": {
-      "at": "2026-12-17T09:13:54.858246+00:00",
+      "at": "2026-12-18T09:14:55.491364+00:00",
       "detail": "12 files",
       "name": "social",
       "ok": true
