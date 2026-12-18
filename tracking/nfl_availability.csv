@@ -17245,6 +17245,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-17T21:24:20+00:00,2026-12-17T20:11Z,16,Minnesota Vikings,MIN,4036133,T.J. Hockenson,TE,Questionable,QUESTIONABLE,Illness,2026-12-20,"Hockenson (illness/chest) returned to practice Thursday, Kevin Seifert of ESPN.com reports."
 2026-12-17T20:24:05+00:00,2026-12-17T20:14Z,29,Carolina Panthers,CAR,2576925,Darren Waller,TE,Questionable,QUESTIONABLE,Knee,2026-12-20,"Waller (knee) remained a non-participant at Thursday's practice, Mike Kaye of ESPN.com reports."
 2026-12-17T20:24:05+00:00,2026-12-17T20:14Z,29,Carolina Panthers,CAR,4035495,Derrick Brown,DT,Questionable,QUESTIONABLE,Calf,2026-12-20,"Brown (calf) remained limited in Thursday's practice, Mike Kaye of ESPN.com reports."
+2026-12-18T18:24:10+00:00,2026-12-17T20:14Z,29,Carolina Panthers,CAR,4035495,Derrick Brown,DT,Active,,,,"Brown (calf) remained limited in Thursday's practice, Mike Kaye of ESPN.com reports."
 2026-12-17T21:24:20+00:00,2026-12-17T20:17Z,1,Atlanta Falcons,ATL,4360386,Sydney Brown,S,Questionable,QUESTIONABLE,Calf,2026-12-20,questionable
 2026-12-17T21:24:20+00:00,2026-12-17T20:17Z,1,Atlanta Falcons,ATL,4426412,Zach Harrison,DE,Questionable,QUESTIONABLE,Knee,2026-12-20,questionable
 2026-12-17T21:24:20+00:00,2026-12-17T20:18Z,1,Atlanta Falcons,ATL,4361510,Cameron Thomas,DE,Questionable,QUESTIONABLE,Groin,2026-12-20,questionable
@@ -17476,3 +17477,19 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-18T17:24:16+00:00,2026-12-18T17:01Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
 2026-12-18T17:24:16+00:00,2026-12-18T17:01Z,19,New York Giants,NYG,3115303,Jermaine Eluemunor,OT,Questionable,QUESTIONABLE,Chest,2026-12-20,questionable
 2026-12-18T17:24:16+00:00,2026-12-18T17:14Z,5,Cleveland Browns,CLE,4685702,Quinshon Judkins,RB,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,"Judkins (concussion) wasn't spotted at Friday's practice, Scott Petrak of the Elyria Chronicle-Telegram reports."
+2026-12-18T18:24:10+00:00,2026-12-18T17:19Z,5,Cleveland Browns,CLE,4832800,Denzel Boston,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,"Boston (concussion/quad) returned to practice Friday, Scott Petrak of the Elyria Chronicle-Telegram reports."
+2026-12-18T18:24:10+00:00,2026-12-18T17:30Z,27,Tampa Bay Buccaneers,TB,4034790,Antoine Winfield Jr.,S,Out,OUT,Ankle,2026-12-27,out
+2026-12-18T18:24:10+00:00,2026-12-18T17:30Z,27,Tampa Bay Buccaneers,TB,3915777,Justin Skule,OT,Out,OUT,Calf,2026-12-27,out
+2026-12-18T18:24:10+00:00,2026-12-18T17:31Z,4,Cincinnati Bengals,CIN,3915511,Joe Burrow,QB,Active,,,,"Bengals coach Zac Taylor noted Friday that Burrow (ribs) is good to go for Sunday's game against the Panthers, Jay Morrison of Sports Illustrated reports."
+2026-12-18T18:24:10+00:00,2026-12-18T17:35Z,29,Carolina Panthers,CAR,4034948,Feleipe Franks,TE,Out,OUT,Wrist,2026-12-27,out
+2026-12-18T18:24:10+00:00,2026-12-18T17:35Z,29,Carolina Panthers,CAR,4036063,Patrick Jones II,LB,Out,OUT,Ankle,2026-12-27,out
+2026-12-18T18:24:10+00:00,2026-12-18T17:40Z,8,Detroit Lions,DET,4429795,Jahmyr Gibbs,RB,Questionable,QUESTIONABLE,Ankle Sprain,2026-12-20,"Lions coach Dan Campbell said Friday that Gibbs (ankle) should be good to go for Sunday's game against the Vikings, Dave Birkett of the Detroit Free Press repor"
+2026-12-18T18:24:10+00:00,2026-12-18T17:44Z,4,Cincinnati Bengals,CIN,3116389,Samaje Perine,RB,Questionable,QUESTIONABLE,Hip,2026-12-20,"Perine (hip) is slated to be listed as questionable for Sunday's game against the Panthers, Geoff Hobson of the Bengals' official site reports."
+2026-12-18T18:24:10+00:00,2026-12-18T17:50Z,11,Indianapolis Colts,IND,3843843,Arden Key,DE,Out,OUT,Ankle,2026-12-26,out
+2026-12-18T18:24:10+00:00,2026-12-18T17:50Z,11,Indianapolis Colts,IND,4722908,Drew Ogletree,TE,Out,OUT,Knee,2026-12-26,out
+2026-12-18T18:24:10+00:00,2026-12-18T17:50Z,11,Indianapolis Colts,IND,4362523,Will Mallory,TE,Out,OUT,Hamstring,2026-12-26,out
+2026-12-18T18:24:10+00:00,2026-12-18T17:51Z,9,Green Bay Packers,GB,4047365,Josh Jacobs,RB,Questionable,QUESTIONABLE,Finger,2026-12-20,"Jacobs returned to practice Friday after missing Thursday's session due to an illness, Rob Demovsky of ESPN.com reports."
+2026-12-18T18:24:10+00:00,2026-12-18T17:56Z,22,Arizona Cardinals,ARI,4870808,Jeremiyah Love,RB,Injured Reserve,IR-R,Right Ankle Sprain,2026-12-20,"Love (ankle) remains uncertain for Sunday's game against the Jets after Cardinals head coach Mike LaFleur said Friday morning, ""We'll see today,"" Josh Weinfuss "
+2026-12-18T18:24:10+00:00,2026-12-18T18:01Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
+2026-12-18T18:24:10+00:00,2026-12-18T18:03Z,29,Carolina Panthers,CAR,2576925,Darren Waller,TE,Doubtful,DOUBTFUL,Knee Soreness,2026-12-20,"Waller (knee) is listed as doubtful but being treated as a game-time decision for Sunday's matchup with Cincinnati, Joe Person of The Athletic reports."
+2026-12-18T18:24:10+00:00,2026-12-18T18:15Z,19,New York Giants,NYG,3115303,Jermaine Eluemunor,OT,Questionable,QUESTIONABLE,Chest,2026-12-20,questionable
