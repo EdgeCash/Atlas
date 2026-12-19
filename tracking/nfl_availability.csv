@@ -17632,6 +17632,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-18T22:24:25+00:00,2026-12-18T22:08Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
 2026-12-18T22:24:25+00:00,2026-12-18T22:14Z,13,Las Vegas Raiders,LV,4382466,Jalen Nailor,WR,Active,,,,
 2026-12-18T22:24:25+00:00,2026-12-18T22:15Z,29,Carolina Panthers,CAR,4034948,Feleipe Franks,TE,Out,OUT,Wrist,2026-12-27,Franks (wrist) has been ruled out for Sunday's game against the Bengals.
+2026-12-19T21:54:36+00:00,2026-12-18T22:15Z,29,Carolina Panthers,CAR,4034948,Feleipe Franks,TE,Injured Reserve,IR,Wrist,2027-01-16,Franks (wrist) has been ruled out for Sunday's game against the Bengals.
 2026-12-18T22:39:12+00:00,2026-12-18T22:17Z,29,Carolina Panthers,CAR,4035495,Derrick Brown,DT,Active,,,,Brown (calf) does not carry an injury designation into Sunday's game against Cincinnati.
 2026-12-18T22:24:25+00:00,2026-12-18T22:17Z,13,Las Vegas Raiders,LV,4241961,Connor Heyward,FB,Active,,,,
 2026-12-18T22:24:25+00:00,2026-12-18T22:17Z,13,Las Vegas Raiders,LV,4362999,Spencer Burford,G,Active,,,,
@@ -17840,4 +17841,6 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-19T21:39:29+00:00,2026-12-19T21:13Z,3,Chicago Bears,CHI,4432595,Ozzy Trapilo,OT,Injured Reserve,IR,Foot,2027-01-16,ir
 2026-12-19T21:39:29+00:00,2026-12-19T21:18Z,28,Washington Commanders,WSH,4361577,Dyami Brown,WR,Injured Reserve,IR,Right Knee Sprain,2027-01-16,ir
 2026-12-19T21:39:29+00:00,2026-12-19T21:19Z,33,Baltimore Ravens,BAL,4426372,Adisa Isaac,LB,Active,,,,
+2026-12-19T21:54:36+00:00,2026-12-19T21:26Z,1,Atlanta Falcons,ATL,4241474,Brian Robinson Jr.,RB,Active,,,,"The Falcons activated Robinson (hamstring) from injured reserve Saturday and removed his questionable designation for Sunday's game at Washington, Will McFadden"
+2026-12-19T21:54:36+00:00,2026-12-19T21:33Z,33,Baltimore Ravens,BAL,4697745,Tyler Loop,PK,Active,,,,"The Ravens activated Loop (right groin) from injured reserve Saturday, Ryan Mink of the team's official site reports."
 2026-12-19T21:39:29+00:00,2026-12-19T21:33Z,9,Green Bay Packers,GB,4373423,Karl Brooks,DT,Injured Reserve,IR,Knee,2027-01-16,ir
