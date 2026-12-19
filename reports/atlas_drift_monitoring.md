@@ -1,6 +1,6 @@
 # Atlas Drift Monitoring
 
-*Generated 2026-12-19 10:23 UTC by `python -m atlas.live check`. Every alarm compares
+*Generated 2026-12-19 11:24 UTC by `python -m atlas.live check`. Every alarm compares
 the most recent week of the record against its own history.*
 
 ---
@@ -14,7 +14,7 @@ worse problem than the drift it was watching for.
 | Alarm | Severity | Observed | Threshold | Detail |
 |---|---|---|---|---|
 | signal volume | alarm | -0.9000 | 0.5 | week 15: 2 signals against 20 the week before (-90%) |
-| silence | ok | 6.0625 | 7 | last signal 6.1 days ago (2026-12-13) |
+| silence | ok | 6.1045 | 7 | last signal 6.1 days ago (2026-12-13) |
 | single book | alarm | 1.0000 | 1 | 100% of signals from book 'DraftKings' (1 distinct) |
 | single market | ok | 0.5000 | 1 | 50% of signals from market 'margin' (2 distinct) |
 | model output (margin) | ok | n/a | 3 | 1 recent / 871 prior rows; too few to compare |
