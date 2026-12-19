@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-19T10:25:00.264871+00:00",
+      "detail": "market in 14s",
+      "mode": "ordinary",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-19T10:25:00.101489+00:00",
+      "detail": "19 cards, 21 NFL cards, 44 NHL cards, 38 teams, 30 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-19T09:16:02.828952+00:00",
       "detail": "19 cards, 21 NFL cards, 44 NHL cards, 38 teams, 30 NFL teams",
       "name": "build",
@@ -1280,23 +1293,11 @@
       "detail": "17 cards, 17 NFL cards, 49 NHL cards, 34 teams, 32 NFL teams",
       "name": "build",
       "ok": true
-    },
-    {
-      "at": "2026-12-17T09:13:54.859588+00:00",
-      "detail": "17 cards, 17 NFL cards, 49 NHL cards, 34 teams, 32 NFL teams",
-      "name": "build",
-      "ok": true
-    },
-    {
-      "at": "2026-12-17T09:13:54.858246+00:00",
-      "detail": "12 files",
-      "name": "social",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-19T09:16:02.828952+00:00",
+      "at": "2026-12-19T10:25:00.101489+00:00",
       "detail": "19 cards, 21 NFL cards, 44 NHL cards, 38 teams, 30 NFL teams",
       "name": "build",
       "ok": true
@@ -1308,8 +1309,9 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-19T09:15:54.309968+00:00",
-      "detail": "captured during the heavy refresh",
+      "at": "2026-12-19T10:25:00.264871+00:00",
+      "detail": "market in 14s",
+      "mode": "ordinary",
       "name": "poll",
       "ok": true
     },
@@ -1322,7 +1324,7 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-19T09:16:02.828952+00:00",
+      "at": "2026-12-19T10:25:00.101489+00:00",
       "detail": "19 cards, 21 NFL cards, 44 NHL cards, 38 teams, 30 NFL teams",
       "name": "build",
       "ok": true
@@ -1334,8 +1336,9 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-19T09:15:54.309968+00:00",
-      "detail": "captured during the heavy refresh",
+      "at": "2026-12-19T10:25:00.264871+00:00",
+      "detail": "market in 14s",
+      "mode": "ordinary",
       "name": "poll",
       "ok": true
     },
