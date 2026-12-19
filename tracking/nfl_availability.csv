@@ -17790,6 +17790,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-19T18:24:26+00:00,2026-12-19T18:13Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
 2026-12-19T18:24:26+00:00,2026-12-19T18:15Z,17,New England Patriots,NE,4240391,Tommy DeVito,QB,Questionable,QUESTIONABLE,Chest,2026-12-21,"DeVito (chest) is questionable for Monday's game against the Chiefs, Doug Kyed of the Boston Herald reports."
 2026-12-19T18:39:04+00:00,2026-12-19T18:20Z,15,Miami Dolphins,MIA,4242512,Malik Willis,QB,Active,,,,The Dolphins activated Willis (groin) from injured reserve Saturday.
+2026-12-19T22:09:16+00:00,2026-12-19T18:20Z,15,Miami Dolphins,MIA,4242512,Malik Willis,QB,Questionable,QUESTIONABLE,Groin,2026-12-20,The Dolphins activated Willis (groin) from injured reserve Saturday.
 2026-12-19T18:39:04+00:00,2026-12-19T18:21Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
 2026-12-19T18:54:10+00:00,2026-12-19T18:24Z,15,Miami Dolphins,MIA,4248425,Carlos Washington Jr.,RB,Active,,,,The Dolphins signed Washington off the practice squad to the active roster Saturday.
 2026-12-19T19:09:02+00:00,2026-12-19T18:40Z,15,Miami Dolphins,MIA,4433971,Kyle McCord,QB,Active,,,,"McCord will be the Dolphins' QB2 against the Packers on Sunday after Malik Willis (groin) was activated from injured reserve Saturday, Jeremy Fowler of ESPN.com"
@@ -17844,3 +17845,6 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-19T21:54:36+00:00,2026-12-19T21:26Z,1,Atlanta Falcons,ATL,4241474,Brian Robinson Jr.,RB,Active,,,,"The Falcons activated Robinson (hamstring) from injured reserve Saturday and removed his questionable designation for Sunday's game at Washington, Will McFadden"
 2026-12-19T21:54:36+00:00,2026-12-19T21:33Z,33,Baltimore Ravens,BAL,4697745,Tyler Loop,PK,Active,,,,"The Ravens activated Loop (right groin) from injured reserve Saturday, Ryan Mink of the team's official site reports."
 2026-12-19T21:39:29+00:00,2026-12-19T21:33Z,9,Green Bay Packers,GB,4373423,Karl Brooks,DT,Injured Reserve,IR,Knee,2027-01-16,ir
+2026-12-19T22:09:16+00:00,2026-12-19T21:45Z,3,Chicago Bears,CHI,5150662,Hayden Large,TE,Questionable,QUESTIONABLE,Abdomen,2026-12-19,The Bears activated Large (abdomen) from injured reserve Saturday.
+2026-12-19T22:09:16+00:00,2026-12-19T21:47Z,3,Chicago Bears,CHI,4239094,Coby Bryant,S,Injured Reserve,IR-R,Left Knee Surgery,2026-12-25,Bryant (knee) was not activated from injured reserve and has been ruled out for Saturday's game against Buffalo.
+2026-12-19T22:09:16+00:00,2026-12-19T21:51Z,19,New York Giants,NYG,4566158,Ben Sauls,PK,Active,,,,"The Giants elevated Sauls from the practice squad to the active roster Saturday ahead of Sunday's game versus the Browns, Dan Salomone of the team's official si"
