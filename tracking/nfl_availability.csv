@@ -17817,6 +17817,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-19T20:54:26+00:00,2026-12-19T20:32Z,21,Philadelphia Eagles,PHI,4245185,Riq Woolen,CB,Out,INACTIVE,Quadriceps,2026-12-24,inactive
 2026-12-19T20:54:26+00:00,2026-12-19T20:35Z,21,Philadelphia Eagles,PHI,4879250,Cole Payton,QB,Out,INACTIVE,Coach's Decision,2026-12-24,Payton (coach's decision) is inactive but will operate as the Eagles' emergency third quarterback against the Seahawks on Saturday.
 2026-12-19T20:54:26+00:00,2026-12-19T20:35Z,26,Seattle Seahawks,SEA,4426385,Zach Charbonnet,RB,Active,,,,Charbonnet (knee) is listed as active Saturday at Philadelphia.
+2026-12-19T21:09:12+00:00,2026-12-19T20:37Z,21,Philadelphia Eagles,PHI,4689651,Mac McWilliams,CB,Active,,,,McWilliams (ankle) is active for Saturday's game against the Seahawks.
 2026-12-19T20:54:26+00:00,2026-12-19T20:38Z,26,Seattle Seahawks,SEA,2576789,Bobby Hart,OT,Out,INACTIVE,Coach's Decision,2026-12-25,inactive
 2026-12-19T20:54:26+00:00,2026-12-19T20:38Z,26,Seattle Seahawks,SEA,4427843,Chase Lundt,OT,Out,INACTIVE,Coach's Decision,2026-12-25,inactive
 2026-12-19T20:54:26+00:00,2026-12-19T20:38Z,26,Seattle Seahawks,SEA,16802,DeMarcus Lawrence,LB,Out,INACTIVE,Shoulder,2026-12-25,inactive
@@ -17825,3 +17826,9 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-19T20:54:26+00:00,2026-12-19T20:38Z,26,Seattle Seahawks,SEA,4567222,Nehemiah Pritchett,CB,Out,INACTIVE,Hamstring,2026-12-25,inactive
 2026-12-19T20:54:26+00:00,2026-12-19T20:38Z,26,Seattle Seahawks,SEA,3059989,Nick Mullens,QB,Out,INACTIVE,Coach's Decision,2026-12-25,inactive
 2026-12-19T20:54:26+00:00,2026-12-19T20:38Z,26,Seattle Seahawks,SEA,4247808,Ty Okada,S,Out,INACTIVE,Knee Fracture,2026-12-25,inactive
+2026-12-19T21:09:12+00:00,2026-12-19T20:39Z,21,Philadelphia Eagles,PHI,2971027,Jonathan Jones,CB,Active,,,,Jones (ankle) is active for Saturday's game against Seattle.
+2026-12-19T21:09:12+00:00,2026-12-19T20:43Z,21,Philadelphia Eagles,PHI,4567802,Drew Kendall,C,Active,,,,Kendall (knee/heel) is active for Saturday's game against the Seahawks.
+2026-12-19T21:09:12+00:00,2026-12-19T20:45Z,26,Seattle Seahawks,SEA,3059989,Nick Mullens,QB,Out,INACTIVE,Coach's Decision,2026-12-25,Mullens (coach's decision) is inactive but will operate as the Seahawks' emergency third quarterback against the Eagles on Saturday.
+2026-12-19T21:09:12+00:00,2026-12-19T20:47Z,26,Seattle Seahawks,SEA,3115312,Jarran Reed,DT,Active,,,,Reed (toe) is active for Saturday's game against Philadelphia.
+2026-12-19T21:09:12+00:00,2026-12-19T20:51Z,23,Pittsburgh Steelers,PIT,3123052,Michael Badgley,PK,Active,,,,"The Steelers elevated Badgley from the practice squad to the active roster Saturday, Teresa Varley of the team's official site reports."
+2026-12-19T21:09:12+00:00,2026-12-19T21:06Z,22,Arizona Cardinals,ARI,4870808,Jeremiyah Love,RB,Injured Reserve,IR-R,Right Ankle Sprain,2026-12-20,"The Cardinals didn't activate Love (ankle) from injured reserve Saturday ahead of Sunday's game against the Jets, Darren Urban of the Cardinals' official site r"
