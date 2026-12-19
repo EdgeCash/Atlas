@@ -1,6 +1,42 @@
 {
   "history": [
     {
+      "at": "2026-12-19T09:16:02.828952+00:00",
+      "detail": "19 cards, 21 NFL cards, 44 NHL cards, 38 teams, 30 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
+      "at": "2026-12-19T09:16:02.826887+00:00",
+      "detail": "12 files",
+      "name": "social",
+      "ok": true
+    },
+    {
+      "at": "2026-12-19T09:15:54.309968+00:00",
+      "detail": "captured during the heavy refresh",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-19T09:15:54.307750+00:00",
+      "detail": "warehouse in 28s; nfl-ingest in 4s; nfl-warehouse in 20s; nhl-ingest in 2s; nhl-warehouse in 14s; nba-ingest in 1s; nba-warehouse in 2s; model in 175s; market in 31s; availability in 1s; polymarket in 126s; other-models in 4s; site in 12s",
+      "name": "heavy",
+      "ok": true
+    },
+    {
+      "at": "2026-12-19T09:15:54.153269+00:00",
+      "detail": "19 cards, 21 NFL cards, 44 NHL cards, 38 teams, 30 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
+      "at": "2026-12-19T09:15:54.151275+00:00",
+      "detail": "12 files",
+      "name": "social",
+      "ok": true
+    },
+    {
       "at": "2026-12-19T08:55:47.061655+00:00",
       "detail": "market in 21s",
       "mode": "ordinary",
@@ -1256,67 +1292,29 @@
       "detail": "12 files",
       "name": "social",
       "ok": true
-    },
-    {
-      "at": "2026-12-17T09:13:49.769883+00:00",
-      "detail": "captured during the heavy refresh",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-12-17T09:13:49.768291+00:00",
-      "detail": "warehouse in 19s; nfl-ingest in 3s; nfl-warehouse in 14s; nhl-ingest in 19s; nhl-warehouse in 11s; nba-ingest in 1s; nba-warehouse in 1s; model in 105s; market in 18s; availability in 1s; polymarket in 71s; other-models in 2s; site in 9s",
-      "name": "heavy",
-      "ok": true
-    },
-    {
-      "at": "2026-12-17T09:13:49.632092+00:00",
-      "detail": "17 cards, 17 NFL cards, 49 NHL cards, 34 teams, 32 NFL teams",
-      "name": "build",
-      "ok": true
-    },
-    {
-      "at": "2026-12-17T09:13:49.630726+00:00",
-      "detail": "12 files",
-      "name": "social",
-      "ok": true
-    },
-    {
-      "at": "2026-12-17T08:55:02.652361+00:00",
-      "detail": "market in 18s",
-      "mode": "ordinary",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-12-17T08:55:02.520690+00:00",
-      "detail": "17 cards, 17 NFL cards, 49 NHL cards, 34 teams, 32 NFL teams",
-      "name": "build",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-19T08:55:46.879248+00:00",
-      "detail": "19 cards, 21 NFL cards, 33 NHL cards, 38 teams, 30 NFL teams",
+      "at": "2026-12-19T09:16:02.828952+00:00",
+      "detail": "19 cards, 21 NFL cards, 44 NHL cards, 38 teams, 30 NFL teams",
       "name": "build",
       "ok": true
     },
     "heavy": {
-      "at": "2026-12-18T09:14:49.492736+00:00",
-      "detail": "warehouse in 22s; nfl-ingest in 3s; nfl-warehouse in 16s; nhl-ingest in 2s; nhl-warehouse in 11s; nba-ingest in 1s; nba-warehouse in 2s; model in 123s; market in 23s; availability in 1s; polymarket in 117s; other-models in 2s; site in 10s",
+      "at": "2026-12-19T09:15:54.307750+00:00",
+      "detail": "warehouse in 28s; nfl-ingest in 4s; nfl-warehouse in 20s; nhl-ingest in 2s; nhl-warehouse in 14s; nba-ingest in 1s; nba-warehouse in 2s; model in 175s; market in 31s; availability in 1s; polymarket in 126s; other-models in 4s; site in 12s",
       "name": "heavy",
       "ok": true
     },
     "poll": {
-      "at": "2026-12-19T08:55:47.061655+00:00",
-      "detail": "market in 21s",
-      "mode": "ordinary",
+      "at": "2026-12-19T09:15:54.309968+00:00",
+      "detail": "captured during the heavy refresh",
       "name": "poll",
       "ok": true
     },
     "social": {
-      "at": "2026-12-18T09:14:55.491364+00:00",
+      "at": "2026-12-19T09:16:02.826887+00:00",
       "detail": "12 files",
       "name": "social",
       "ok": true
@@ -1324,26 +1322,25 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-19T08:55:46.879248+00:00",
-      "detail": "19 cards, 21 NFL cards, 33 NHL cards, 38 teams, 30 NFL teams",
+      "at": "2026-12-19T09:16:02.828952+00:00",
+      "detail": "19 cards, 21 NFL cards, 44 NHL cards, 38 teams, 30 NFL teams",
       "name": "build",
       "ok": true
     },
     "heavy": {
-      "at": "2026-12-18T09:14:49.492736+00:00",
-      "detail": "warehouse in 22s; nfl-ingest in 3s; nfl-warehouse in 16s; nhl-ingest in 2s; nhl-warehouse in 11s; nba-ingest in 1s; nba-warehouse in 2s; model in 123s; market in 23s; availability in 1s; polymarket in 117s; other-models in 2s; site in 10s",
+      "at": "2026-12-19T09:15:54.307750+00:00",
+      "detail": "warehouse in 28s; nfl-ingest in 4s; nfl-warehouse in 20s; nhl-ingest in 2s; nhl-warehouse in 14s; nba-ingest in 1s; nba-warehouse in 2s; model in 175s; market in 31s; availability in 1s; polymarket in 126s; other-models in 4s; site in 12s",
       "name": "heavy",
       "ok": true
     },
     "poll": {
-      "at": "2026-12-19T08:55:47.061655+00:00",
-      "detail": "market in 21s",
-      "mode": "ordinary",
+      "at": "2026-12-19T09:15:54.309968+00:00",
+      "detail": "captured during the heavy refresh",
       "name": "poll",
       "ok": true
     },
     "social": {
-      "at": "2026-12-18T09:14:55.491364+00:00",
+      "at": "2026-12-19T09:16:02.826887+00:00",
       "detail": "12 files",
       "name": "social",
       "ok": true
