@@ -17888,6 +17888,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-20T00:09:25+00:00,2026-12-19T23:54Z,2,Buffalo Bills,BUF,4684527,T.J. Sanders,DT,Out,INACTIVE,Coach's Decision,2026-12-25,inactive
 2026-12-20T00:09:25+00:00,2026-12-19T23:54Z,6,Dallas Cowboys,DAL,4372519,Jashaun Corbin,RB,Active,,,,"The Cowboys elevated Corbin from their practice squad to their active roster Saturday, Jon Machota of The Athletic reports."
 2026-12-20T00:09:25+00:00,2026-12-19T23:57Z,6,Dallas Cowboys,DAL,4685110,Anthony Smith,WR,Active,,,,"Smith was elevated from the Cowboys' practice squad to their active roster Saturday, Jon Machota of The Athletic reports."
+2026-12-20T20:09:36+00:00,2026-12-19T23:57Z,6,Dallas Cowboys,DAL,4685110,Anthony Smith,WR,Out,INACTIVE,Coach's Decision,2026-12-27,"Smith was elevated from the Cowboys' practice squad to their active roster Saturday, Jon Machota of The Athletic reports."
 2026-12-20T00:23:52+00:00,2026-12-20T00:02Z,2,Buffalo Bills,BUF,4362506,Greg Rousseau,LB,Out,INACTIVE,Knee,2026-12-25,Rousseau (knee) is inactive for Saturday's game against Chicago.
 2026-12-20T00:23:52+00:00,2026-12-20T00:06Z,3,Chicago Bears,CHI,15168,Case Keenum,QB,Out,INACTIVE,Coach's Decision,2026-12-25,Keenum (coach's decision) is inactive and working as Chicago's emergency third quarterback Saturday against Buffalo.
 2026-12-20T00:23:52+00:00,2026-12-20T00:06Z,3,Chicago Bears,CHI,5150662,Hayden Large,TE,Active,,,,Large (abdomen) is active for Saturday's game against the Bills.
@@ -17908,6 +17909,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-20T01:09:15+00:00,2026-12-20T00:38Z,28,Washington Commanders,WSH,4683111,Jaden Bradley,WR,Active,,,,The Commanders signed Bradley off the practice squad to the active roster Saturday.
 2026-12-20T00:53:59+00:00,2026-12-20T00:40Z,13,Las Vegas Raiders,LV,4374187,Deven Thompkins,WR,Active,,,,"The Raiders elevated Thompkins from the practice squad to the active roster Saturday, Sam Warren of The Athletic reports."
 2026-12-20T00:53:59+00:00,2026-12-20T00:44Z,7,Denver Broncos,DEN,4039057,Lil'Jordan Humphrey,WR,Active,,,,"The Broncos elevated Humphrey from the practice squad to the active roster Saturday, Zac Stevens of TheDNVR.com reports."
+2026-12-20T20:09:36+00:00,2026-12-20T00:44Z,7,Denver Broncos,DEN,4039057,Lil'Jordan Humphrey,WR,Out,INACTIVE,Coach's Decision,2026-12-25,"The Broncos elevated Humphrey from the practice squad to the active roster Saturday, Zac Stevens of TheDNVR.com reports."
 2026-12-20T01:09:15+00:00,2026-12-20T00:46Z,9,Green Bay Packers,GB,4429466,Drake Dabney,TE,Active,,,,The Packers elevated Dabney from the practice squad to the active roster Saturday.
 2026-12-20T01:09:15+00:00,2026-12-20T00:47Z,21,Philadelphia Eagles,PHI,4360698,Joe Milton III,QB,Questionable,QUESTIONABLE,Left Ankle,2026-12-24,"Milton suffered an ankle injury during Saturday's game against the Seahawks, EJ Smith of The Philadelphia Inquirer reports."
 2026-12-20T01:09:15+00:00,2026-12-20T00:48Z,21,Philadelphia Eagles,PHI,4431545,Will Shipley,RB,Questionable,QUESTIONABLE,Oblique,2026-12-24,Shipley (oblique) is questionable to return to Saturday's game against the Seahawks.
@@ -18220,4 +18222,13 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-20T19:54:36+00:00,2026-12-20T19:40Z,1,Atlanta Falcons,ATL,3050916,Mike Ford Jr.,CB,Active,,,,"Ford (back) has been ruled out for the remainder of Sunday's game against the Commanders, Will McFadden of the Falcons' official site reports."
 2026-12-20T19:54:36+00:00,2026-12-20T19:40Z,34,Houston Texans,HOU,4244300,Dominique Robinson,DE,Questionable,QUESTIONABLE,Left Knee,2026-12-24,Robinson (knee) has been ruled out for the remainder of Sunday's matchup against the Jaguars.
 2026-12-20T19:54:36+00:00,2026-12-20T19:41Z,28,Washington Commanders,WSH,4426348,Jayden Daniels,QB,Active,,,,Daniels (right arm) returned to Sunday's game against the Falcons.
+2026-12-20T20:09:36+00:00,2026-12-20T19:43Z,22,Arizona Cardinals,ARI,4430841,Carson Beck,QB,Active,,,,"Beck (back) is listed as active Sunday versus the Jets, Darren Urban of the Cardinals' official site reports."
+2026-12-20T20:09:36+00:00,2026-12-20T19:47Z,15,Miami Dolphins,MIA,4682745,Jaylen Wright,RB,Active,,,,"Wright (shoulder) has returned to Sunday's game against the Packers, David Furones of the South Florida Sun Sentinel reports."
+2026-12-20T20:09:36+00:00,2026-12-20T19:47Z,20,New York Jets,NYJ,4373656,Max Mitchell,OT,Active,,,,"Mitchell (concussion) is active for Sunday's game against the Cardinals,"
+2026-12-20T20:09:36+00:00,2026-12-20T19:48Z,15,Miami Dolphins,MIA,4819257,Jonah Savaiinaea,G,Questionable,QUESTIONABLE,Ankle,2026-12-20,Savaiinaea is dealing with an ankle injury and is questionable to return to Sunday's game against Green Bay.
 2026-12-20T19:54:36+00:00,2026-12-20T19:49Z,28,Washington Commanders,WSH,4575131,Jacory Croskey-Merritt,RB,Active,,,,
+2026-12-20T20:09:36+00:00,2026-12-20T19:50Z,20,New York Jets,NYJ,4045299,Marcelino McCrary-Ball,LB,Active,,,,McCrary-Ball (ankle) is active for Sunday's game against the Cardinals.
+2026-12-20T20:09:36+00:00,2026-12-20T19:53Z,18,New Orleans Saints,NO,3124890,Kaden Elliss,LB,Questionable,QUESTIONABLE,Knee,2026-12-27,Elliss (knee) has been ruled out for the remainder of Sunday's game against the Buccaneers.
+2026-12-20T20:09:36+00:00,2026-12-20T19:54Z,10,Tennessee Titans,TEN,4871023,Carnell Tate,WR,Out,OUT,Ankle,2026-12-27,"Tate (ankle) has been ruled out for the rest of Sunday's game against the Colts, Paul Kuharsky of PaulKuharsky.com reports."
+2026-12-20T20:09:36+00:00,2026-12-20T19:56Z,6,Dallas Cowboys,DAL,4242355,Jake Ferguson,TE,Out,INACTIVE,Left Knee - MCL Sprain,2026-12-27,inactive
+2026-12-20T20:09:36+00:00,2026-12-20T20:03Z,19,New York Giants,NYG,4373809,Jevon Holland,S,Active,,,,
