@@ -18081,6 +18081,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-20T16:54:29+00:00,2026-12-20T16:42Z,29,Carolina Panthers,CAR,4036063,Patrick Jones II,LB,Out,INACTIVE,Ankle,2026-12-27,inactive
 2026-12-20T16:54:29+00:00,2026-12-20T16:42Z,29,Carolina Panthers,CAR,4874515,Sam Hecht,C,Out,INACTIVE,Coach's Decision,,inactive
 2026-12-20T16:54:29+00:00,2026-12-20T16:42Z,29,Carolina Panthers,CAR,4431077,TeRah Edwards,DT,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-20T17:09:23+00:00,2026-12-20T16:42Z,4,Cincinnati Bengals,CIN,3116389,Samaje Perine,RB,Active,,,,Perine (hip) is listed as active for Sunday's game against the Panthers.
 2026-12-20T16:54:29+00:00,2026-12-20T16:43Z,34,Houston Texans,HOU,4429022,Kayshon Boutte,WR,Out,INACTIVE,Coach's Decision,2026-12-24,Boutte (coach's decision) is inactive for Sunday's game against the Jaguars.
 2026-12-20T16:54:29+00:00,2026-12-20T16:43Z,11,Indianapolis Colts,IND,3843843,Arden Key,DE,Out,INACTIVE,Ankle,2026-12-26,inactive
 2026-12-20T16:54:29+00:00,2026-12-20T16:43Z,11,Indianapolis Colts,IND,4722908,Drew Ogletree,TE,Out,INACTIVE,Knee,2026-12-26,inactive
@@ -18105,6 +18106,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-20T16:54:29+00:00,2026-12-20T16:44Z,1,Atlanta Falcons,ATL,4376288,LaCale London,DE,Active,,,,
 2026-12-20T16:54:29+00:00,2026-12-20T16:44Z,1,Atlanta Falcons,ATL,3917914,Olamide Zaccheaus,WR,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
 2026-12-20T16:54:29+00:00,2026-12-20T16:44Z,1,Atlanta Falcons,ATL,4575860,Robert Longerbeam,CB,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T17:09:23+00:00,2026-12-20T16:44Z,33,Baltimore Ravens,BAL,4683188,Mike Green,LB,Active,,,,Green (foot) is active for Sunday's game against the Steelers.
 2026-12-20T16:54:29+00:00,2026-12-20T16:44Z,27,Tampa Bay Buccaneers,TB,3043107,Alex Anzalone,LB,Active,,,,
 2026-12-20T16:54:29+00:00,2026-12-20T16:44Z,27,Tampa Bay Buccaneers,TB,4034790,Antoine Winfield Jr.,S,Out,INACTIVE,Ankle,2026-12-27,inactive
 2026-12-20T16:54:29+00:00,2026-12-20T16:44Z,27,Tampa Bay Buccaneers,TB,4596448,Bucky Irving,RB,Out,INACTIVE,Right Ankle Sprain,2026-12-27,inactive
@@ -18113,4 +18115,16 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-20T16:54:29+00:00,2026-12-20T16:44Z,27,Tampa Bay Buccaneers,TB,3915777,Justin Skule,OT,Out,INACTIVE,Calf,2026-12-27,inactive
 2026-12-20T16:54:29+00:00,2026-12-20T16:46Z,15,Miami Dolphins,MIA,4242512,Malik Willis,QB,Active,,,,Willis (groin) is officially listed as active for Sunday's game against the Packers.
 2026-12-20T16:54:29+00:00,2026-12-20T16:48Z,15,Miami Dolphins,MIA,4685246,Kaytron Allen,RB,Active,,,,"Allen and Jaylen Wright will lead the Dolphins' backfield against the Packers on Sunday due to the absence of Ollie Gordon (ankle), Marcel Louis-Jacques of ESPN"
+2026-12-20T17:09:23+00:00,2026-12-20T16:48Z,19,New York Giants,NYG,5082424,Dominic Zvada,PK,Out,INACTIVE,Coach's Decision,2026-12-28,"Zvada (coach's decision) is inactive for Sunday's game against the Browns, Dan Salomone of the Giants' official site reports."
 2026-12-20T16:54:29+00:00,2026-12-20T16:50Z,15,Miami Dolphins,MIA,4682745,Jaylen Wright,RB,Active,,,,"Ollie Gordon (ankle) is inactive for Sunday's game against the Packers, which leaves Wright and Allen as the Dolphins' top options out of the backfield, Marcel "
+2026-12-20T17:09:23+00:00,2026-12-20T16:51Z,18,New Orleans Saints,NO,3124890,Kaden Elliss,LB,Active,,,,Elliss (hamstring) is active for Sunday's game against the Buccaneers.
+2026-12-20T17:09:23+00:00,2026-12-20T16:52Z,1,Atlanta Falcons,ATL,3917914,Olamide Zaccheaus,WR,Out,INACTIVE,Coach's Decision,2026-12-27,"Zaccheaus (coach's decision) is listed as inactive Sunday at Washington, Tori McElhaney of the Falcons' official site reports."
+2026-12-20T17:09:23+00:00,2026-12-20T16:52Z,19,New York Giants,NYG,4429148,Theo Johnson,TE,Active,,,,"Johnson is active for Sunday's game against the Browns, Dan Salomone of the Giants' official site reports."
+2026-12-20T17:09:23+00:00,2026-12-20T16:53Z,5,Cleveland Browns,CLE,4808839,Isaiah Bond,WR,Out,INACTIVE,Coach's Decision,2026-12-27,Bond (coach's decision) is inactive for Sunday's game against the Giants.
+2026-12-20T17:09:23+00:00,2026-12-20T16:55Z,23,Pittsburgh Steelers,PIT,4714771,Drew Allar,QB,Out,INACTIVE,Coach's Decision,2026-12-27,Allar (coach's decision) is inactive but will operate as the Steelers' emergency third quarterback against the Ravens on Sunday.
+2026-12-20T17:09:23+00:00,2026-12-20T16:56Z,18,New Orleans Saints,NO,4879276,Bryce Lance,WR,Out,INACTIVE,Coach's Decision,2026-12-27,Lance (coach's decision) is inactive for Sunday's game against the Buccaneers.
+2026-12-20T17:09:23+00:00,2026-12-20T16:57Z,23,Pittsburgh Steelers,PIT,5081338,Kaden Wetjen,WR,Out,INACTIVE,Coach's Decision,2026-12-27,Wetjen (coach's decision) is inactive for Sunday's game against the Ravens.
+2026-12-20T17:09:23+00:00,2026-12-20T16:58Z,30,Jacksonville Jaguars,JAX,4360502,Kaevon Merriweather,S,Out,INACTIVE,Foot,2026-12-27,inactive
+2026-12-20T17:09:23+00:00,2026-12-20T16:59Z,23,Pittsburgh Steelers,PIT,5081508,Eli Heidenreich,RB,Out,INACTIVE,Coach's Decision,2026-12-27,Heidenreich (coach's decision) is inactive for Sunday's game against Baltimore.
+2026-12-20T17:09:23+00:00,2026-12-20T17:01Z,9,Green Bay Packers,GB,4430191,Skyy Moore,WR,Active,,,,"Moore (ribs) is active for Sunday's game against the Dolphins, Mike Spofford of the Packers' official site reports."
+2026-12-20T17:09:23+00:00,2026-12-20T17:04Z,9,Green Bay Packers,GB,4683308,Tanner Arkin,TE,Out,INACTIVE,Coach's Decision,2026-12-25,"Arkin (coach's decision) is inactive for Sunday's game against the Dolphins, Mike Spofford of the Packers' official site reports."
