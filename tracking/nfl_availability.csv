@@ -18264,6 +18264,17 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-20T20:24:24+00:00,2026-12-20T20:04Z,14,Los Angeles Rams,LAR,4428550,Omar Speights,LB,Out,INACTIVE,Knee - MCL Sprain,2026-12-25,inactive
 2026-12-20T20:24:24+00:00,2026-12-20T20:04Z,14,Los Angeles Rams,LAR,4685522,Ty Simpson,QB,Out,INACTIVE,Coach's Decision,2026-12-25,inactive
 2026-12-20T20:24:24+00:00,2026-12-20T20:06Z,7,Denver Broncos,DEN,4241820,Sam Ehlinger,QB,Out,INACTIVE,Coach's Decision,2026-12-25,Ehlinger (coach's decision) is inactive but will serve as the Broncos' emergency third quarterback against the Raiders on Sunday.
+2026-12-20T20:39:37+00:00,2026-12-20T20:07Z,13,Las Vegas Raiders,LV,4685978,Darrell Luter Jr.,CB,Out,INACTIVE,Hamstring,2026-12-27,Luter (hamstring) is inactive for Sunday's battle against the Broncos.
+2026-12-20T20:39:37+00:00,2026-12-20T20:08Z,14,Los Angeles Rams,LAR,3122132,Myles Garrett,DE,Active,,,,"Garrett (knee) is active for Sunday's Week 15 game against the Cowboys, Nate Atkins of The Athletic reports."
 2026-12-20T20:24:24+00:00,2026-12-20T20:09Z,5,Cleveland Browns,CLE,4379397,Tyson Campbell,CB,Questionable,QUESTIONABLE,Ankle,2026-12-20,questionable
+2026-12-20T20:39:37+00:00,2026-12-20T20:09Z,7,Denver Broncos,DEN,4039057,Lil'Jordan Humphrey,WR,Out,INACTIVE,Coach's Decision,2026-12-25,Humphrey (coach's decision) is inactive for Sunday's game against the Raiders.
 2026-12-20T20:24:24+00:00,2026-12-20T20:11Z,33,Baltimore Ravens,BAL,3126356,Marlon Humphrey,CB,Questionable,QUESTIONABLE,Concussion,2026-12-20,questionable
+2026-12-20T20:39:37+00:00,2026-12-20T20:13Z,13,Las Vegas Raiders,LV,5150247,Malik Benson,WR,Active,,,,Benson is active for Sunday's Week 15 tilt against Denver.
+2026-12-20T20:39:37+00:00,2026-12-20T20:14Z,6,Dallas Cowboys,DAL,3676833,KaVontae Turpin,WR,Active,,,,"Turpin (toe) is active for Sunday's game against the Rams, Nick Harris of the Fort Worth Star-Telegram reports."
 2026-12-20T20:24:24+00:00,2026-12-20T20:14Z,10,Tennessee Titans,TEN,3120464,John Franklin-Myers,DE,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-27,questionable
+2026-12-20T20:39:37+00:00,2026-12-20T20:15Z,15,Miami Dolphins,MIA,3932335,Zayne Anderson,S,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
+2026-12-20T20:39:37+00:00,2026-12-20T20:17Z,20,New York Jets,NYJ,3134353,Tim Patrick,WR,Out,INACTIVE,Coach's Decision,2026-12-27,Patrick (coach's decision) is inactive for Sunday's game against the Cardinals.
+2026-12-20T20:39:37+00:00,2026-12-20T20:21Z,13,Las Vegas Raiders,LV,4430896,JJ Pegues,DT,Out,INACTIVE,Elbow,2026-12-27,Pegues (elbow) is inactive for Sunday's game against the Broncos.
+2026-12-20T20:39:37+00:00,2026-12-20T20:21Z,14,Los Angeles Rams,LAR,4685522,Ty Simpson,QB,Out,INACTIVE,Coach's Decision,2026-12-25,Simpson (coach's decision) is inactive and working as the Rams' emergency third quarterback Sunday against Dallas.
+2026-12-20T20:39:37+00:00,2026-12-20T20:25Z,33,Baltimore Ravens,BAL,3126356,Marlon Humphrey,CB,Active,,,,
+2026-12-20T20:39:37+00:00,2026-12-20T20:30Z,19,New York Giants,NYG,4373809,Jevon Holland,S,Active,,,,"Holland (shoulder) has returned to Sunday's game against the Browns, Charlotte Carroll of The Athletic reports."

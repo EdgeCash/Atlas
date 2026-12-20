@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-20T20:41:14.066381+00:00",
+      "detail": "market in 19s",
+      "mode": "NFL Sunday",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-20T20:41:13.919016+00:00",
+      "detail": "16 cards, 20 NFL cards, 41 NHL cards, 32 teams, 31 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-20T20:26:12.737225+00:00",
       "detail": "market in 23s",
       "mode": "NFL Sunday",
@@ -1283,24 +1296,11 @@
       "detail": "19 cards, 21 NFL cards, 44 NHL cards, 38 teams, 30 NFL teams",
       "name": "build",
       "ok": true
-    },
-    {
-      "at": "2026-12-19T15:40:27.176046+00:00",
-      "detail": "market in 18s",
-      "mode": "NCAAF Saturday",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-12-19T15:40:27.029829+00:00",
-      "detail": "19 cards, 21 NFL cards, 44 NHL cards, 38 teams, 30 NFL teams",
-      "name": "build",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-20T20:26:12.579063+00:00",
+      "at": "2026-12-20T20:41:13.919016+00:00",
       "detail": "16 cards, 20 NFL cards, 41 NHL cards, 32 teams, 31 NFL teams",
       "name": "build",
       "ok": true
@@ -1312,8 +1312,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-20T20:26:12.737225+00:00",
-      "detail": "market in 23s",
+      "at": "2026-12-20T20:41:14.066381+00:00",
+      "detail": "market in 19s",
       "mode": "NFL Sunday",
       "name": "poll",
       "ok": true
@@ -1327,7 +1327,7 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-20T20:26:12.579063+00:00",
+      "at": "2026-12-20T20:41:13.919016+00:00",
       "detail": "16 cards, 20 NFL cards, 41 NHL cards, 32 teams, 31 NFL teams",
       "name": "build",
       "ok": true
@@ -1339,8 +1339,8 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-20T20:26:12.737225+00:00",
-      "detail": "market in 23s",
+      "at": "2026-12-20T20:41:14.066381+00:00",
+      "detail": "market in 19s",
       "mode": "NFL Sunday",
       "name": "poll",
       "ok": true
