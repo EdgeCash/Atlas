@@ -17779,6 +17779,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-19T15:24:12+00:00,2026-12-19T15:01Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
 2026-12-19T16:24:32+00:00,2026-12-19T16:01Z,18,New Orleans Saints,NO,4426990,Jalen Moreno-Cropper,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
 2026-12-19T16:24:32+00:00,2026-12-19T16:09Z,2,Buffalo Bills,BUF,4362506,Greg Rousseau,LB,Questionable,QUESTIONABLE,Knee,2026-12-19,"Rousseau (knee) is not expected to play in Saturday night's game against the Bears, NFL reporter Jordan Schultz reports."
+2026-12-20T00:09:25+00:00,2026-12-19T16:09Z,2,Buffalo Bills,BUF,4362506,Greg Rousseau,LB,Out,INACTIVE,Knee,2026-12-25,"Rousseau (knee) is not expected to play in Saturday night's game against the Bears, NFL reporter Jordan Schultz reports."
 2026-12-19T17:24:08+00:00,2026-12-19T16:59Z,17,New England Patriots,NE,4240391,Tommy DeVito,QB,Questionable,QUESTIONABLE,Chest,2026-12-21,"DeVito (ribs/chest) was spotted on the field during Saturday's practice session, Mike Reiss of ESPN.com  reports."
 2026-12-19T17:24:08+00:00,2026-12-19T17:05Z,11,Indianapolis Colts,IND,4571557,Spencer Shrader,PK,Active,,,,"The Colts signed Shrader to a contract extension Saturday, JJ Stankevitz of the team's official site reports."
 2026-12-19T17:24:08+00:00,2026-12-19T17:07Z,11,Indianapolis Colts,IND,4240896,Micheal Clemons,DE,Active,,,,
@@ -17847,6 +17848,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-19T22:37:14+00:00,2026-12-19T21:33Z,33,Baltimore Ravens,BAL,4697745,Tyler Loop,PK,Questionable,QUESTIONABLE,Right Groin,2026-12-20,"The Ravens activated Loop (right groin) from injured reserve Saturday, Ryan Mink of the team's official site reports."
 2026-12-19T21:39:29+00:00,2026-12-19T21:33Z,9,Green Bay Packers,GB,4373423,Karl Brooks,DT,Injured Reserve,IR,Knee,2027-01-16,ir
 2026-12-19T22:09:16+00:00,2026-12-19T21:45Z,3,Chicago Bears,CHI,5150662,Hayden Large,TE,Questionable,QUESTIONABLE,Abdomen,2026-12-19,The Bears activated Large (abdomen) from injured reserve Saturday.
+2026-12-20T00:09:25+00:00,2026-12-19T21:45Z,3,Chicago Bears,CHI,5150662,Hayden Large,TE,Active,,,,The Bears activated Large (abdomen) from injured reserve Saturday.
 2026-12-19T22:09:16+00:00,2026-12-19T21:47Z,3,Chicago Bears,CHI,4239094,Coby Bryant,S,Injured Reserve,IR-R,Left Knee Surgery,2026-12-25,Bryant (knee) was not activated from injured reserve and has been ruled out for Saturday's game against Buffalo.
 2026-12-19T22:09:16+00:00,2026-12-19T21:51Z,19,New York Giants,NYG,4566158,Ben Sauls,PK,Active,,,,"The Giants elevated Sauls from the practice squad to the active roster Saturday ahead of Sunday's game versus the Browns, Dan Salomone of the team's official si"
 2026-12-19T22:24:28+00:00,2026-12-19T21:52Z,3,Chicago Bears,CHI,4432595,Ozzy Trapilo,OT,Injured Reserve,IR,Foot,2027-01-16,The Bears placed Trapilo (foot) on injured reserve Saturday.
@@ -17868,3 +17870,18 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-19T23:54:23+00:00,2026-12-19T23:35Z,21,Philadelphia Eagles,PHI,3929630,Saquon Barkley,RB,Out,OUT,Shoulder Stinger,2026-12-24,Barkley (stinger) has been ruled out for the rest of Saturday's game against the Seahawks.
 2026-12-19T23:54:23+00:00,2026-12-19T23:38Z,26,Seattle Seahawks,SEA,4372020,Josh Jobe,CB,Questionable,QUESTIONABLE,Knee,2026-12-25,"Jobe (knee) has been ruled out for Saturday's tilt against the Eagles, John Boyle of the Seahawks' official site reports."
 2026-12-19T23:54:23+00:00,2026-12-19T23:45Z,12,Kansas City Chiefs,KC,4685489,Jaydn Ott,RB,Active,,,,"Ott (illness) doesn't have a designation for Monday's Week 15 matchup against New England, Matt McMullen of the Chiefs' official site reports."
+2026-12-20T00:09:25+00:00,2026-12-19T23:50Z,12,Kansas City Chiefs,KC,4040432,L'Jarius Sneed,CB,Injured Reserve,IR-R,Knee,2026-12-21,"Sneed (knee, IR) is questionable to play Monday against the Patriots, Matt McMullen of the Chiefs' official site reports."
+2026-12-20T00:09:25+00:00,2026-12-19T23:52Z,3,Chicago Bears,CHI,4683553,Austin Booker,DE,Out,INACTIVE,Oblique,2026-12-25,inactive
+2026-12-20T00:09:25+00:00,2026-12-19T23:52Z,3,Chicago Bears,CHI,3916577,Cam Lewis,CB,Out,INACTIVE,Ankle Sprain,2026-12-25,inactive
+2026-12-20T00:09:25+00:00,2026-12-19T23:52Z,3,Chicago Bears,CHI,15168,Case Keenum,QB,Out,INACTIVE,Coach's Decision,2026-12-25,inactive
+2026-12-20T00:09:25+00:00,2026-12-19T23:52Z,3,Chicago Bears,CHI,4429067,Clark Phillips III,CB,Out,INACTIVE,Knee,2026-12-25,inactive
+2026-12-20T00:09:25+00:00,2026-12-19T23:52Z,3,Chicago Bears,CHI,4723086,Colston Loveland,TE,Out,INACTIVE,Left Knee - MCL Sprain,2026-12-25,inactive
+2026-12-20T00:09:25+00:00,2026-12-19T23:52Z,3,Chicago Bears,CHI,4875381,Jordan van den Berg,DT,Out,INACTIVE,Coach's Decision,2026-12-25,inactive
+2026-12-20T00:09:25+00:00,2026-12-19T23:52Z,3,Chicago Bears,CHI,4243315,Salvon Ahmed,RB,Out,INACTIVE,Coach's Decision,2026-12-25,inactive
+2026-12-20T00:09:25+00:00,2026-12-19T23:54Z,2,Buffalo Bills,BUF,5076951,Jalon Kilgore,S,Out,INACTIVE,Coach's Decision,2026-12-25,inactive
+2026-12-20T00:09:25+00:00,2026-12-19T23:54Z,2,Buffalo Bills,BUF,4869533,Jude Bowry,OT,Out,INACTIVE,Coach's Decision,2026-12-25,inactive
+2026-12-20T00:09:25+00:00,2026-12-19T23:54Z,2,Buffalo Bills,BUF,4688552,Keleki Latu,TE,Out,INACTIVE,Thumb,2026-12-25,inactive
+2026-12-20T00:09:25+00:00,2026-12-19T23:54Z,2,Buffalo Bills,BUF,4683153,Skyler Bell,WR,Out,INACTIVE,Coach's Decision,2026-12-25,inactive
+2026-12-20T00:09:25+00:00,2026-12-19T23:54Z,2,Buffalo Bills,BUF,4684527,T.J. Sanders,DT,Out,INACTIVE,Coach's Decision,2026-12-25,inactive
+2026-12-20T00:09:25+00:00,2026-12-19T23:54Z,6,Dallas Cowboys,DAL,4372519,Jashaun Corbin,RB,Active,,,,"The Cowboys elevated Corbin from their practice squad to their active roster Saturday, Jon Machota of The Athletic reports."
+2026-12-20T00:09:25+00:00,2026-12-19T23:57Z,6,Dallas Cowboys,DAL,4685110,Anthony Smith,WR,Active,,,,"Smith was elevated from the Cowboys' practice squad to their active roster Saturday, Jon Machota of The Athletic reports."
