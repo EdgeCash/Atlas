@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:09:21+00:00",
+  "generated_at": "2026-12-20T09:09:21+00:00",
   "atlas_version": "0.1.0",
   "seasons_requested": [
     2018,
@@ -30,78 +30,78 @@
       "sp_plus": {
         "present": true,
         "measured_on": "ratings.home_sp_plus",
-        "non_null": 7580,
-        "rows": 22022,
+        "non_null": 7581,
+        "rows": 22023,
         "coverage": 0.3442
       },
       "talent": {
         "present": true,
         "measured_on": "talent.home_talent",
-        "non_null": 10414,
-        "rows": 22022,
+        "non_null": 10415,
+        "rows": 22023,
         "coverage": 0.4729
       },
       "recruiting": {
         "present": true,
         "measured_on": "talent.home_recruiting_rank",
-        "non_null": 10475,
-        "rows": 22022,
+        "non_null": 10476,
+        "rows": 22023,
         "coverage": 0.4757
       },
       "returning": {
         "present": true,
         "measured_on": "talent.home_returning_production",
-        "non_null": 7579,
-        "rows": 22022,
+        "non_null": 7580,
+        "rows": 22023,
         "coverage": 0.3442
       },
       "coaches": {
         "present": true,
         "measured_on": "talent.home_new_coach",
-        "non_null": 7642,
-        "rows": 22022,
+        "non_null": 7643,
+        "rows": 22023,
         "coverage": 0.347
       },
       "portal": {
         "present": true,
         "measured_on": "talent.home_portal_in",
-        "non_null": 13258,
-        "rows": 22022,
-        "coverage": 0.602
+        "non_null": 13259,
+        "rows": 22023,
+        "coverage": 0.6021
       }
     }
   },
   "tables": {
     "market_lines": {
-      "rows": 22022,
+      "rows": 22023,
       "columns": 13
     },
     "outcomes": {
-      "rows": 22022,
+      "rows": 22023,
       "columns": 7
     },
     "games": {
-      "rows": 22022,
+      "rows": 22023,
       "columns": 29
     },
     "ratings": {
-      "rows": 22022,
+      "rows": 22023,
       "columns": 20
     },
     "efficiency_metrics": {
-      "rows": 22022,
+      "rows": 22023,
       "columns": 36
     },
     "adjusted_efficiency_metrics": {
-      "rows": 22022,
+      "rows": 22023,
       "columns": 111
     },
     "talent": {
-      "rows": 22022,
+      "rows": 22023,
       "columns": 25
     },
     "context": {
-      "rows": 22022,
+      "rows": 22023,
       "columns": 22
     }
   }
