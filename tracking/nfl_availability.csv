@@ -18332,6 +18332,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-20T23:09:16+00:00,2026-12-20T22:47Z,7,Denver Broncos,DEN,2612151,Alex Singleton,LB,Questionable,QUESTIONABLE,Ankle,2026-12-20,questionable
 2026-12-20T23:09:16+00:00,2026-12-20T22:50Z,22,Arizona Cardinals,ARI,4709718,Jayden Williams,OT,Questionable,QUESTIONABLE,Knee,2026-12-27,questionable
 2026-12-20T23:24:16+00:00,2026-12-20T22:53Z,7,Denver Broncos,DEN,2612151,Alex Singleton,LB,Questionable,QUESTIONABLE,Ankle,2026-12-20,"Singleton (ankle) is questionable to return to Sunday's game against the Raiders, Mike Klis of 9News Denver reports."
+2026-12-20T23:54:36+00:00,2026-12-20T22:53Z,7,Denver Broncos,DEN,2612151,Alex Singleton,LB,Active,,,,"Singleton (ankle) is questionable to return to Sunday's game against the Raiders, Mike Klis of 9News Denver reports."
 2026-12-20T23:24:16+00:00,2026-12-20T22:53Z,7,Denver Broncos,DEN,3052885,Mike McGlinchey,OT,Questionable,QUESTIONABLE,Ankle,2026-12-25,"McGlinchey (ankle) has been ruled out for the remainder of the Sunday's contest against the Raiders, Mike Klis of 9News Denver reports."
 2026-12-20T23:24:16+00:00,2026-12-20T22:56Z,22,Arizona Cardinals,ARI,4709718,Jayden Williams,OT,Questionable,QUESTIONABLE,Knee,2026-12-27,Williams (knee) has been ruled out for the remainder of Sunday's game against the Jets.
 2026-12-20T23:09:16+00:00,2026-12-20T22:56Z,1,Atlanta Falcons,ATL,14012,Andy Dalton,QB,Active,,,,Dalton completed 24 of 37 passes for 309 yards and three touchdowns with one interception in Sunday's 22-21 win over the Commanders. He also threw a two-point c
@@ -18343,6 +18344,18 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-20T23:39:24+00:00,2026-12-20T23:19Z,21,Philadelphia Eagles,PHI,4360698,Joe Milton III,QB,Doubtful,DOUBTFUL,Left Ankle Sprain,2026-12-24,"Milton sustained a left high-ankle sprain during Saturday's loss to the Seahawks, putting the rest of his 2026 season in peril, Adam Schefter of ESPN reports."
 2026-12-20T23:39:24+00:00,2026-12-20T23:21Z,5,Cleveland Browns,CLE,5083076,Harold Fannin Jr.,TE,Active,,,,Fannin brought in all seven targets for 113 yards in the Browns' 21-13 loss to the Giants on Sunday.
 2026-12-20T23:39:24+00:00,2026-12-20T23:22Z,1,Atlanta Falcons,ATL,4360248,Kyle Pitts Sr.,TE,Active,,,,Pitts caught six of eight targets for 57 yards and a touchdown in Sunday's 22-21 win over the Commanders.
+2026-12-20T23:54:36+00:00,2026-12-20T23:24Z,22,Arizona Cardinals,ARI,4428512,Kedon Slovis,QB,Out,OUT,Abdomen,2026-12-27,"Slovis (abdomen) has been ruled out for the rest of Sunday's game versus the Jets, Josh Weinfuss of ESPN.com reports."
 2026-12-20T23:39:24+00:00,2026-12-20T23:26Z,19,New York Giants,NYG,4595348,Malik Nabers,WR,Active,,,,Nabers brought in six of eight targets for 94 yards and a touchdown in the Giants' 21-13 win over the Browns on Sunday.
 2026-12-20T23:39:24+00:00,2026-12-20T23:28Z,28,Washington Commanders,WSH,4426348,Jayden Daniels,QB,Active,,,,Daniels completed 15 of 22 passes for 192 yards and two touchdowns with two interceptions in Sunday's 22-21 loss to the Falcons. He added 21 yards on six carrie
 2026-12-20T23:39:24+00:00,2026-12-20T23:30Z,33,Baltimore Ravens,BAL,4429615,Zay Flowers,WR,Active,,,,Flowers caught six of 10 targets for 44 yards in Sunday's 13-13 tie against the Steelers.
+2026-12-20T23:54:36+00:00,2026-12-20T23:32Z,28,Washington Commanders,WSH,4575131,Jacory Croskey-Merritt,RB,Active,,,,Croskey-Merritt carried the ball 12 times for 34 yards in Sunday's 22-21 loss to the Falcons.
+2026-12-20T23:54:36+00:00,2026-12-20T23:36Z,29,Carolina Panthers,CAR,4685472,Tetairoa McMillan,WR,Active,,,,McMillan brought in five of six targets for 171 yards and two touchdowns in the Panthers' 45-20 win over the Bengals on Sunday.
+2026-12-20T23:54:36+00:00,2026-12-20T23:40Z,6,Dallas Cowboys,DAL,4384549,Cobie Durant,CB,Questionable,QUESTIONABLE,Concussion,2026-12-27,questionable
+2026-12-20T23:54:36+00:00,2026-12-20T23:41Z,22,Arizona Cardinals,ARI,3116449,L.J. Collier,DE,Questionable,QUESTIONABLE,Knee,2026-12-27,questionable
+2026-12-20T23:54:36+00:00,2026-12-20T23:53Z,8,Detroit Lions,DET,5081450,Blake Miller,OT,Out,INACTIVE,Left Knee,2027-01-23,inactive
+2026-12-20T23:54:36+00:00,2026-12-20T23:53Z,8,Detroit Lions,DET,2580216,DeAndre Carter,WR,Out,INACTIVE,Abdomen,2026-12-28,inactive
+2026-12-20T23:54:36+00:00,2026-12-20T23:53Z,8,Detroit Lions,DET,4035270,Devin Cochran,OT,Out,INACTIVE,Knee - Meniscus Surgery,2027-02-15,inactive
+2026-12-20T23:54:36+00:00,2026-12-20T23:53Z,8,Detroit Lions,DET,4566092,Ennis Rakestraw Jr.,CB,Out,INACTIVE,Shoulder,2026-12-28,inactive
+2026-12-20T23:54:36+00:00,2026-12-20T23:53Z,8,Detroit Lions,DET,4361529,Isiah Pacheco,RB,Out,INACTIVE,Ankle,2026-12-28,inactive
+2026-12-20T23:54:36+00:00,2026-12-20T23:53Z,8,Detroit Lions,DET,4912274,Sione Vaki,RB,Out,INACTIVE,Concussion Concussion,2026-12-28,inactive
+2026-12-20T23:54:36+00:00,2026-12-20T23:53Z,8,Detroit Lions,DET,4361861,Tyler Lacy,DT,Out,INACTIVE,Shoulder,2026-12-28,inactive
