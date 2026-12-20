@@ -17931,6 +17931,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-20T01:54:00+00:00,2026-12-20T01:34Z,20,New York Jets,NYJ,4373656,Max Mitchell,OT,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,The Jets activated Mitchell (concussion) from injured reserve Saturday.
 2026-12-20T01:54:00+00:00,2026-12-20T01:36Z,12,Kansas City Chiefs,KC,4043041,Jaylon Moore,OT,Questionable,QUESTIONABLE,Ankle,2026-12-21,"Moore (ankle) is listed as questionable for Monday's game against the Patriots, Matt McMullen of the Chiefs' official site reports."
 2026-12-20T01:54:00+00:00,2026-12-20T01:40Z,10,Tennessee Titans,TEN,4429100,Peter Skoronski,G,Questionable,QUESTIONABLE,Hamstring,2026-12-20,"The Titans activated Skoronski (hamstring) from injured reserve Saturday, Jim Wyatt of the team's official site reports."
+2026-12-20T16:54:29+00:00,2026-12-20T01:40Z,10,Tennessee Titans,TEN,4429100,Peter Skoronski,G,Active,,,,"The Titans activated Skoronski (hamstring) from injured reserve Saturday, Jim Wyatt of the team's official site reports."
 2026-12-20T01:54:00+00:00,2026-12-20T01:42Z,30,Jacksonville Jaguars,JAX,4362260,Carter Bradley,QB,Active,,,,The Jaguars elevated Bradley from the practice squad to the active roster Saturday.
 2026-12-20T01:54:00+00:00,2026-12-20T01:44Z,2,Buffalo Bills,BUF,4432715,Landon Jackson,DE,Questionable,QUESTIONABLE,Head,2026-12-19,Jackson (head) is questionable to return to Saturday's game against the Bears.
 2026-12-20T02:09:17+00:00,2026-12-20T01:45Z,21,Philadelphia Eagles,PHI,4360698,Joe Milton III,QB,Questionable,QUESTIONABLE,Left Ankle,2026-12-24,"Milton said after Saturday's loss to Seattle that nothing is broken, but he's in significant pain and expects to know more about his ankle injury Sunday, EJ Smi"
@@ -17978,9 +17979,11 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-20T13:09:29+00:00,2026-12-20T12:49Z,28,Washington Commanders,WSH,5081432,Antonio Williams,WR,Questionable,QUESTIONABLE,Right Knee - Meniscus Surgery,2026-12-20,"Williams (knee) is considered ""likely to play"" Sunday against the Falcons, according to  Ian Rapoport of NFL Network."
 2026-12-20T13:24:16+00:00,2026-12-20T13:00Z,6,Dallas Cowboys,DAL,4242355,Jake Ferguson,TE,Questionable,QUESTIONABLE,Left Knee - MCL Sprain,2026-12-20,"Ferguson (knee/ankle) ""is not a slam dunk"" to play Sunday against the Rams, according to Jeremy Fowler of ESPN.com."
 2026-12-20T13:24:16+00:00,2026-12-20T13:10Z,4,Cincinnati Bengals,CIN,3116389,Samaje Perine,RB,Questionable,QUESTIONABLE,Hip,2026-12-20,"Perine (hip) is ""trending positively"" ahead of Sunday's game against the Panthers, per Jeremy Fowler of ESPN.com."
+2026-12-20T16:54:29+00:00,2026-12-20T13:10Z,4,Cincinnati Bengals,CIN,3116389,Samaje Perine,RB,Active,,,,"Perine (hip) is ""trending positively"" ahead of Sunday's game against the Panthers, per Jeremy Fowler of ESPN.com."
 2026-12-20T13:54:39+00:00,2026-12-20T13:26Z,22,Arizona Cardinals,ARI,4430841,Carson Beck,QB,Questionable,QUESTIONABLE,Back Spasms,2026-12-20,"Beck (back) is expected to be available to serve as the backup to Kedon Slovis in Sunday's game against the Jets, Ian Rapoport of NFL Network reports."
 2026-12-20T14:24:35+00:00,2026-12-20T14:16Z,27,Tampa Bay Buccaneers,TB,4596448,Bucky Irving,RB,Out,OUT,Right Ankle,2026-12-27,"The Buccaneers are leaving the door open for Irving (ankle/personal) to return before the end of the season, but the organization's main focus is on providing s"
 2026-12-20T15:24:25+00:00,2026-12-20T15:15Z,34,Houston Texans,HOU,4372030,Christian Barmore,DT,Questionable,QUESTIONABLE,Knee,2026-12-20,"Barmore (knee) is listed as questionable but is expected to make his Texans debut Sunday against the Jaguars, Ian Rapoport of NFL Network reports."
+2026-12-20T16:54:29+00:00,2026-12-20T15:15Z,34,Houston Texans,HOU,4372030,Christian Barmore,DT,Active,,,,"Barmore (knee) is listed as questionable but is expected to make his Texans debut Sunday against the Jaguars, Ian Rapoport of NFL Network reports."
 2026-12-20T15:54:13+00:00,2026-12-20T15:36Z,2,Buffalo Bills,BUF,4385690,Dalton Kincaid,TE,Active,,,,Kincaid caught one of four targets for six yards during the Bills' 34-28 win over the Bears on Saturday.
 2026-12-20T15:54:13+00:00,2026-12-20T15:42Z,2,Buffalo Bills,BUF,4635008,Keon Coleman,WR,Active,,,,Coleman caught three of six targets for 23 yards and a touchdown during the Bills' 34-28 win over the Bears on Saturday.
 2026-12-20T16:09:07+00:00,2026-12-20T15:56Z,33,Baltimore Ravens,BAL,4426372,Adisa Isaac,LB,Active,,,,"The Ravens signed Isaac (hamstring) from the practice squad to the active roster Saturday, Ryan Mink of the team's official site reports."
@@ -17991,15 +17994,51 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-20T16:39:27+00:00,2026-12-20T16:19Z,2,Buffalo Bills,BUF,3915411,Ty Johnson,RB,Active,,,,Johnson brought in both of his targets for 24 yards during the Bills' 34-28 win over the Bears on Saturday.
 2026-12-20T16:39:27+00:00,2026-12-20T16:22Z,3,Chicago Bears,CHI,17427,Cairo Santos,PK,Active,,,,Santos missed his sole field-goal attempt but made all four of the Bears' PATs in Sunday's 34-28 loss to the Bills.
 2026-12-20T16:39:27+00:00,2026-12-20T16:23Z,2,Buffalo Bills,BUF,3930086,Dawson Knox,TE,Active,,,,Knox failed to haul in his lone target during the Bills' 34-28 win over the Bears on Saturday.
+2026-12-20T16:54:29+00:00,2026-12-20T16:27Z,3,Chicago Bears,CHI,2973405,Kalif Raymond,WR,Active,,,,Raymond caught three of six targets for 46 yards during the Bears' 34-28 loss to the Bills on Saturday.
+2026-12-20T16:54:29+00:00,2026-12-20T16:32Z,33,Baltimore Ravens,BAL,4565311,Aeneas Peebles,DT,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:32Z,33,Baltimore Ravens,BAL,4685736,Emery Jones Jr.,OT,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:32Z,33,Baltimore Ravens,BAL,15846,John Jenkins,DT,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:32Z,33,Baltimore Ravens,BAL,4694334,Keyon Martin,CB,Out,INACTIVE,Concussion Concussion,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:32Z,33,Baltimore Ravens,BAL,4601278,Nate Wiggins,CB,Out,INACTIVE,Concussion Concussion,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:32Z,33,Baltimore Ravens,BAL,2969961,Rayshawn Jenkins,S,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:33Z,33,Baltimore Ravens,BAL,4683188,Mike Green,LB,Active,,,,
+2026-12-20T16:54:29+00:00,2026-12-20T16:33Z,33,Baltimore Ravens,BAL,4697745,Tyler Loop,PK,Active,,,,Loop (groin) is active for Sunday's game against the Steelers.
 2026-12-20T16:39:27+00:00,2026-12-20T16:34Z,5,Cleveland Browns,CLE,4832800,Denzel Boston,WR,Active,,,,
+2026-12-20T16:54:29+00:00,2026-12-20T16:34Z,34,Houston Texans,HOU,4429693,Aireontae Ersery,OT,Active,,,,
+2026-12-20T16:54:29+00:00,2026-12-20T16:34Z,34,Houston Texans,HOU,4242227,Ed Ingram,G,Out,INACTIVE,Ankle,2026-12-24,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:34Z,34,Houston Texans,HOU,4033812,Jake Hansen,LB,Out,INACTIVE,Back,2026-12-24,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:34Z,34,Houston Texans,HOU,4360189,Logan Hall,DE,Out,INACTIVE,Knee,2026-12-20,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:34Z,34,Houston Texans,HOU,4695705,Marlin Klein,TE,Out,INACTIVE,Concussion Concussion,2026-12-24,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:34Z,34,Houston Texans,HOU,3043109,Trent Brown,OT,Active,,,,
+2026-12-20T16:54:29+00:00,2026-12-20T16:34Z,34,Houston Texans,HOU,3045474,Wyatt Teller,G,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:35Z,18,New Orleans Saints,NO,4430379,Asim Richards,OT,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
 2026-12-20T16:39:27+00:00,2026-12-20T16:35Z,18,New Orleans Saints,NO,4698597,Barion Brown,WR,Out,INACTIVE,Left Knee,2026-12-27,inactive
 2026-12-20T16:39:27+00:00,2026-12-20T16:35Z,18,New Orleans Saints,NO,4879276,Bryce Lance,WR,Out,INACTIVE,Coach's Decision,,inactive
 2026-12-20T16:39:27+00:00,2026-12-20T16:35Z,18,New Orleans Saints,NO,4429568,Martin Emerson Jr.,CB,Out,INACTIVE,Shin,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:35Z,18,New Orleans Saints,NO,4076951,Nathan Shepherd,DT,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:35Z,18,New Orleans Saints,NO,4241993,Pete Werner,LB,Out,INACTIVE,Hamstring,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:35Z,18,New Orleans Saints,NO,4360689,Tyler Shough,QB,Out,INACTIVE,Right Shoulder - AC Joint Sprain,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:36Z,4,Cincinnati Bengals,CIN,4689117,Brian Parker II,OT,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:36Z,4,Cincinnati Bengals,CIN,4879478,Jacob Bayer,C,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:36Z,4,Cincinnati Bengals,CIN,3125356,Jalen Davis,CB,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:36Z,4,Cincinnati Bengals,CIN,5081542,Landon Robinson,DT,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:36Z,4,Cincinnati Bengals,CIN,4690070,Mitchell Tinsley,WR,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:36Z,5,Cleveland Browns,CLE,4808839,Isaiah Bond,WR,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:36Z,5,Cleveland Browns,CLE,5150249,Justin Jefferson,LB,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:36Z,5,Cleveland Browns,CLE,4600415,Mike Hall Jr.,DT,Out,INACTIVE,Concussion Concussion,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:36Z,5,Cleveland Browns,CLE,4816090,Parker Brailsford,C,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:36Z,5,Cleveland Browns,CLE,4685702,Quinshon Judkins,RB,Out,INACTIVE,Concussion Concussion,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:36Z,5,Cleveland Browns,CLE,4431325,Taylen Green,QB,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:36Z,5,Cleveland Browns,CLE,4698598,Toriano Pride Jr.,CB,Out,INACTIVE,Coach's Decision,,inactive
 2026-12-20T16:39:27+00:00,2026-12-20T16:36Z,15,Miami Dolphins,MIA,4429435,Brady Cook,QB,Out,INACTIVE,Coach's Decision,,inactive
 2026-12-20T16:39:27+00:00,2026-12-20T16:36Z,15,Miami Dolphins,MIA,4362135,Christian Haynes,G,Out,INACTIVE,Coach's Decision,,inactive
 2026-12-20T16:39:27+00:00,2026-12-20T16:36Z,15,Miami Dolphins,MIA,4431664,Dante Trader Jr.,S,Out,INACTIVE,Groin,2026-12-20,inactive
 2026-12-20T16:39:27+00:00,2026-12-20T16:36Z,15,Miami Dolphins,MIA,4875079,Marcellas Dial Jr.,CB,Out,INACTIVE,Coach's Decision,,inactive
 2026-12-20T16:39:27+00:00,2026-12-20T16:36Z,15,Miami Dolphins,MIA,3932335,Zayne Anderson,S,Active,,,,
+2026-12-20T16:54:29+00:00,2026-12-20T16:36Z,18,New Orleans Saints,NO,4361194,Isaiah Stalbird,LB,Active,,,,
+2026-12-20T16:54:29+00:00,2026-12-20T16:36Z,18,New Orleans Saints,NO,3124890,Kaden Elliss,LB,Active,,,,
+2026-12-20T16:54:29+00:00,2026-12-20T16:37Z,28,Washington Commanders,WSH,5081432,Antonio Williams,WR,Active,,,,"Williams (knee) is active for Sunday's game against the Falcons, Zach Selby of the Commanders' official site reports."
+2026-12-20T16:54:29+00:00,2026-12-20T16:38Z,15,Miami Dolphins,MIA,4711533,Ollie Gordon II,RB,Out,INACTIVE,Left Ankle Soreness,2026-12-27,Gordon (ankle) is inactive for Sunday's game against the Packers.
 2026-12-20T16:39:27+00:00,2026-12-20T16:39Z,9,Green Bay Packers,GB,4242390,Aaron Banks,G,Out,INACTIVE,Elbow,2026-12-20,inactive
 2026-12-20T16:39:27+00:00,2026-12-20T16:39Z,9,Green Bay Packers,GB,5076652,Brandon Cisse,CB,Out,INACTIVE,Left Ankle Sprain,2026-12-25,inactive
 2026-12-20T16:39:27+00:00,2026-12-20T16:39Z,9,Green Bay Packers,GB,4360887,Donovan Jennings,G,Out,INACTIVE,Coach's Decision,,inactive
@@ -18015,3 +18054,63 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-20T16:39:27+00:00,2026-12-20T16:39Z,30,Jacksonville Jaguars,JAX,4576129,Jalen McLeod,LB,Out,INACTIVE,Concussion Concussion,2026-12-27,inactive
 2026-12-20T16:39:27+00:00,2026-12-20T16:39Z,30,Jacksonville Jaguars,JAX,4360502,Kaevon Merriweather,S,Out,INACTIVE,Foot,2026-12-27,inactive
 2026-12-20T16:39:27+00:00,2026-12-20T16:39Z,30,Jacksonville Jaguars,JAX,4360310,Trevor Lawrence,QB,Out,INACTIVE,Concussion Concussion,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:40Z,33,Baltimore Ravens,BAL,4685526,Adam Randall,RB,Out,INACTIVE,Coach's Decision,2026-12-27,Randall (coach's decision) is inactive for Sunday's game against the Steelers.
+2026-12-20T16:54:29+00:00,2026-12-20T16:40Z,23,Pittsburgh Steelers,PIT,4714771,Drew Allar,QB,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:40Z,23,Pittsburgh Steelers,PIT,5081508,Eli Heidenreich,RB,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:40Z,23,Pittsburgh Steelers,PIT,4240759,Esezi Otomewo,DT,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:40Z,23,Pittsburgh Steelers,PIT,4431590,Jack Sawyer,LB,Out,INACTIVE,Knee,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:40Z,23,Pittsburgh Steelers,PIT,5081338,Kaden Wetjen,WR,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:40Z,23,Pittsburgh Steelers,PIT,3932886,Sean Murphy-Bunting,CB,Out,INACTIVE,Quadriceps,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:40Z,28,Washington Commanders,WSH,4432722,Athan Kaliakmanis,QB,Out,INACTIVE,Coach's Decision,2026-12-26,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:40Z,28,Washington Commanders,WSH,3929865,Charles Omenihu,DE,Out,INACTIVE,Calf,2026-12-26,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:40Z,28,Washington Commanders,WSH,5153070,Esa Pole,OT,Out,INACTIVE,Coach's Decision,2026-12-26,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:40Z,28,Washington Commanders,WSH,2971586,Fabian Moreau,CB,Out,INACTIVE,Coach's Decision,2026-12-26,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:40Z,28,Washington Commanders,WSH,5151317,Robert Henry Jr.,RB,Out,INACTIVE,Coach's Decision,2026-12-26,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:40Z,28,Washington Commanders,WSH,4262199,Sam Cosmi,G,Active,,,,
+2026-12-20T16:54:29+00:00,2026-12-20T16:40Z,28,Washington Commanders,WSH,4605488,Tanoa Togiai,G,Out,INACTIVE,Coach's Decision,2026-12-26,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:41Z,29,Carolina Panthers,CAR,2576925,Darren Waller,TE,Out,INACTIVE,Knee Soreness,2026-12-20,"Waller (knee) is listed as inactive Sunday against the Bengals, Darin Gantt of the Panthers' official site reports."
+2026-12-20T16:54:29+00:00,2026-12-20T16:41Z,10,Tennessee Titans,TEN,4710661,Chandler Zavala,G,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:41Z,10,Tennessee Titans,TEN,4431426,Corey Thornton,CB,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:41Z,10,Tennessee Titans,TEN,4429007,DeMonte Capehart,DT,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:41Z,10,Tennessee Titans,TEN,4431437,JC Latham,OT,Active,,,,
+2026-12-20T16:54:29+00:00,2026-12-20T16:41Z,10,Tennessee Titans,TEN,4426698,Tatum Bethune,LB,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:41Z,10,Tennessee Titans,TEN,4367828,Truman Jones,DE,Out,INACTIVE,Hamstring,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:42Z,29,Carolina Panthers,CAR,4362647,Damien Lewis,G,Active,,,,
+2026-12-20T16:54:29+00:00,2026-12-20T16:42Z,29,Carolina Panthers,CAR,4243256,Devin Lloyd,LB,Out,INACTIVE,Groin Strain,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:42Z,29,Carolina Panthers,CAR,4428993,Haynes King,QB,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:42Z,29,Carolina Panthers,CAR,4036063,Patrick Jones II,LB,Out,INACTIVE,Ankle,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:42Z,29,Carolina Panthers,CAR,4874515,Sam Hecht,C,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:42Z,29,Carolina Panthers,CAR,4431077,TeRah Edwards,DT,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:43Z,34,Houston Texans,HOU,4429022,Kayshon Boutte,WR,Out,INACTIVE,Coach's Decision,2026-12-24,Boutte (coach's decision) is inactive for Sunday's game against the Jaguars.
+2026-12-20T16:54:29+00:00,2026-12-20T16:43Z,11,Indianapolis Colts,IND,3843843,Arden Key,DE,Out,INACTIVE,Ankle,2026-12-26,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:43Z,11,Indianapolis Colts,IND,4722908,Drew Ogletree,TE,Out,INACTIVE,Knee,2026-12-26,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:43Z,11,Indianapolis Colts,IND,4696488,Easton Kilty,G,Out,INACTIVE,Coach's Decision,2026-12-26,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:43Z,11,Indianapolis Colts,IND,4695991,Johnathan Edwards,CB,Active,,,,
+2026-12-20T16:54:29+00:00,2026-12-20T16:43Z,11,Indianapolis Colts,IND,4685970,Kenneth Harris,CB,Out,INACTIVE,Coach's Decision,2026-12-26,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:43Z,11,Indianapolis Colts,IND,4039034,Shane Buechele,QB,Out,INACTIVE,Coach's Decision,2026-12-26,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:43Z,11,Indianapolis Colts,IND,4692033,Tim Smith,DT,Out,INACTIVE,Coach's Decision,2026-12-26,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:43Z,11,Indianapolis Colts,IND,4570577,Wanya Morris,OT,Out,INACTIVE,Coach's Decision,2026-12-26,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:43Z,19,New York Giants,NYG,4040655,Darnell Mooney,WR,Out,INACTIVE,Knee,2026-12-28,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:43Z,19,New York Giants,NYG,5082424,Dominic Zvada,PK,Out,INACTIVE,Coach's Decision,2026-12-28,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:43Z,19,New York Giants,NYG,4870914,Francis Mauigoa,OT,Out,INACTIVE,Shoulder,2026-12-28,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:43Z,19,New York Giants,NYG,5082353,J.C. Davis,OT,Out,INACTIVE,Coach's Decision,2026-12-28,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:43Z,19,New York Giants,NYG,4334405,Tavierre Thomas,S,Out,INACTIVE,Coach's Decision,2026-12-28,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:43Z,19,New York Giants,NYG,13976,Von Miller,LB,Out,INACTIVE,Coach's Decision,2026-12-28,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:44Z,1,Atlanta Falcons,ATL,4431194,Billy Bowman Jr.,CB,Out,INACTIVE,Hamstring,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:44Z,1,Atlanta Falcons,ATL,4685590,Cameron Williams,OT,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:44Z,1,Atlanta Falcons,ATL,4567111,DeMarcco Hellams,S,Active,,,,
+2026-12-20T16:54:29+00:00,2026-12-20T16:44Z,1,Atlanta Falcons,ATL,5344782,Jack Strand,QB,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:44Z,1,Atlanta Falcons,ATL,4685477,Jam Miller,RB,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:44Z,1,Atlanta Falcons,ATL,3128303,Josh Woods,LB,Active,,,,
+2026-12-20T16:54:29+00:00,2026-12-20T16:44Z,1,Atlanta Falcons,ATL,4376288,LaCale London,DE,Active,,,,
+2026-12-20T16:54:29+00:00,2026-12-20T16:44Z,1,Atlanta Falcons,ATL,3917914,Olamide Zaccheaus,WR,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:44Z,1,Atlanta Falcons,ATL,4575860,Robert Longerbeam,CB,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:44Z,27,Tampa Bay Buccaneers,TB,3043107,Alex Anzalone,LB,Active,,,,
+2026-12-20T16:54:29+00:00,2026-12-20T16:44Z,27,Tampa Bay Buccaneers,TB,4034790,Antoine Winfield Jr.,S,Out,INACTIVE,Ankle,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:44Z,27,Tampa Bay Buccaneers,TB,4596448,Bucky Irving,RB,Out,INACTIVE,Right Ankle Sprain,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:44Z,27,Tampa Bay Buccaneers,TB,3120590,Easton Stick,QB,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:44Z,27,Tampa Bay Buccaneers,TB,4690795,Elijah Roberts,DE,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:44Z,27,Tampa Bay Buccaneers,TB,3915777,Justin Skule,OT,Out,INACTIVE,Calf,2026-12-27,inactive
+2026-12-20T16:54:29+00:00,2026-12-20T16:46Z,15,Miami Dolphins,MIA,4242512,Malik Willis,QB,Active,,,,Willis (groin) is officially listed as active for Sunday's game against the Packers.
+2026-12-20T16:54:29+00:00,2026-12-20T16:48Z,15,Miami Dolphins,MIA,4685246,Kaytron Allen,RB,Active,,,,"Allen and Jaylen Wright will lead the Dolphins' backfield against the Packers on Sunday due to the absence of Ollie Gordon (ankle), Marcel Louis-Jacques of ESPN"
+2026-12-20T16:54:29+00:00,2026-12-20T16:50Z,15,Miami Dolphins,MIA,4682745,Jaylen Wright,RB,Active,,,,"Ollie Gordon (ankle) is inactive for Sunday's game against the Packers, which leaves Wright and Allen as the Dolphins' top options out of the backfield, Marcel "
