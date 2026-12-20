@@ -1645,3 +1645,6 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-19T22:37:14+00:00,2026-12-19T22:27Z,23,Washington Capitals,WSH,2563054,Boone Jenner,C,Injured Reserve,IR,Right Finger Surgery,2027-01-12,ir
 2026-12-19T23:09:09+00:00,2026-12-19T22:53Z,19,St. Louis Blues,STL,3042081,Pavel Buchnevich,LW,Out,OUT,Lower Body,2026-12-21,out
 2026-12-20T00:09:25+00:00,2026-12-19T23:53Z,9,Dallas Stars,DAL,5052,Tyler Myers,D,Out,OUT,Lower Body,2026-12-20,"Myers (lower body) is expected to miss Saturday's game against Dallas, per Mike Heika of the Stars' official site."
+2026-12-20T02:53:54+00:00,2026-12-20T02:31Z,9,Dallas Stars,DAL,3899938,Mikko Rantanen,RW,Day-To-Day,Day-To-Day,Upper Body,2026-12-20,day-to-day
+2026-12-20T02:53:54+00:00,2026-12-20T02:35Z,9,Dallas Stars,DAL,4352800,Nils Lundkvist,D,Day-To-Day,Day-To-Day,Undisclosed,2026-12-20,day-to-day
+2026-12-20T02:53:54+00:00,2026-12-20T02:42Z,28,Winnipeg Jets,WPG,4268767,Stuart Skinner,G,Day-To-Day,Day-To-Day,Undisclosed,2026-12-20,day-to-day
