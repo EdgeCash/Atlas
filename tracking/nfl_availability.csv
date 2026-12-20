@@ -18228,7 +18228,42 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-20T20:09:36+00:00,2026-12-20T19:48Z,15,Miami Dolphins,MIA,4819257,Jonah Savaiinaea,G,Questionable,QUESTIONABLE,Ankle,2026-12-20,Savaiinaea is dealing with an ankle injury and is questionable to return to Sunday's game against Green Bay.
 2026-12-20T19:54:36+00:00,2026-12-20T19:49Z,28,Washington Commanders,WSH,4575131,Jacory Croskey-Merritt,RB,Active,,,,
 2026-12-20T20:09:36+00:00,2026-12-20T19:50Z,20,New York Jets,NYJ,4045299,Marcelino McCrary-Ball,LB,Active,,,,McCrary-Ball (ankle) is active for Sunday's game against the Cardinals.
+2026-12-20T20:24:24+00:00,2026-12-20T19:52Z,28,Washington Commanders,WSH,4575131,Jacory Croskey-Merritt,RB,Active,,,,"Croskey-Merritt was evaluated for a concussion and cleared to return to Sunday's game against the Falcons, John Keim of ESPN.com reports."
 2026-12-20T20:09:36+00:00,2026-12-20T19:53Z,18,New Orleans Saints,NO,3124890,Kaden Elliss,LB,Questionable,QUESTIONABLE,Knee,2026-12-27,Elliss (knee) has been ruled out for the remainder of Sunday's game against the Buccaneers.
+2026-12-20T20:24:24+00:00,2026-12-20T19:54Z,22,Arizona Cardinals,ARI,11394,Josh Johnson,QB,Out,INACTIVE,Coach's Decision,2026-12-27,"Johnson (coach's decision) is inactive and serving as Arizona's emergency third quarterback Sunday versus the Jets, Darren Urban of the Cardinals' official site"
 2026-12-20T20:09:36+00:00,2026-12-20T19:54Z,10,Tennessee Titans,TEN,4871023,Carnell Tate,WR,Out,OUT,Ankle,2026-12-27,"Tate (ankle) has been ruled out for the rest of Sunday's game against the Colts, Paul Kuharsky of PaulKuharsky.com reports."
 2026-12-20T20:09:36+00:00,2026-12-20T19:56Z,6,Dallas Cowboys,DAL,4242355,Jake Ferguson,TE,Out,INACTIVE,Left Knee - MCL Sprain,2026-12-27,inactive
+2026-12-20T20:24:24+00:00,2026-12-20T19:57Z,6,Dallas Cowboys,DAL,4242355,Jake Ferguson,TE,Out,INACTIVE,Left Knee - MCL Sprain,2026-12-27,"Ferguson (knee/ankle) is listed as inactive Sunday at the Rams, Nick Harris of the Fort Worth Star-Telegram reports."
+2026-12-20T20:24:24+00:00,2026-12-20T19:58Z,22,Arizona Cardinals,ARI,4374045,Teagan Quitoriano,TE,Out,INACTIVE,Hamstring,2026-12-27,"Quitoriano (hamstring) is inactive for Sunday's Week 15 battle against the Jets, Darren Urban of the Cardinals' official site reports."
+2026-12-20T20:24:24+00:00,2026-12-20T19:58Z,7,Denver Broncos,DEN,5159802,Dallen Bentley,TE,Out,INACTIVE,Coach's Decision Abrasion,2026-12-25,inactive
+2026-12-20T20:24:24+00:00,2026-12-20T19:58Z,7,Denver Broncos,DEN,4040608,Jonathon Cooper,LB,Out,INACTIVE,Ankle,2026-12-25,inactive
+2026-12-20T20:24:24+00:00,2026-12-20T19:58Z,7,Denver Broncos,DEN,4868598,Kage Casey,OT,Out,INACTIVE,Coach's Decision,2026-12-25,inactive
+2026-12-20T20:24:24+00:00,2026-12-20T19:58Z,7,Denver Broncos,DEN,4039007,Taylor Rapp,S,Out,INACTIVE,Coach's Decision,2026-12-25,inactive
+2026-12-20T20:24:24+00:00,2026-12-20T19:58Z,13,Las Vegas Raiders,LV,5155825,Carter Runyon,TE,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T20:24:24+00:00,2026-12-20T19:58Z,13,Las Vegas Raiders,LV,4682488,Dalton Johnson,S,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T20:24:24+00:00,2026-12-20T19:58Z,13,Las Vegas Raiders,LV,4685978,Darrell Luter Jr.,CB,Out,INACTIVE,Hamstring,2026-12-27,inactive
+2026-12-20T20:24:24+00:00,2026-12-20T19:58Z,13,Las Vegas Raiders,LV,4432775,Dont'e Thornton Jr.,WR,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T20:24:24+00:00,2026-12-20T19:58Z,13,Las Vegas Raiders,LV,4430896,JJ Pegues,DT,Out,INACTIVE,Elbow,2026-12-27,inactive
+2026-12-20T20:24:24+00:00,2026-12-20T19:58Z,13,Las Vegas Raiders,LV,4431623,Trey Zuhn III,C,Active,,,,
+2026-12-20T20:24:24+00:00,2026-12-20T19:59Z,6,Dallas Cowboys,DAL,4595352,Alijah Clark,S,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T20:24:24+00:00,2026-12-20T19:59Z,6,Dallas Cowboys,DAL,4808759,Camden Brown,WR,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T20:24:24+00:00,2026-12-20T19:59Z,6,Dallas Cowboys,DAL,4362066,Elijah Klein,G,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T20:24:24+00:00,2026-12-20T19:59Z,6,Dallas Cowboys,DAL,4429249,Justin Barron,LB,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T20:24:24+00:00,2026-12-20T19:59Z,6,Dallas Cowboys,DAL,3676833,KaVontae Turpin,WR,Active,,,,
+2026-12-20T20:24:24+00:00,2026-12-20T20:01Z,30,Jacksonville Jaguars,JAX,4360964,Daniel Faalele,G,Questionable,QUESTIONABLE,Ankle,2026-12-20,questionable
+2026-12-20T20:24:24+00:00,2026-12-20T20:03Z,13,Las Vegas Raiders,LV,4603186,Jack Bech,WR,Out,INACTIVE,Concussion Concussion,2026-12-27,Bech (concussion/neck) is inactive for Sunday's game against the Broncos.
+2026-12-20T20:24:24+00:00,2026-12-20T20:03Z,13,Las Vegas Raiders,LV,4043169,Jeremy Chinn,S,Active,,,,"Chinn (back/illness) is active for Sunday's game against the Broncos, Ryan McFadden of ESPN.com reports."
 2026-12-20T20:09:36+00:00,2026-12-20T20:03Z,19,New York Giants,NYG,4373809,Jevon Holland,S,Active,,,,
+2026-12-20T20:24:24+00:00,2026-12-20T20:04Z,22,Arizona Cardinals,ARI,5099542,Wydett Williams Jr.,S,Out,INACTIVE,Knee,2026-12-27,"Williams (knee) is inactive for Sunday's matchup versus the Jets, Darren Urban of the Cardinals' official site reports."
+2026-12-20T20:24:24+00:00,2026-12-20T20:04Z,14,Los Angeles Rams,LAR,4431342,Brennan Presley,WR,Out,INACTIVE,Coach's Decision,2026-12-25,inactive
+2026-12-20T20:24:24+00:00,2026-12-20T20:04Z,14,Los Angeles Rams,LAR,4362294,Desjuan Johnson,DE,Out,INACTIVE,Coach's Decision,2026-12-25,inactive
+2026-12-20T20:24:24+00:00,2026-12-20T20:04Z,14,Los Angeles Rams,LAR,4572371,Josh Wallace,CB,Out,INACTIVE,Hamstring,2026-12-25,inactive
+2026-12-20T20:24:24+00:00,2026-12-20T20:04Z,14,Los Angeles Rams,LAR,4240123,Larrell Murchison,DE,Out,INACTIVE,Coach's Decision,2026-12-25,inactive
+2026-12-20T20:24:24+00:00,2026-12-20T20:04Z,14,Los Angeles Rams,LAR,5082391,Maximus Pulley,S,Out,INACTIVE,Coach's Decision,2026-12-25,inactive
+2026-12-20T20:24:24+00:00,2026-12-20T20:04Z,14,Los Angeles Rams,LAR,3122132,Myles Garrett,DE,Active,,,,
+2026-12-20T20:24:24+00:00,2026-12-20T20:04Z,14,Los Angeles Rams,LAR,4428550,Omar Speights,LB,Out,INACTIVE,Knee - MCL Sprain,2026-12-25,inactive
+2026-12-20T20:24:24+00:00,2026-12-20T20:04Z,14,Los Angeles Rams,LAR,4685522,Ty Simpson,QB,Out,INACTIVE,Coach's Decision,2026-12-25,inactive
+2026-12-20T20:24:24+00:00,2026-12-20T20:06Z,7,Denver Broncos,DEN,4241820,Sam Ehlinger,QB,Out,INACTIVE,Coach's Decision,2026-12-25,Ehlinger (coach's decision) is inactive but will serve as the Broncos' emergency third quarterback against the Raiders on Sunday.
+2026-12-20T20:24:24+00:00,2026-12-20T20:09Z,5,Cleveland Browns,CLE,4379397,Tyson Campbell,CB,Questionable,QUESTIONABLE,Ankle,2026-12-20,questionable
+2026-12-20T20:24:24+00:00,2026-12-20T20:11Z,33,Baltimore Ravens,BAL,3126356,Marlon Humphrey,CB,Questionable,QUESTIONABLE,Concussion,2026-12-20,questionable
+2026-12-20T20:24:24+00:00,2026-12-20T20:14Z,10,Tennessee Titans,TEN,3120464,John Franklin-Myers,DE,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-27,questionable
