@@ -17963,6 +17963,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-20T03:39:40+00:00,2026-12-20T03:07Z,3,Chicago Bears,CHI,4954445,Dillon Thieneman,S,Out,OUT,Concussion,2026-12-25,Thieneman (concussion) has been ruled out for the rest of Saturday's game against the Bills.
 2026-12-20T05:39:03+00:00,2026-12-20T03:07Z,3,Chicago Bears,CHI,4954445,Dillon Thieneman,S,Questionable,QUESTIONABLE,Concussion,2026-12-25,Thieneman (concussion) has been ruled out for the rest of Saturday's game against the Bills.
 2026-12-20T03:39:40+00:00,2026-12-20T03:16Z,3,Chicago Bears,CHI,4242402,Elijah Hicks,S,Questionable,QUESTIONABLE,Toe,2026-12-19,Hicks (toe) is questionable to return to Sunday's game against the Bills.
+2026-12-20T21:54:20+00:00,2026-12-20T03:16Z,3,Chicago Bears,CHI,4242402,Elijah Hicks,S,Doubtful,DOUBTFUL,Toe,2026-12-25,Hicks (toe) is questionable to return to Sunday's game against the Bills.
 2026-12-20T04:24:16+00:00,2026-12-20T04:14Z,13,Las Vegas Raiders,LV,4043169,Jeremy Chinn,S,Questionable,QUESTIONABLE,Back,2026-12-20,"Chinn was added to the injury report Saturday due to a back injury and an illness, and he's been deemed questionable to play Sunday against Denver, Sam Warren o"
 2026-12-20T04:54:03+00:00,2026-12-20T04:39Z,3,Chicago Bears,CHI,4954445,Dillon Thieneman,S,Questionable,QUESTIONABLE,Concussion,2026-12-25,questionable
 2026-12-20T05:24:22+00:00,2026-12-20T05:14Z,2,Buffalo Bills,BUF,3918298,Josh Allen,QB,Active,,,,Allen completed 17 of 28 passes for 296 yards with four touchdowns and one interception while adding seven rushes for 47 yards in the Bills' 34-28 win over the 
@@ -18279,6 +18280,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-20T20:39:37+00:00,2026-12-20T20:21Z,13,Las Vegas Raiders,LV,4430896,JJ Pegues,DT,Out,INACTIVE,Elbow,2026-12-27,Pegues (elbow) is inactive for Sunday's game against the Broncos.
 2026-12-20T20:39:37+00:00,2026-12-20T20:21Z,14,Los Angeles Rams,LAR,4685522,Ty Simpson,QB,Out,INACTIVE,Coach's Decision,2026-12-25,Simpson (coach's decision) is inactive and working as the Rams' emergency third quarterback Sunday against Dallas.
 2026-12-20T20:54:38+00:00,2026-12-20T20:24Z,13,Las Vegas Raiders,LV,4431623,Trey Zuhn III,C,Active,,,,Zuhn (illness) is active for Sunday's game against the Broncos.
+2026-12-20T21:54:20+00:00,2026-12-20T20:24Z,13,Las Vegas Raiders,LV,4431623,Trey Zuhn III,C,Questionable,QUESTIONABLE,Illness,2026-12-20,Zuhn (illness) is active for Sunday's game against the Broncos.
 2026-12-20T20:39:37+00:00,2026-12-20T20:25Z,33,Baltimore Ravens,BAL,3126356,Marlon Humphrey,CB,Active,,,,
 2026-12-20T20:54:38+00:00,2026-12-20T20:28Z,30,Jacksonville Jaguars,JAX,4911851,LeQuint Allen Jr.,RB,Questionable,QUESTIONABLE,Shoulder,2026-12-27,Allen (shoulder) has been ruled out for the rest of Sunday's clash against Houston.
 2026-12-20T20:54:38+00:00,2026-12-20T20:30Z,15,Miami Dolphins,MIA,4241802,Jalen Reagor,WR,Questionable,QUESTIONABLE,Groin,2026-12-20,questionable
@@ -18304,6 +18306,11 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-20T21:24:15+00:00,2026-12-20T21:07Z,34,Houston Texans,HOU,4426434,Derek Stingley Jr.,CB,Active,,,,
 2026-12-20T21:24:15+00:00,2026-12-20T21:08Z,33,Baltimore Ravens,BAL,4038441,Justice Hill,RB,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
 2026-12-20T21:39:25+00:00,2026-12-20T21:09Z,3,Chicago Bears,CHI,4361093,Kyler Gordon,CB,Questionable,QUESTIONABLE,Hamstring,2026-12-25,"Gordon (hamstring) will likely not be available for Friday's game against the Packers, Jason Lieser of the Chicago Sun-Times reports."
+2026-12-20T21:54:20+00:00,2026-12-20T21:09Z,3,Chicago Bears,CHI,4361093,Kyler Gordon,CB,Doubtful,DOUBTFUL,Hamstring,2026-12-25,"Gordon (hamstring) will likely not be available for Friday's game against the Packers, Jason Lieser of the Chicago Sun-Times reports."
 2026-12-20T21:39:25+00:00,2026-12-20T21:15Z,33,Baltimore Ravens,BAL,4038441,Justice Hill,RB,Active,,,,Hill is being evaluated for a possible concussion during Sunday's game against the Steelers.
 2026-12-20T21:39:25+00:00,2026-12-20T21:25Z,22,Arizona Cardinals,ARI,3886633,Hjalte Froholdt,C,Questionable,QUESTIONABLE,Knee,2026-12-20,questionable
 2026-12-20T21:39:25+00:00,2026-12-20T21:27Z,27,Tampa Bay Buccaneers,TB,5097554,Kameron Johnson,WR,Questionable,QUESTIONABLE,Left Leg,2026-12-27,questionable
+2026-12-20T21:54:20+00:00,2026-12-20T21:28Z,9,Green Bay Packers,GB,4248528,Christian Watson,WR,Active,,,,Watson caught six of 11 targets for 56 yards and a touchdown in Sunday's 28-7 win over the Dolphins.
+2026-12-20T21:54:20+00:00,2026-12-20T21:29Z,22,Arizona Cardinals,ARI,3886633,Hjalte Froholdt,C,Questionable,QUESTIONABLE,Knee,2026-12-27,"Froholdt (knee) is questionable to return to Sunday's matchup against the Jets, Darren Urban of the Cardinals' official site reports."
+2026-12-20T21:54:20+00:00,2026-12-20T21:34Z,20,New York Jets,NYJ,4243375,Dylan Parham,G,Questionable,QUESTIONABLE,Knee,2026-12-20,questionable
+2026-12-20T21:54:20+00:00,2026-12-20T21:38Z,10,Tennessee Titans,TEN,4871023,Carnell Tate,WR,Questionable,QUESTIONABLE,Ankle Sprain,2026-12-27,"Following Sunday's 20-14 win over the Colts, coach Robert Saleh said that the Titans are hopeful Tate is dealing with a low ankle sprain, and didn't suffer any "
