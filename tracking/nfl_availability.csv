@@ -18186,6 +18186,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-20T19:24:18+00:00,2026-12-20T19:01Z,30,Jacksonville Jaguars,JAX,4911851,LeQuint Allen Jr.,RB,Questionable,QUESTIONABLE,Shoulder,2026-12-20,questionable
 2026-12-20T19:09:22+00:00,2026-12-20T19:01Z,19,New York Giants,NYG,4373809,Jevon Holland,S,Questionable,QUESTIONABLE,Shoulder,2026-12-20,"Holland (shoulder) is questionable to return to Sunday's game against the Browns, Dan Salomone of the Giants' official site reports."
 2026-12-20T19:24:18+00:00,2026-12-20T19:03Z,1,Atlanta Falcons,ATL,4426502,Drake London,WR,Out,OUT,Concussion Concussion,2026-12-27,"London (concussion) has been ruled out for the remainder of Sunday's game against the Commanders, Daniel Flick of Sports Illustrated reports."
+2026-12-20T21:24:15+00:00,2026-12-20T19:03Z,1,Atlanta Falcons,ATL,4426502,Drake London,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-27,"London (concussion) has been ruled out for the remainder of Sunday's game against the Commanders, Daniel Flick of Sports Illustrated reports."
 2026-12-20T19:24:18+00:00,2026-12-20T19:05Z,4,Cincinnati Bengals,CIN,4570546,Swayze Bozeman,LB,Questionable,QUESTIONABLE,Neck,2026-12-20,questionable
 2026-12-20T19:24:18+00:00,2026-12-20T19:05Z,11,Indianapolis Colts,IND,4058825,Grover Stewart,DT,Questionable,QUESTIONABLE,Calf,2026-12-26,questionable
 2026-12-20T19:24:18+00:00,2026-12-20T19:06Z,5,Cleveland Browns,CLE,3131498,Tytus Howard,OT,Questionable,QUESTIONABLE,Knee,2026-12-20,questionable
@@ -18232,6 +18233,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-20T20:09:36+00:00,2026-12-20T19:53Z,18,New Orleans Saints,NO,3124890,Kaden Elliss,LB,Questionable,QUESTIONABLE,Knee,2026-12-27,Elliss (knee) has been ruled out for the remainder of Sunday's game against the Buccaneers.
 2026-12-20T20:24:24+00:00,2026-12-20T19:54Z,22,Arizona Cardinals,ARI,11394,Josh Johnson,QB,Out,INACTIVE,Coach's Decision,2026-12-27,"Johnson (coach's decision) is inactive and serving as Arizona's emergency third quarterback Sunday versus the Jets, Darren Urban of the Cardinals' official site"
 2026-12-20T20:09:36+00:00,2026-12-20T19:54Z,10,Tennessee Titans,TEN,4871023,Carnell Tate,WR,Out,OUT,Ankle,2026-12-27,"Tate (ankle) has been ruled out for the rest of Sunday's game against the Colts, Paul Kuharsky of PaulKuharsky.com reports."
+2026-12-20T21:24:15+00:00,2026-12-20T19:54Z,10,Tennessee Titans,TEN,4871023,Carnell Tate,WR,Questionable,QUESTIONABLE,Ankle,2026-12-27,"Tate (ankle) has been ruled out for the rest of Sunday's game against the Colts, Paul Kuharsky of PaulKuharsky.com reports."
 2026-12-20T20:09:36+00:00,2026-12-20T19:56Z,6,Dallas Cowboys,DAL,4242355,Jake Ferguson,TE,Out,INACTIVE,Left Knee - MCL Sprain,2026-12-27,inactive
 2026-12-20T20:24:24+00:00,2026-12-20T19:57Z,6,Dallas Cowboys,DAL,4242355,Jake Ferguson,TE,Out,INACTIVE,Left Knee - MCL Sprain,2026-12-27,"Ferguson (knee/ankle) is listed as inactive Sunday at the Rams, Nick Harris of the Fort Worth Star-Telegram reports."
 2026-12-20T20:24:24+00:00,2026-12-20T19:58Z,22,Arizona Cardinals,ARI,4374045,Teagan Quitoriano,TE,Out,INACTIVE,Hamstring,2026-12-27,"Quitoriano (hamstring) is inactive for Sunday's Week 15 battle against the Jets, Darren Urban of the Cardinals' official site reports."
@@ -18297,3 +18299,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-20T21:09:28+00:00,2026-12-20T20:57Z,1,Atlanta Falcons,ATL,4430807,Bijan Robinson,RB,Questionable,QUESTIONABLE,Knee,2026-12-20,"Robinson (knee) is questionable to return to Sunday's game against the Commanders, Tori McElhaney of the Falcons' official site reports."
 2026-12-20T21:09:28+00:00,2026-12-20T20:58Z,4,Cincinnati Bengals,CIN,4567098,Jordan Battle,S,Questionable,QUESTIONABLE,Neck,2026-12-26,questionable
 2026-12-20T21:09:28+00:00,2026-12-20T21:02Z,34,Houston Texans,HOU,4426434,Derek Stingley Jr.,CB,Questionable,QUESTIONABLE,Chest,2026-12-24,questionable
+2026-12-20T21:24:15+00:00,2026-12-20T21:03Z,4,Cincinnati Bengals,CIN,4567098,Jordan Battle,S,Questionable,QUESTIONABLE,Neck,2026-12-26,Battle (neck) is questionable to return to Sunday's game against the Panthers.
+2026-12-20T21:24:15+00:00,2026-12-20T21:05Z,4,Cincinnati Bengals,CIN,4362238,Chase Brown,RB,Questionable,QUESTIONABLE,Left Ankle,2026-12-20,Brown is questionable to return to Sunday's game against the Panthers after sustaining a left ankle injury.
+2026-12-20T21:24:15+00:00,2026-12-20T21:07Z,34,Houston Texans,HOU,4426434,Derek Stingley Jr.,CB,Active,,,,
+2026-12-20T21:24:15+00:00,2026-12-20T21:08Z,33,Baltimore Ravens,BAL,4038441,Justice Hill,RB,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-20,questionable
