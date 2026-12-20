@@ -17983,6 +17983,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-20T13:24:16+00:00,2026-12-20T13:10Z,4,Cincinnati Bengals,CIN,3116389,Samaje Perine,RB,Questionable,QUESTIONABLE,Hip,2026-12-20,"Perine (hip) is ""trending positively"" ahead of Sunday's game against the Panthers, per Jeremy Fowler of ESPN.com."
 2026-12-20T16:54:29+00:00,2026-12-20T13:10Z,4,Cincinnati Bengals,CIN,3116389,Samaje Perine,RB,Active,,,,"Perine (hip) is ""trending positively"" ahead of Sunday's game against the Panthers, per Jeremy Fowler of ESPN.com."
 2026-12-20T13:54:39+00:00,2026-12-20T13:26Z,22,Arizona Cardinals,ARI,4430841,Carson Beck,QB,Questionable,QUESTIONABLE,Back Spasms,2026-12-20,"Beck (back) is expected to be available to serve as the backup to Kedon Slovis in Sunday's game against the Jets, Ian Rapoport of NFL Network reports."
+2026-12-20T19:54:36+00:00,2026-12-20T13:26Z,22,Arizona Cardinals,ARI,4430841,Carson Beck,QB,Active,,,,"Beck (back) is expected to be available to serve as the backup to Kedon Slovis in Sunday's game against the Jets, Ian Rapoport of NFL Network reports."
 2026-12-20T14:24:35+00:00,2026-12-20T14:16Z,27,Tampa Bay Buccaneers,TB,4596448,Bucky Irving,RB,Out,OUT,Right Ankle,2026-12-27,"The Buccaneers are leaving the door open for Irving (ankle/personal) to return before the end of the season, but the organization's main focus is on providing s"
 2026-12-20T15:24:25+00:00,2026-12-20T15:15Z,34,Houston Texans,HOU,4372030,Christian Barmore,DT,Questionable,QUESTIONABLE,Knee,2026-12-20,"Barmore (knee) is listed as questionable but is expected to make his Texans debut Sunday against the Jaguars, Ian Rapoport of NFL Network reports."
 2026-12-20T16:54:29+00:00,2026-12-20T15:15Z,34,Houston Texans,HOU,4372030,Christian Barmore,DT,Active,,,,"Barmore (knee) is listed as questionable but is expected to make his Texans debut Sunday against the Jaguars, Ian Rapoport of NFL Network reports."
@@ -18194,8 +18195,29 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-20T19:24:18+00:00,2026-12-20T19:14Z,1,Atlanta Falcons,ATL,3050916,Mike Ford Jr.,CB,Questionable,QUESTIONABLE,Back,2026-12-20,questionable
 2026-12-20T19:38:59+00:00,2026-12-20T19:16Z,18,New Orleans Saints,NO,3124890,Kaden Elliss,LB,Questionable,QUESTIONABLE,Knee,2026-12-20,Elliss (knee) is questionable to return to Sunday's Week 15 tilt against Tampa Bay.
 2026-12-20T19:38:59+00:00,2026-12-20T19:17Z,15,Miami Dolphins,MIA,4682745,Jaylen Wright,RB,Questionable,QUESTIONABLE,Shoulder,2026-12-27,Wright (shoulder) is questionable to return to Sunday's game against the Packers.
+2026-12-20T19:54:36+00:00,2026-12-20T19:17Z,15,Miami Dolphins,MIA,4682745,Jaylen Wright,RB,Active,,,,Wright (shoulder) is questionable to return to Sunday's game against the Packers.
 2026-12-20T19:38:59+00:00,2026-12-20T19:17Z,19,New York Giants,NYG,4428328,Deonte Banks,CB,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-28,"Banks (concussion) has been ruled out for the remainder of Sunday's game against the Browns, Dan Salomone of the Giants' official site reports."
 2026-12-20T19:38:59+00:00,2026-12-20T19:22Z,4,Cincinnati Bengals,CIN,4570546,Swayze Bozeman,LB,Questionable,QUESTIONABLE,Neck,2026-12-20,"Bozeman is dealing with a neck injury and is questionable to return to Sunday's clash against Carolina, Paul Dehner Jr. of The Athletic reports."
 2026-12-20T19:38:59+00:00,2026-12-20T19:23Z,11,Indianapolis Colts,IND,4058825,Grover Stewart,DT,Questionable,QUESTIONABLE,Calf,2026-12-26,Stewart (calf) has been ruled out for the remainder of Sunday's game against the Titans.
+2026-12-20T19:54:36+00:00,2026-12-20T19:24Z,5,Cleveland Browns,CLE,4870653,KC Concepcion,WR,Active,,,,"Concepcion (knee) returned to Sunday's game against the Giants following a trip to the medical tent, Zac Jackson of The Athletic reports."
+2026-12-20T19:54:36+00:00,2026-12-20T19:25Z,5,Cleveland Browns,CLE,3131498,Tytus Howard,OT,Questionable,QUESTIONABLE,Right Knee,2026-12-20,Howard (knee) is questionable to return to Sunday's Week 15 contest against the Giants.
 2026-12-20T19:38:59+00:00,2026-12-20T19:25Z,11,Indianapolis Colts,IND,4870598,CJ Allen,LB,Questionable,QUESTIONABLE,Right Hamstring,2026-12-26,Allen (hamstring) has been ruled out for the remainder of Sunday's game against the Titans.
 2026-12-20T19:38:59+00:00,2026-12-20T19:29Z,1,Atlanta Falcons,ATL,3050916,Mike Ford Jr.,CB,Questionable,QUESTIONABLE,Back,2026-12-20,"Ford (back) is questionable to return to Sunday's game against the Commanders, Will McFadden of the Falcons' official site reports."
+2026-12-20T19:54:36+00:00,2026-12-20T19:37Z,22,Arizona Cardinals,ARI,4431214,Hayden Conner,G,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T19:54:36+00:00,2026-12-20T19:37Z,22,Arizona Cardinals,ARI,4427401,Jared Harrison-Hunte,DE,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T19:54:36+00:00,2026-12-20T19:37Z,22,Arizona Cardinals,ARI,5151948,Joey Aguilar,QB,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T19:54:36+00:00,2026-12-20T19:37Z,22,Arizona Cardinals,ARI,11394,Josh Johnson,QB,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T19:54:36+00:00,2026-12-20T19:37Z,22,Arizona Cardinals,ARI,4613029,Riley Wilson,LB,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
+2026-12-20T19:54:36+00:00,2026-12-20T19:37Z,22,Arizona Cardinals,ARI,4374045,Teagan Quitoriano,TE,Out,INACTIVE,Hamstring,2026-12-27,inactive
+2026-12-20T19:54:36+00:00,2026-12-20T19:37Z,22,Arizona Cardinals,ARI,5099542,Wydett Williams Jr.,S,Out,INACTIVE,Knee,2026-12-27,inactive
+2026-12-20T19:54:36+00:00,2026-12-20T19:39Z,20,New York Jets,NYJ,4039485,Jack Heflin,DT,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-20T19:54:36+00:00,2026-12-20T19:39Z,20,New York Jets,NYJ,4700756,Jaden Keller,LB,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-20T19:54:36+00:00,2026-12-20T19:39Z,20,New York Jets,NYJ,4241410,Jelani Woods,TE,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-20T19:54:36+00:00,2026-12-20T19:39Z,20,New York Jets,NYJ,4045299,Marcelino McCrary-Ball,LB,Active,,,,
+2026-12-20T19:54:36+00:00,2026-12-20T19:39Z,20,New York Jets,NYJ,4373656,Max Mitchell,OT,Active,,,,
+2026-12-20T19:54:36+00:00,2026-12-20T19:39Z,20,New York Jets,NYJ,3134353,Tim Patrick,WR,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-20T19:54:36+00:00,2026-12-20T19:39Z,20,New York Jets,NYJ,4683815,Trevin Wallace,LB,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-20T19:54:36+00:00,2026-12-20T19:40Z,1,Atlanta Falcons,ATL,3050916,Mike Ford Jr.,CB,Active,,,,"Ford (back) has been ruled out for the remainder of Sunday's game against the Commanders, Will McFadden of the Falcons' official site reports."
+2026-12-20T19:54:36+00:00,2026-12-20T19:40Z,34,Houston Texans,HOU,4244300,Dominique Robinson,DE,Questionable,QUESTIONABLE,Left Knee,2026-12-24,Robinson (knee) has been ruled out for the remainder of Sunday's matchup against the Jaguars.
+2026-12-20T19:54:36+00:00,2026-12-20T19:41Z,28,Washington Commanders,WSH,4426348,Jayden Daniels,QB,Active,,,,Daniels (right arm) returned to Sunday's game against the Falcons.
+2026-12-20T19:54:36+00:00,2026-12-20T19:49Z,28,Washington Commanders,WSH,4575131,Jacory Croskey-Merritt,RB,Active,,,,
