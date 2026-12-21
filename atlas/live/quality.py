@@ -160,7 +160,9 @@ def check_grades(store: Store | None = None) -> pd.DataFrame:
     if grades.empty:
         return pd.DataFrame(columns=["check", "severity", "signal_id", "detail"])
 
-    signals = store.read("signals").set_index("signal_id")
+    # One row per signal id for the join below: a duplicated id (reported by check_signals) must not
+    # multiply the grades' rows and turn this check into a crash.
+    signals = store.read("signals").drop_duplicates(subset="signal_id", keep="last").set_index("signal_id")
     frame = grades.copy()
     frame["clv_points"] = pd.to_numeric(frame["clv_points"], errors="coerce")
     frame["close_line"] = pd.to_numeric(frame["close_line"], errors="coerce")

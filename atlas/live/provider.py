@@ -122,6 +122,15 @@ class EspnScoreboard:
             captured = datetime.now(UTC).replace(microsecond=0).isoformat()
             rows.extend(self._events(payload, captured))
         frame = pd.DataFrame(rows)
+        # ESPN has answered one day's request with another day's board (13 December 2026: the college
+        # bowl slate for each of ten dates), so the same game, book and market came back once per day
+        # asked. A quote is one row per poll whatever the board repeats; the first sighting stands.
+        if len(frame) and {"game_id", "book", "market"} <= set(frame.columns):
+            kept = frame.drop_duplicates(subset=["game_id", "book", "market"], keep="first")
+            if len(kept) < len(frame):
+                LOG.warning("%s: %d quotes repeated across the %d days asked; one kept each",
+                            self.name, len(frame) - len(kept), len(days))
+                frame = kept.reset_index(drop=True)
         LOG.info("%s: %d quotes over %d days", self.name, len(frame), len(days))
         return frame
 
