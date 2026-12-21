@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-21T13:25:22.120548+00:00",
+      "detail": "market in 19s",
+      "mode": "ordinary",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-21T13:25:21.976143+00:00",
+      "detail": "18 cards, 17 NFL cards, 41 NHL cards, 36 teams, 32 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-21T12:25:34.795267+00:00",
       "detail": "market in 19s",
       "mode": "ordinary",
@@ -1280,24 +1293,11 @@
       "detail": "16 cards, 28 NFL cards, 35 NHL cards, 32 teams, 32 NFL teams",
       "name": "build",
       "ok": true
-    },
-    {
-      "at": "2026-12-20T02:55:20.331259+00:00",
-      "detail": "market in 15s",
-      "mode": "NCAAF Saturday",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-12-20T02:55:20.199296+00:00",
-      "detail": "16 cards, 28 NFL cards, 36 NHL cards, 32 teams, 32 NFL teams",
-      "name": "build",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-21T12:25:34.630789+00:00",
+      "at": "2026-12-21T13:25:21.976143+00:00",
       "detail": "18 cards, 17 NFL cards, 41 NHL cards, 36 teams, 32 NFL teams",
       "name": "build",
       "ok": true
@@ -1309,7 +1309,7 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-21T12:25:34.795267+00:00",
+      "at": "2026-12-21T13:25:22.120548+00:00",
       "detail": "market in 19s",
       "mode": "ordinary",
       "name": "poll",
@@ -1324,7 +1324,7 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-21T12:25:34.630789+00:00",
+      "at": "2026-12-21T13:25:21.976143+00:00",
       "detail": "18 cards, 17 NFL cards, 41 NHL cards, 36 teams, 32 NFL teams",
       "name": "build",
       "ok": true
@@ -1336,7 +1336,7 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-21T12:25:34.795267+00:00",
+      "at": "2026-12-21T13:25:22.120548+00:00",
       "detail": "market in 19s",
       "mode": "ordinary",
       "name": "poll",
