@@ -469,7 +469,9 @@ class Store:
             return 0
         keys = KEYS[table]
         existing = self.read(table)
-        incoming = rows.reindex(columns=SCHEMA[table])
+        # A key stated twice in one batch is one row: the first. The table's identity holds against
+        # the batch as well as against what is stored.
+        incoming = rows.reindex(columns=SCHEMA[table]).drop_duplicates(subset=keys, keep="first")
         if not existing.empty:
             seen = set(map(tuple, existing[keys].astype(str).to_numpy()))
             mask = [tuple(r) not in seen for r in incoming[keys].astype(str).to_numpy()]

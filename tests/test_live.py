@@ -529,6 +529,46 @@ def test_the_weekly_scorecard_keeps_seasons_apart():
     assert list(zip(weekly["season"], weekly["week"], strict=True)) == [(2025, 3), (2026, 3)]
 
 
+def test_a_board_repeated_across_the_days_asked_is_one_quote_per_game(monkeypatch):
+    """On 13 December 2026 ESPN answered each of ten dates with the same bowl board: 870 college quotes
+    where 38 were real, and every signal written ten times. One sighting of a game, book and market
+    per poll, whatever the board repeats."""
+    from datetime import date
+
+    from atlas.live import provider
+
+    payload = {"events": [_event(1, status="STATUS_SCHEDULED"), _event(2, status="STATUS_SCHEDULED")]}
+
+    class _R:
+        def json(self):
+            return payload
+
+    monkeypatch.setattr(provider, "_guard_offline", lambda url: None)
+    monkeypatch.setattr(provider, "http_get", lambda *a, **k: _R())
+    frame = provider.EspnScoreboard(sport="nba").fetch([date(2026, 12, 13) + timedelta(days=i) for i in range(10)])
+    assert len(frame) == 4 and not frame.duplicated(["game_id", "book", "market"]).any()
+
+
+def test_a_batch_that_states_a_signal_twice_writes_it_once(store):
+    formed = signalling.form_signals(_numbers(), _quotes())
+    twice = pd.concat([formed] * 3, ignore_index=True)
+    assert store.append_new_only("signals", twice) == len(formed)
+    assert store.read("signals")["signal_id"].is_unique
+
+
+def test_a_duplicated_signal_does_not_break_the_grade_check(store):
+    """The 21 December 2026 failure: grades joined to a signals table holding an id ten times came back
+    longer than the grades, and the check raised instead of reporting."""
+    from atlas.live import quality
+
+    formed, closes, games = _graded_fixture()
+    store.write("signals", pd.concat([formed] * 10, ignore_index=True))
+    store.write("grades", grading.grade(formed, closes, games))
+    found = quality.check_grades(store)                                  # no raise
+    assert not (found["check"] == "clv is consistent").any() if not found.empty else True
+    assert (quality.check_signals(store)["check"] == "signal id is unique").sum() == 10 * len(formed)
+
+
 def test_a_started_game_with_no_close_is_an_exception(store):
     from atlas.live import quality
 
