@@ -1,6 +1,6 @@
 # Atlas Operations Manual
 
-*Generated 2026-12-22 03:39 UTC by `python -m atlas.live check`. Atlas research is
+*Generated 2026-12-22 03:54 UTC by `python -m atlas.live check`. Atlas research is
 complete; this document is about keeping the live tracker alive and honest for
 two seasons.*
 
@@ -18,10 +18,10 @@ two seasons.*
 | Signals recorded | 1,186 |
 | Grades recorded | 1,128 |
 | Line snapshots | 32,543 |
-| Tracker runs logged | 3,815 |
+| Tracker runs logged | 3,816 |
 | Blocking data-quality exceptions | 0 |
 | Monitor alerts firing | 3 |
-| Replays clean | 8 of 9 |
+| Replays clean | 9 of 9 |
 
 ---
 
@@ -100,17 +100,17 @@ trace(Store.open(), "<signal_id>")   # signal, grade, full line history, run
 
 | Table | Rows | Columns | Primary key |
 |---|---|---|---|
-| runs | 3,815 | 14 | run_id |
+| runs | 3,816 | 14 | run_id |
 | numbers | 3,626 | 8 | game_id, market, model_version, refreshed_at |
 | projections | 14,686 | 49 | sport, game_id, model_version |
 | nhl_projections | 544 | 42 | game_id, model_version |
 | calibration | 50,269 | 10 | sport, game_id, market |
 | card_grades | 780 | 17 | sport, game_id |
 | other_models | 1,920 | 9 | sport, game_id, model |
-| polymarket_quotes | 290,966 | 26 | token_id, captured_at |
-| polymarket_props | 134,706 | 29 | token_id, captured_at |
+| polymarket_quotes | 291,002 | 26 | token_id, captured_at |
+| polymarket_props | 135,372 | 29 | token_id, captured_at |
 | nba_availability | 4,041 | 13 | player_id, reported_at, status |
-| nfl_availability | 18,868 | 13 | player_id, reported_at, status |
+| nfl_availability | 18,870 | 13 | player_id, reported_at, status |
 | nhl_availability | 1,702 | 13 | player_id, reported_at, status |
 | favorites | 4,339 | 30 | token_id, threshold |
 | finish | 0 | 28 | token_id |
