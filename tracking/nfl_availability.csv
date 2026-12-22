@@ -18897,5 +18897,77 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-22T05:54:17+00:00,2026-12-22T05:29Z,17,New England Patriots,NE,3046439,Hunter Henry,TE,Active,,,,Henry notched a touchdown among his five catches (on seven targets) for 40 yards during Monday's 23-20 victory at Kansas City.
 2026-12-22T05:54:17+00:00,2026-12-22T05:31Z,17,New England Patriots,NE,4240391,Tommy DeVito,QB,Active,,,,DeVito completed 23 of 36 passes for 255 yards with two touchdowns and no interceptions while rushing twice for two yards in the Patriots' 23-20 win over the Ch
 2026-12-22T05:54:17+00:00,2026-12-22T05:38Z,17,New England Patriots,NE,2991662,Mack Hollins,WR,Active,,,,Hollins made five catches (on seven targets) for 33 yards and added one rush for minus-1 yard during Monday's 23-20 victory in Kansas City.
+2026-12-22T13:24:34+00:00,2026-12-22T12:22Z,17,New England Patriots,NE,4688779,Channing Canada,CB,Active,,,,
+2026-12-22T13:24:34+00:00,2026-12-22T12:22Z,17,New England Patriots,NE,4431526,Dametrious Crownover,OT,Active,,,,
+2026-12-22T13:24:34+00:00,2026-12-22T12:22Z,17,New England Patriots,NE,4431452,Drake Maye,QB,Out,OUT,Right Lower Leg Fracture,2027-01-03,out
+2026-12-22T13:24:34+00:00,2026-12-22T12:22Z,17,New England Patriots,NE,4606666,Karon Prunty,CB,Active,,,,
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,22,Arizona Cardinals,ARI,4374045,Teagan Quitoriano,TE,Questionable,QUESTIONABLE,Hamstring,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,22,Arizona Cardinals,ARI,5099542,Wydett Williams Jr.,S,Questionable,QUESTIONABLE,Knee,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,1,Atlanta Falcons,ATL,4431194,Billy Bowman Jr.,CB,Questionable,QUESTIONABLE,Hamstring,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,33,Baltimore Ravens,BAL,4694334,Keyon Martin,CB,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,33,Baltimore Ravens,BAL,4601278,Nate Wiggins,CB,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-27,questionable
 2026-12-22T12:24:01+00:00,2026-12-22T12:23Z,2,Buffalo Bills,BUF,4362506,Greg Rousseau,LB,Questionable,QUESTIONABLE,Knee,2026-12-25,questionable
 2026-12-22T12:24:01+00:00,2026-12-22T12:23Z,2,Buffalo Bills,BUF,4688552,Keleki Latu,TE,Questionable,QUESTIONABLE,Thumb,2026-12-25,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,29,Carolina Panthers,CAR,2576925,Darren Waller,TE,Questionable,QUESTIONABLE,Knee Soreness,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,29,Carolina Panthers,CAR,4243256,Devin Lloyd,LB,Doubtful,DOUBTFUL,Groin Strain,2026-12-27,doubtful
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,29,Carolina Panthers,CAR,4036063,Patrick Jones II,LB,Questionable,QUESTIONABLE,Ankle,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,3,Chicago Bears,CHI,4683553,Austin Booker,DE,Questionable,QUESTIONABLE,Oblique,2026-12-25,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,3,Chicago Bears,CHI,3916577,Cam Lewis,CB,Doubtful,DOUBTFUL,Ankle Sprain,2026-12-25,doubtful
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,3,Chicago Bears,CHI,4429067,Clark Phillips III,CB,Questionable,QUESTIONABLE,Knee,2026-12-25,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,3,Chicago Bears,CHI,4723086,Colston Loveland,TE,Doubtful,DOUBTFUL,Left Knee - MCL Sprain,2026-12-25,doubtful
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,5,Cleveland Browns,CLE,4600415,Mike Hall Jr.,DT,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,5,Cleveland Browns,CLE,4685702,Quinshon Judkins,RB,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,6,Dallas Cowboys,DAL,4242355,Jake Ferguson,TE,Questionable,QUESTIONABLE,Left Knee - MCL Sprain,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,7,Denver Broncos,DEN,4040608,Jonathon Cooper,LB,Questionable,QUESTIONABLE,Ankle,2026-12-25,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,8,Detroit Lions,DET,2580216,DeAndre Carter,WR,Questionable,QUESTIONABLE,Abdomen,2026-12-28,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,8,Detroit Lions,DET,4566092,Ennis Rakestraw Jr.,CB,Questionable,QUESTIONABLE,Shoulder,2026-12-28,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,8,Detroit Lions,DET,4361529,Isiah Pacheco,RB,Questionable,QUESTIONABLE,Ankle,2026-12-28,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,8,Detroit Lions,DET,4912274,Sione Vaki,RB,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-28,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,8,Detroit Lions,DET,4361861,Tyler Lacy,DT,Questionable,QUESTIONABLE,Shoulder,2026-12-28,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,9,Green Bay Packers,GB,4242390,Aaron Banks,G,Questionable,QUESTIONABLE,Elbow,2026-12-25,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,9,Green Bay Packers,GB,5076652,Brandon Cisse,CB,Doubtful,DOUBTFUL,Left Ankle Sprain,2026-12-25,doubtful
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,34,Houston Texans,HOU,4242227,Ed Ingram,G,Questionable,QUESTIONABLE,Ankle,2026-12-24,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,34,Houston Texans,HOU,4360189,Logan Hall,DE,Questionable,QUESTIONABLE,Knee,2026-12-24,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,34,Houston Texans,HOU,4695705,Marlin Klein,TE,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-24,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,11,Indianapolis Colts,IND,3843843,Arden Key,DE,Questionable,QUESTIONABLE,Ankle,2026-12-26,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,11,Indianapolis Colts,IND,4722908,Drew Ogletree,TE,Questionable,QUESTIONABLE,Knee,2026-12-26,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,30,Jacksonville Jaguars,JAX,4576129,Jalen McLeod,LB,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,30,Jacksonville Jaguars,JAX,4360502,Kaevon Merriweather,S,Questionable,QUESTIONABLE,Foot,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,30,Jacksonville Jaguars,JAX,4360310,Trevor Lawrence,QB,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,12,Kansas City Chiefs,KC,4431561,Bryson Eason,DT,Questionable,QUESTIONABLE,Illness,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,12,Kansas City Chiefs,KC,4602984,Diego Pounds,OT,Active,,,,
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,12,Kansas City Chiefs,KC,4567747,Garrett Nussmeier,QB,Active,,,,
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,12,Kansas City Chiefs,KC,3055899,Harrison Butker,PK,Active,,,,
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,12,Kansas City Chiefs,KC,4043041,Jaylon Moore,OT,Questionable,QUESTIONABLE,Ankle,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,12,Kansas City Chiefs,KC,4591008,Omarr Norman-Lott,DT,Questionable,QUESTIONABLE,Knee,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,13,Las Vegas Raiders,LV,4685978,Darrell Luter Jr.,CB,Questionable,QUESTIONABLE,Hamstring,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,13,Las Vegas Raiders,LV,4430896,JJ Pegues,DT,Questionable,QUESTIONABLE,Elbow,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,13,Las Vegas Raiders,LV,4603186,Jack Bech,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,24,Los Angeles Chargers,LAC,4241597,Daiyan Henley,LB,Questionable,QUESTIONABLE,Knee Soreness,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,24,Los Angeles Chargers,LAC,4430968,Kimani Vidal,RB,Doubtful,DOUBTFUL,Knee - MCL Sprain,2026-12-27,doubtful
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,24,Los Angeles Chargers,LAC,4686612,Tre' Harris,WR,Questionable,QUESTIONABLE,Back,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,14,Los Angeles Rams,LAR,4572371,Josh Wallace,CB,Questionable,QUESTIONABLE,Hamstring,2026-12-25,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,14,Los Angeles Rams,LAR,4428550,Omar Speights,LB,Doubtful,DOUBTFUL,Knee - MCL Sprain,2026-12-25,doubtful
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,15,Miami Dolphins,MIA,4431664,Dante Trader Jr.,S,Questionable,QUESTIONABLE,Groin,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,15,Miami Dolphins,MIA,4711533,Ollie Gordon II,RB,Questionable,QUESTIONABLE,Left Ankle Soreness,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,16,Minnesota Vikings,MIN,2573079,Carson Wentz,QB,Questionable,QUESTIONABLE,Back Spasms,2026-12-26,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,18,New Orleans Saints,NO,4698597,Barion Brown,WR,Doubtful,DOUBTFUL,Left Knee,2026-12-27,doubtful
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,18,New Orleans Saints,NO,4429568,Martin Emerson Jr.,CB,Questionable,QUESTIONABLE,Shin,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,18,New Orleans Saints,NO,4241993,Pete Werner,LB,Questionable,QUESTIONABLE,Hamstring,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,19,New York Giants,NYG,4040655,Darnell Mooney,WR,Questionable,QUESTIONABLE,Knee,2026-12-28,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,19,New York Giants,NYG,4870914,Francis Mauigoa,OT,Questionable,QUESTIONABLE,Shoulder,2026-12-28,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,21,Philadelphia Eagles,PHI,3121023,Dallas Goedert,TE,Questionable,QUESTIONABLE,Right Shoulder,2026-12-24,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,21,Philadelphia Eagles,PHI,4715355,Darius Cooper,WR,Questionable,QUESTIONABLE,Knee,2026-12-24,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,21,Philadelphia Eagles,PHI,4428992,Kelee Ringo,CB,Questionable,QUESTIONABLE,Hamstring,2026-12-24,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,21,Philadelphia Eagles,PHI,4245185,Riq Woolen,CB,Questionable,QUESTIONABLE,Quadriceps,2026-12-24,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,23,Pittsburgh Steelers,PIT,17372,Chris Boswell,PK,Questionable,QUESTIONABLE,Back,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,23,Pittsburgh Steelers,PIT,4431590,Jack Sawyer,LB,Questionable,QUESTIONABLE,Knee,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,23,Pittsburgh Steelers,PIT,3932886,Sean Murphy-Bunting,CB,Questionable,QUESTIONABLE,Quadriceps,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,25,San Francisco 49ers,SF,4242488,Deommodore Lenoir,CB,Questionable,QUESTIONABLE,Right Knee - MCL Sprain,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,26,Seattle Seahawks,SEA,16802,DeMarcus Lawrence,LB,Questionable,QUESTIONABLE,Shoulder,2026-12-25,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,26,Seattle Seahawks,SEA,4567222,Nehemiah Pritchett,CB,Questionable,QUESTIONABLE,Hamstring,2026-12-25,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,27,Tampa Bay Buccaneers,TB,4034790,Antoine Winfield Jr.,S,Questionable,QUESTIONABLE,Ankle,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,27,Tampa Bay Buccaneers,TB,4596448,Bucky Irving,RB,Questionable,QUESTIONABLE,Personal,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,27,Tampa Bay Buccaneers,TB,3915777,Justin Skule,OT,Questionable,QUESTIONABLE,Calf,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,10,Tennessee Titans,TEN,4367828,Truman Jones,DE,Questionable,QUESTIONABLE,Hamstring,2026-12-27,questionable
+2026-12-22T13:24:34+00:00,2026-12-22T12:23Z,28,Washington Commanders,WSH,3929865,Charles Omenihu,DE,Questionable,QUESTIONABLE,Calf,2026-12-26,questionable
