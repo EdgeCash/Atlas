@@ -18751,6 +18751,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-22T00:09:37+00:00,2026-12-21T23:48Z,17,New England Patriots,NE,4431452,Drake Maye,QB,Out,INACTIVE,Right Lower Leg Fracture,2027-01-03,inactive
 2026-12-22T00:09:37+00:00,2026-12-21T23:48Z,17,New England Patriots,NE,4606666,Karon Prunty,CB,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
 2026-12-22T00:09:37+00:00,2026-12-21T23:50Z,17,New England Patriots,NE,4240391,Tommy DeVito,QB,Active,,,,DeVito (chest/ribs) is listed active for Monday night 's game against the Chiefs.
+2026-12-22T00:24:18+00:00,2026-12-21T23:53Z,17,New England Patriots,NE,4427095,DeMario Douglas,WR,Active,,,,Douglas (ankle/hip) is listed active for Monday night 's game against the Chiefs.
 2026-12-22T00:09:37+00:00,2026-12-21T23:56Z,12,Kansas City Chiefs,KC,4431561,Bryson Eason,DT,Out,INACTIVE,Illness,2026-12-21,inactive
 2026-12-22T00:09:37+00:00,2026-12-21T23:56Z,12,Kansas City Chiefs,KC,4602984,Diego Pounds,OT,Out,INACTIVE,Coach's Decision,,inactive
 2026-12-22T00:09:37+00:00,2026-12-21T23:56Z,12,Kansas City Chiefs,KC,4567747,Garrett Nussmeier,QB,Out,INACTIVE,Coach's Decision,2026-12-27,inactive
@@ -18759,3 +18760,11 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-22T00:09:37+00:00,2026-12-21T23:56Z,12,Kansas City Chiefs,KC,4602389,Jeffrey Bassa,LB,Active,,,,
 2026-12-22T00:09:37+00:00,2026-12-21T23:56Z,12,Kansas City Chiefs,KC,4040432,L'Jarius Sneed,CB,Active,,,,
 2026-12-22T00:09:37+00:00,2026-12-21T23:56Z,12,Kansas City Chiefs,KC,4591008,Omarr Norman-Lott,DT,Out,INACTIVE,Knee,2026-12-27,inactive
+2026-12-22T00:24:18+00:00,2026-12-22T00:03Z,23,Pittsburgh Steelers,PIT,4714771,Drew Allar,QB,Active,,,,"With Mason Rudolph expected to miss the rest of the regular season due to a Grade 3 hamstring tear, Allar is poised to be the Steelers' backup quarterback behin"
+2026-12-22T00:24:18+00:00,2026-12-22T00:06Z,17,New England Patriots,NE,4613202,Kyle Williams,WR,Active,,,,"Williams is active for Monday's game at Kansas City, Mark Daniels of MassLive.com reports."
+2026-12-22T00:24:18+00:00,2026-12-22T00:09Z,12,Kansas City Chiefs,KC,4040432,L'Jarius Sneed,CB,Active,,,,"Sneed (knee, IR) was removed from injured reserve and is active for Monday night's game against the Patriots."
+2026-12-22T00:24:18+00:00,2026-12-22T00:11Z,12,Kansas City Chiefs,KC,3055899,Harrison Butker,PK,Out,INACTIVE,Coach's Decision,2026-12-27,Butker (coach's decision) is inactive for Monday night's contest against the Patriots.
+2026-12-22T00:24:18+00:00,2026-12-22T00:12Z,12,Kansas City Chiefs,KC,4567747,Garrett Nussmeier,QB,Out,INACTIVE,Coach's Decision,2026-12-27,Nussmeier (coach's decision) is inactive but will serve as the Chiefs' emergency third quarterback for Monday's game versus the Patriots.
+2026-12-22T00:24:18+00:00,2026-12-22T00:14Z,21,Philadelphia Eagles,PHI,4241478,DeVonta Smith,WR,Questionable,QUESTIONABLE,Lower Body,2026-12-24,questionable
+2026-12-22T00:24:18+00:00,2026-12-22T00:16Z,12,Kansas City Chiefs,KC,4043041,Jaylon Moore,OT,Out,INACTIVE,Ankle,2026-12-27,Moore (ankle) is inactive for Monday's game versus the Patriots.
+2026-12-22T00:24:18+00:00,2026-12-22T00:19Z,12,Kansas City Chiefs,KC,4602389,Jeffrey Bassa,LB,Active,,,,Bassa (ankle) is active for Monday's game against the Patriots on Monday.
