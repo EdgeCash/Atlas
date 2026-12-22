@@ -18802,6 +18802,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-22T01:09:02+00:00,2026-12-22T00:40Z,27,Tampa Bay Buccaneers,TB,5220680,Ted Hurst III,WR,Active,,,,Hurst caught three of six targets for 29 yards during the Buccaneers' 32-20 loss to the Saints on Sunday.
 2026-12-22T01:09:02+00:00,2026-12-22T00:46Z,27,Tampa Bay Buccaneers,TB,4430834,Jalen McMillan,WR,Active,,,,McMillan caught two of seven targets for 25 yards during the Buccaneers' 32-20 loss to the Saints on Sunday.
 2026-12-22T01:09:02+00:00,2026-12-22T00:49Z,21,Philadelphia Eagles,PHI,4432777,Jeremiah Trotter Jr.,LB,Questionable,QUESTIONABLE,Knee,2026-12-24,Trotter (knee) was estimated as a limited participant on the Eagles' official injury report Monday.
+2026-12-22T23:54:37+00:00,2026-12-22T00:49Z,21,Philadelphia Eagles,PHI,4432777,Jeremiah Trotter Jr.,LB,Active,,,,Trotter (knee) was estimated as a limited participant on the Eagles' official injury report Monday.
 2026-12-22T00:54:32+00:00,2026-12-22T00:52Z,34,Houston Texans,HOU,4361366,Tommy Togiai,DT,Questionable,QUESTIONABLE,Hip,2026-12-24,questionable
 2026-12-22T00:54:32+00:00,2026-12-22T00:53Z,34,Houston Texans,HOU,4243956,Reed Blankenship,S,Questionable,QUESTIONABLE,Elbow,2026-12-24,questionable
 2026-12-22T00:54:32+00:00,2026-12-22T00:53Z,34,Houston Texans,HOU,4685724,Will Anderson Jr.,DE,Questionable,QUESTIONABLE,Foot,2026-12-24,questionable
@@ -18857,6 +18858,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-22T02:39:13+00:00,2026-12-22T02:25Z,4,Cincinnati Bengals,CIN,4368003,Andrei Iosivas,WR,Active,,,,Iosivas caught one of two passes for 12 yards during the Bengals' 45-20 loss to the Panthers on Sunday.
 2026-12-22T02:39:13+00:00,2026-12-22T02:26Z,30,Jacksonville Jaguars,JAX,4686361,Cam Little,PK,Active,,,,Little made all three of his field-goal attempts and his sole PAT in the Jaguars' 16-10 win over the Texans on Sunday.
 2026-12-22T02:39:13+00:00,2026-12-22T02:28Z,4,Cincinnati Bengals,CIN,5092508,Colbie Young,WR,Active,,,,Young brought in his lone target for 11 yards and added an 11-card carry during the Bengals' 45-20 loss to the Panthers on Sunday.
+2026-12-22T23:54:37+00:00,2026-12-22T02:28Z,4,Cincinnati Bengals,CIN,5092508,Colbie Young,WR,Questionable,QUESTIONABLE,Ribs,2026-12-26,Young brought in his lone target for 11 yards and added an 11-yard carry during the Bengals' 45-20 loss to the Panthers on Sunday.
 2026-12-22T02:53:56+00:00,2026-12-22T02:32Z,10,Tennessee Titans,TEN,3925357,Calvin Ridley,WR,Active,,,,Ridley caught one of two targets for 12 yards during Sunday's 20-14 win versus the Colts.
 2026-12-22T02:53:56+00:00,2026-12-22T02:33Z,4,Cincinnati Bengals,CIN,4384852,Dohnte Meyers,WR,Active,,,,"Meyers caught one of two passes for 11 yards, returned one kickoff for 12 yards and turned one punt return for 10 yards during Cincinnati's 45-20 loss to Caroli"
 2026-12-22T02:53:56+00:00,2026-12-22T02:33Z,27,Tampa Bay Buccaneers,TB,3150744,Chase McLaughlin,PK,Active,,,,McLaughlin went 2-for-2 on field-goal tries and made both of his PATs during Sunday's 32-20 loss to the Saints.
@@ -19046,4 +19048,10 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-22T23:24:12+00:00,2026-12-22T23:09Z,18,New Orleans Saints,NO,4698597,Barion Brown,WR,Out,OUT,Left Knee,2027-01-03,out
 2026-12-22T23:39:23+00:00,2026-12-22T23:21Z,14,Los Angeles Rams,LAR,16800,Davante Adams,WR,Injured Reserve,IR-R,Left Hamstring Surgery,2026-12-25,Adams (hamstring) was designated to return from injured reserve Tuesday.
 2026-12-22T23:39:23+00:00,2026-12-22T23:24Z,22,Arizona Cardinals,ARI,4374045,Teagan Quitoriano,TE,Injured Reserve,IR,Hamstring,2027-02-15,The Cardinals placed Quitoriano (hamstring) on injured reserve Tuesday.
+2026-12-22T23:54:37+00:00,2026-12-22T23:29Z,21,Philadelphia Eagles,PHI,3929630,Saquon Barkley,RB,Questionable,QUESTIONABLE,Neck Stinger,2026-12-24,Barkley (neck) was estimated as a non-participant on Tuesday's injury report.
 2026-12-22T23:39:23+00:00,2026-12-22T23:32Z,4,Cincinnati Bengals,CIN,3116389,Samaje Perine,RB,Questionable,QUESTIONABLE,Hip,2026-12-26,questionable
+2026-12-22T23:54:37+00:00,2026-12-22T23:33Z,21,Philadelphia Eagles,PHI,3121023,Dallas Goedert,TE,Active,,,,
+2026-12-22T23:54:37+00:00,2026-12-22T23:33Z,21,Philadelphia Eagles,PHI,4241478,DeVonta Smith,WR,Active,,,,
+2026-12-22T23:54:37+00:00,2026-12-22T23:43Z,16,Minnesota Vikings,MIN,2573079,Carson Wentz,QB,Questionable,QUESTIONABLE,Back Spasms,2026-12-26,Wentz (back) was a limited participant in Tuesday's practice estimate.
+2026-12-22T23:54:37+00:00,2026-12-22T23:44Z,4,Cincinnati Bengals,CIN,4429946,PJ Jules,S,Questionable,QUESTIONABLE,Ankle,2026-12-26,questionable
+2026-12-22T23:54:37+00:00,2026-12-22T23:48Z,4,Cincinnati Bengals,CIN,4567098,Jordan Battle,S,Active,,,,
