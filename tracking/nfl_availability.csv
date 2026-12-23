@@ -19113,6 +19113,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-23T01:39:24+00:00,2026-12-23T01:23Z,9,Green Bay Packers,GB,4242390,Aaron Banks,G,Active,,,,Banks (elbow/shoulder) was listed as a full practice participant on Tuesday's estimated report.
 2026-12-23T01:54:25+00:00,2026-12-23T01:26Z,2,Buffalo Bills,BUF,4685347,Zane Durant,DT,Injured Reserve,IR-R,Neck,2026-12-25,The Bills designated Durant (neck) for return from injured reserve Tuesday.
 2026-12-23T01:39:24+00:00,2026-12-23T01:26Z,14,Los Angeles Rams,LAR,4875196,Byron Young,LB,Questionable,QUESTIONABLE,Thigh,2026-12-25,"Young (thigh) was estimated as a non-participant on the Rams' injury report Tuesday, Stu Jackson of the Rams' official site reports."
+2026-12-23T23:54:22+00:00,2026-12-23T01:26Z,14,Los Angeles Rams,LAR,4875196,Byron Young,LB,Active,,,,"Young (thigh) was estimated as a nonparticipant on the Rams' injury report Tuesday, Stu Jackson of the Rams' official site reports."
 2026-12-23T01:54:25+00:00,2026-12-23T01:28Z,7,Denver Broncos,DEN,3052885,Mike McGlinchey,OT,Questionable,QUESTIONABLE,Ankle Sprain,2026-12-25,"McGlinchey sustained a high-ankle sprain during the Broncos' 31-30 win over the Raiders on Sunday, Tom Pelissero of Netflix reports."
 2026-12-23T01:39:24+00:00,2026-12-23T01:29Z,4,Cincinnati Bengals,CIN,4430065,Cedric Johnson,DE,Out,OUT,Shoulder,2026-12-31,"Johnson (shoulder) has been ruled out for Sunday's game against the Colts, Paul Dehner Jr. of The Athletic reports."
 2026-12-23T01:54:25+00:00,2026-12-23T01:31Z,26,Seattle Seahawks,SEA,4686540,Tyrice Knight,LB,Active,,,,"Knight (ankle) was estimated as a full participant on the Seahawks' injury report Tuesday, John Boyle of the Seahawks' official site reports."
@@ -19345,3 +19346,6 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-23T23:39:16+00:00,2026-12-23T23:27Z,19,New York Giants,NYG,4429281,Korie Black,CB,Active,,,,
 2026-12-23T23:39:16+00:00,2026-12-23T23:29Z,18,New Orleans Saints,NO,3925350,Anfernee Jennings,LB,Questionable,QUESTIONABLE,Hamstring,2026-12-27,questionable
 2026-12-23T23:39:16+00:00,2026-12-23T23:29Z,18,New Orleans Saints,NO,4683813,Jonas Sanker,S,Questionable,QUESTIONABLE,Hamstring,2026-12-27,questionable
+2026-12-23T23:54:22+00:00,2026-12-23T23:34Z,14,Los Angeles Rams,LAR,4572371,Josh Wallace,CB,Active,,,,
+2026-12-23T23:54:22+00:00,2026-12-23T23:38Z,26,Seattle Seahawks,SEA,3929636,Irv Charles,WR,Questionable,QUESTIONABLE,Ribs,2026-12-25,questionable
+2026-12-23T23:54:22+00:00,2026-12-23T23:44Z,20,New York Jets,NYJ,4685248,David Bailey,LB,Questionable,QUESTIONABLE,Hamstring,2026-12-27,"Bailey (hamstring) was limited in practice Wednesday, Rich Cimini of ESPN.com reports."
