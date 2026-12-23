@@ -19122,6 +19122,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-23T01:54:25+00:00,2026-12-23T01:44Z,11,Indianapolis Colts,IND,4061956,Ashton Dulin,WR,Active,,,,Dulin caught one pass for seven yards on three targets in Sunday's 20-14 loss to the Titans.
 2026-12-23T02:09:12+00:00,2026-12-23T01:45Z,15,Miami Dolphins,MIA,4248425,Carlos Washington Jr.,RB,Active,,,,Washington did not handle any carries and did not catch his only target during Sunday's 28-7 loss at Green Bay. He returned five kicks for 118 yards.
 2026-12-23T02:09:12+00:00,2026-12-23T01:45Z,20,New York Jets,NYJ,4361372,Jeremy Ruckert,TE,Active,,,,Ruckert brought in both of his targets for 49 yards during the Jets' 35-14 win over the Cardinals on Sunday.
+2026-12-23T23:10:20+00:00,2026-12-23T01:45Z,20,New York Jets,NYJ,4361372,Jeremy Ruckert,TE,Questionable,QUESTIONABLE,Elbow,2026-12-27,Ruckert brought in both of his targets for 49 yards during the Jets' 35-14 win over the Cardinals on Sunday.
 2026-12-23T01:54:25+00:00,2026-12-23T01:46Z,11,Indianapolis Colts,IND,4874509,DJ Giddens,RB,Active,,,,Giddens didn't touch the ball in Sunday's 20-14 loss to the Titans.
 2026-12-23T02:09:12+00:00,2026-12-23T01:47Z,15,Miami Dolphins,MIA,4249417,Jalen Tolbert,WR,Active,,,,Tolbert was held without a catch (one target) in Sunday's 28-7 loss to the Packers.
 2026-12-23T02:09:12+00:00,2026-12-23T01:51Z,15,Miami Dolphins,MIA,4912052,Justin Joly,TE,Active,,,,Joly played nine special teams snaps during Sunday's 28-7 loss at Green Bay.
@@ -19272,3 +19273,36 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-23T22:25:10+00:00,2026-12-23T22:00Z,4,Cincinnati Bengals,CIN,4362238,Chase Brown,RB,Questionable,QUESTIONABLE,Left Ankle Sprain,2026-12-26,"Brown (ankle) was deemed a limited participant on Wednesday's injury report, Ben Baby of ESPN.com reports."
 2026-12-23T22:25:10+00:00,2026-12-23T22:05Z,14,Los Angeles Rams,LAR,16800,Davante Adams,WR,Injured Reserve,IR-R,Left Hamstring Surgery,2026-12-25,"Per Gary Klein of the Los Angeles Times, Adams (hamstring) ""did not appear restricted in any way"" at Wednesday's practice."
 2026-12-23T22:25:10+00:00,2026-12-23T22:10Z,1,Atlanta Falcons,ATL,4431194,Billy Bowman Jr.,CB,Active,,,,"Bowman (hamstring) was a full participant in Wednesday's practice, Tori McElhaney of the team's official site reports."
+2026-12-23T23:10:20+00:00,2026-12-23T22:12Z,5,Cleveland Browns,CLE,4685702,Quinshon Judkins,RB,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-27,"Judkins (concussion) was listed as a full practice participant Wednesday, Cordell Woodland of 105.7 The Fan Baltimore reports."
+2026-12-23T23:10:20+00:00,2026-12-23T22:13Z,16,Minnesota Vikings,MIN,3042519,Aaron Jones Sr.,RB,Questionable,QUESTIONABLE,Knee,2026-12-26,Jones (knee) remained a limited participant in practice Wednesday.
+2026-12-23T23:10:20+00:00,2026-12-23T22:13Z,26,Seattle Seahawks,SEA,4426385,Zach Charbonnet,RB,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-25,"Charbonnet (concussion) didn't practice Wednesday, Bob Condotta of The Seattle Times reports."
+2026-12-23T23:10:20+00:00,2026-12-23T22:19Z,30,Jacksonville Jaguars,JAX,4911851,LeQuint Allen Jr.,RB,Questionable,QUESTIONABLE,Shoulder,2026-12-27,Allen (shoulder) did not practice Wednesday.
+2026-12-23T23:10:20+00:00,2026-12-23T22:20Z,24,Los Angeles Chargers,LAC,4430968,Kimani Vidal,RB,Questionable,QUESTIONABLE,Knee - MCL Sprain,2026-12-27,questionable
+2026-12-23T23:10:20+00:00,2026-12-23T22:20Z,20,New York Jets,NYJ,4685248,David Bailey,LB,Questionable,QUESTIONABLE,Hamstring,2026-12-27,questionable
+2026-12-23T23:10:20+00:00,2026-12-23T22:20Z,20,New York Jets,NYJ,3117255,Harrison Phillips,DT,Questionable,QUESTIONABLE,Ankle,2026-12-27,questionable
+2026-12-23T23:10:20+00:00,2026-12-23T22:22Z,16,Minnesota Vikings,MIN,4036133,T.J. Hockenson,TE,Active,,,,Hockenson (chest) practiced fully Wednesday.
+2026-12-23T23:10:20+00:00,2026-12-23T22:25Z,23,Pittsburgh Steelers,PIT,4429164,Nick Herbig,LB,Questionable,QUESTIONABLE,Ribs,2026-12-27,questionable
+2026-12-23T23:10:20+00:00,2026-12-23T22:27Z,34,Houston Texans,HOU,4366031,Tank Dell,WR,Questionable,QUESTIONABLE,Abdomen,2026-12-24,The Texans list Dell (abdomen) as questionable for Thursday's game against the Eagles.
+2026-12-23T23:10:20+00:00,2026-12-23T22:31Z,23,Pittsburgh Steelers,PIT,4361411,Pat Freiermuth,TE,Questionable,QUESTIONABLE,Knee,2026-12-27,Freiermuth didn't participate in Wednesday's practice due to a knee injury.
+2026-12-23T23:10:20+00:00,2026-12-23T22:32Z,21,Philadelphia Eagles,PHI,4239934,AJ Dillon,RB,Active,,,,The Eagles signed Dillon from the practice squad to the active roster Wednesday.
+2026-12-23T23:10:20+00:00,2026-12-23T22:34Z,13,Las Vegas Raiders,LV,4432665,Brock Bowers,TE,Questionable,QUESTIONABLE,Ankle,2026-12-27,"Bowers (ankle) was a limited participant in Wednesday's practice, Sam Warren of The Athletic reports."
+2026-12-23T23:10:20+00:00,2026-12-23T22:34Z,23,Pittsburgh Steelers,PIT,17372,Chris Boswell,PK,Questionable,QUESTIONABLE,Back,2026-12-27,The Steelers listed Boswell (back) as a limited participant in Wednesday's practice.
+2026-12-23T23:10:20+00:00,2026-12-23T22:36Z,14,Los Angeles Rams,LAR,16800,Davante Adams,WR,Injured Reserve,IR-R,Left Hamstring Surgery,2027-01-03,"Adams (hamstring) had been ruled out for Friday's game at Seattle, Sarah Barshop of ESPN.com reports."
+2026-12-23T23:10:20+00:00,2026-12-23T22:38Z,13,Las Vegas Raiders,LV,4603186,Jack Bech,WR,Active,,,,"Bech is listed on the Raiders' Week 16 injury report with a neck issue but was a full participant in Wednesday's practice, Ryan McFadden of ESPN.com reports."
+2026-12-23T23:10:20+00:00,2026-12-23T22:39Z,21,Philadelphia Eagles,PHI,4567123,Byron Young,DT,Injured Reserve,IR,Pectoral,2027-02-15,The Eagles placed Young (pectoral) on injured reserve Wednesday.
+2026-12-23T23:10:20+00:00,2026-12-23T22:40Z,15,Miami Dolphins,MIA,4819257,Jonah Savaiinaea,G,Questionable,QUESTIONABLE,Ankle,2026-12-27,questionable
+2026-12-23T23:10:20+00:00,2026-12-23T22:41Z,15,Miami Dolphins,MIA,4360488,JuJu Brents,CB,Questionable,QUESTIONABLE,Knee,2026-12-27,questionable
+2026-12-23T23:10:20+00:00,2026-12-23T22:41Z,15,Miami Dolphins,MIA,3932335,Zayne Anderson,S,Questionable,QUESTIONABLE,Neck,2026-12-27,questionable
+2026-12-23T23:10:20+00:00,2026-12-23T22:45Z,24,Los Angeles Chargers,LAC,3123076,David Njoku,TE,Questionable,QUESTIONABLE,Foot,2026-12-27,questionable
+2026-12-23T23:10:20+00:00,2026-12-23T22:48Z,33,Baltimore Ravens,BAL,3126356,Marlon Humphrey,CB,Questionable,QUESTIONABLE,Concussion,2026-12-27,questionable
+2026-12-23T23:10:20+00:00,2026-12-23T22:48Z,21,Philadelphia Eagles,PHI,4685287,Jihaad Campbell,LB,Active,,,,Campbell (hip) practiced in full Wednesday and does not carry an injury designation for Thursday's game against Houston.
+2026-12-23T23:10:20+00:00,2026-12-23T22:49Z,33,Baltimore Ravens,BAL,11284,Calais Campbell,DE,Questionable,QUESTIONABLE,Ribs,2026-12-27,questionable
+2026-12-23T23:10:20+00:00,2026-12-23T22:50Z,33,Baltimore Ravens,BAL,4908867,Ethan Burke,LB,Questionable,QUESTIONABLE,Wrist,2026-12-27,questionable
+2026-12-23T23:10:20+00:00,2026-12-23T22:50Z,33,Baltimore Ravens,BAL,4575517,Kyle Hamilton,S,Questionable,QUESTIONABLE,Groin,2026-12-27,questionable
+2026-12-23T23:10:20+00:00,2026-12-23T22:50Z,33,Baltimore Ravens,BAL,4683188,Mike Green,LB,Questionable,QUESTIONABLE,Foot,2026-12-27,questionable
+2026-12-23T23:10:20+00:00,2026-12-23T22:51Z,33,Baltimore Ravens,BAL,4878287,Keondre Jackson,S,Questionable,QUESTIONABLE,Foot,2026-12-27,questionable
+2026-12-23T23:10:20+00:00,2026-12-23T22:54Z,21,Philadelphia Eagles,PHI,4685759,Jalen Carter,DT,Questionable,QUESTIONABLE,Neck,2026-12-24,Carter (neck) is listed as questionable for Thursday's game against Houston.
+2026-12-23T23:10:20+00:00,2026-12-23T22:57Z,4,Cincinnati Bengals,CIN,4240754,Boye Mafe,DE,Questionable,QUESTIONABLE,Heel,2026-12-26,questionable
+2026-12-23T23:10:20+00:00,2026-12-23T22:57Z,4,Cincinnati Bengals,CIN,4401811,Kyle Dugger,S,Questionable,QUESTIONABLE,Ankle,2026-12-26,questionable
+2026-12-23T23:10:20+00:00,2026-12-23T22:57Z,4,Cincinnati Bengals,CIN,4429946,PJ Jules,S,Active,,,,
+2026-12-23T23:10:20+00:00,2026-12-23T23:00Z,13,Las Vegas Raiders,LV,4429086,Michael Mayer,TE,Questionable,QUESTIONABLE,Knee,2026-12-27,Mayer didn't practice Wednesday due to a knee injury.
