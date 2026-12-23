@@ -18826,6 +18826,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-22T01:24:30+00:00,2026-12-22T01:05Z,34,Houston Texans,HOU,4366031,Tank Dell,WR,Questionable,QUESTIONABLE,Abdomen,2026-12-24,Dell (abdomen) was estimated as a limited practice participant on Monday's report.
 2026-12-22T01:24:30+00:00,2026-12-22T01:08Z,34,Houston Texans,HOU,4033812,Jake Hansen,LB,Active,,,,Hansen (back) was listed as a full participant at the Texans' walkthrough practice Monday.
 2026-12-22T01:24:30+00:00,2026-12-22T01:11Z,34,Houston Texans,HOU,4686422,Xavier Hutchinson,WR,Questionable,QUESTIONABLE,Hip,2026-12-24,Hutchinson (hip) was listed as a limited participant on Monday's estimated practice report.
+2026-12-23T00:24:20+00:00,2026-12-22T01:11Z,34,Houston Texans,HOU,4686422,Xavier Hutchinson,WR,Active,,,,Hutchinson (hip) was listed as a limited participant on Monday's estimated practice report.
 2026-12-22T01:24:30+00:00,2026-12-22T01:14Z,15,Miami Dolphins,MIA,4819257,Jonah Savaiinaea,G,Questionable,QUESTIONABLE,Ankle,2026-12-27,"Savaiinaea (ankle) is set to undergo an MRI on Monday, David Furones of the South Florida Sun Sentinel reports."
 2026-12-22T01:39:23+00:00,2026-12-22T01:15Z,26,Seattle Seahawks,SEA,4684543,Julian Neal,CB,Injured Reserve,IR-R,Hamstring,2026-12-25,"The Seahawks designated Neal (hamstring) to return from injured reserve Monday, John Boyle of the team's official site reports."
 2026-12-22T01:24:30+00:00,2026-12-22T01:16Z,6,Dallas Cowboys,DAL,5083754,Ryan Flournoy,WR,Active,,,,Flournoy caught five of six targets for 32 yards during Sunday's 30-23 loss to the Rams.
@@ -19057,4 +19058,10 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-22T23:54:37+00:00,2026-12-22T23:44Z,4,Cincinnati Bengals,CIN,4429946,PJ Jules,S,Questionable,QUESTIONABLE,Ankle,2026-12-26,questionable
 2026-12-22T23:54:37+00:00,2026-12-22T23:48Z,4,Cincinnati Bengals,CIN,4567098,Jordan Battle,S,Active,,,,
 2026-12-23T00:09:40+00:00,2026-12-22T23:53Z,21,Philadelphia Eagles,PHI,4241478,DeVonta Smith,WR,Active,,,,Smith (glute) was upgraded to a full participant on Tuesday's estimated injury report.
+2026-12-23T00:24:20+00:00,2026-12-23T00:05Z,21,Philadelphia Eagles,PHI,3121023,Dallas Goedert,TE,Active,,,,Smith (glute) was upgraded to a full participant on Tuesday's estimated injury report.
 2026-12-23T00:09:40+00:00,2026-12-23T00:06Z,12,Kansas City Chiefs,KC,4683062,Xavier Worthy,WR,Active,,,,Worthy caught one of two targets for 10 yards in Monday night's 23-20 loss to the Patriots.
+2026-12-23T00:24:20+00:00,2026-12-23T00:08Z,4,Cincinnati Bengals,CIN,4362238,Chase Brown,RB,Questionable,QUESTIONABLE,Left Ankle Sprain,2026-12-26,"Brown (ankle) was a limited participant in practice Tuesday, Charlie Goldsmith of Fox 19 Now Cincinnati reports."
+2026-12-23T00:24:20+00:00,2026-12-23T00:10Z,17,New England Patriots,NE,4361432,Romeo Doubs,WR,Active,,,,Doubs caught all three of his targets for 27 yards in Monday night's 23-20 win over the Chiefs.
+2026-12-23T00:24:20+00:00,2026-12-23T00:11Z,34,Houston Texans,HOU,4243956,Reed Blankenship,S,Active,,,,
+2026-12-23T00:24:20+00:00,2026-12-23T00:11Z,34,Houston Texans,HOU,4685724,Will Anderson Jr.,DE,Active,,,,
+2026-12-23T00:24:20+00:00,2026-12-23T00:18Z,4,Cincinnati Bengals,CIN,3116389,Samaje Perine,RB,Questionable,QUESTIONABLE,Hip,2026-12-26,"Perine (hip) was listed as a limited participant for Tuesday's practice walkthrough, Charlie Goldsmith of Fox 19 Now Cincinnati reports."
