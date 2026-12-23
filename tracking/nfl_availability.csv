@@ -19103,6 +19103,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-23T01:24:53+00:00,2026-12-23T01:07Z,1,Atlanta Falcons,ATL,4372066,Jake Moody,PK,Active,,,,Moody made both of his extra-point attempts during Atlanta's 22-21 win over Washington on Sunday.
 2026-12-23T01:39:24+00:00,2026-12-23T01:08Z,24,Los Angeles Chargers,LAC,5084965,Isaiah World,OT,Out,NFI-R,Left Knee - ACL Surgery,2026-12-27,"The Chargers designated World (knee) to return from injured reserve Tuesday, Eric Smith of the Chargers' official site reports."
 2026-12-23T01:24:53+00:00,2026-12-23T01:09Z,34,Houston Texans,HOU,4695705,Marlin Klein,TE,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-24,Klein (concussion) did not participate at practice Tuesday.
+2026-12-23T23:24:01+00:00,2026-12-23T01:09Z,34,Houston Texans,HOU,4695705,Marlin Klein,TE,Out,OUT,Concussion Concussion,2027-01-04,Klein (concussion) did not participate at practice Tuesday.
 2026-12-23T01:24:53+00:00,2026-12-23T01:10Z,14,Los Angeles Rams,LAR,3122132,Myles Garrett,DE,Questionable,QUESTIONABLE,Knee,2026-12-25,questionable
 2026-12-23T01:24:53+00:00,2026-12-23T01:11Z,26,Seattle Seahawks,SEA,4247808,Ty Okada,S,Active,,,,"Okada (knee) was estimated as a full practice participant Tuesday, John Boyle of the Seahawks' official site reports."
 2026-12-23T01:39:24+00:00,2026-12-23T01:14Z,14,Los Angeles Rams,LAR,16800,Davante Adams,WR,Injured Reserve,IR-R,Left Hamstring Surgery,2026-12-25,"Adams (hamstring) was deemed a limited participant in Tuesday's practice walkthrough, John Boyle of the Seahawks&#39; official site reports."
@@ -19305,4 +19306,21 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-23T23:10:20+00:00,2026-12-23T22:57Z,4,Cincinnati Bengals,CIN,4240754,Boye Mafe,DE,Questionable,QUESTIONABLE,Heel,2026-12-26,questionable
 2026-12-23T23:10:20+00:00,2026-12-23T22:57Z,4,Cincinnati Bengals,CIN,4401811,Kyle Dugger,S,Questionable,QUESTIONABLE,Ankle,2026-12-26,questionable
 2026-12-23T23:10:20+00:00,2026-12-23T22:57Z,4,Cincinnati Bengals,CIN,4429946,PJ Jules,S,Active,,,,
+2026-12-23T23:24:01+00:00,2026-12-23T22:58Z,21,Philadelphia Eagles,PHI,4426331,Nolan Smith Jr.,LB,Active,,,,"Smith (elbow) was a limited participant in practice Wednesday, though he does not carry an injury designation for Thursday's game against Houston."
 2026-12-23T23:10:20+00:00,2026-12-23T23:00Z,13,Las Vegas Raiders,LV,4429086,Michael Mayer,TE,Questionable,QUESTIONABLE,Knee,2026-12-27,Mayer didn't practice Wednesday due to a knee injury.
+2026-12-23T23:24:01+00:00,2026-12-23T23:01Z,5,Cleveland Browns,CLE,3040471,Maliek Collins,DT,Questionable,QUESTIONABLE,Neck,2026-12-27,questionable
+2026-12-23T23:24:01+00:00,2026-12-23T23:02Z,5,Cleveland Browns,CLE,3115485,Elgton Jenkins,C,Questionable,QUESTIONABLE,Knee,2026-12-27,questionable
+2026-12-23T23:24:01+00:00,2026-12-23T23:02Z,5,Cleveland Browns,CLE,4837186,Emmanuel McNeil-Warren,S,Questionable,QUESTIONABLE,Hip,2026-12-27,questionable
+2026-12-23T23:24:01+00:00,2026-12-23T23:03Z,5,Cleveland Browns,CLE,4613104,Malachi Corley,WR,Questionable,QUESTIONABLE,Quadriceps,2026-12-27,questionable
+2026-12-23T23:24:01+00:00,2026-12-23T23:03Z,5,Cleveland Browns,CLE,4873232,Mason Graham,DT,Questionable,QUESTIONABLE,Shin,2026-12-27,questionable
+2026-12-23T23:24:01+00:00,2026-12-23T23:03Z,5,Cleveland Browns,CLE,4695783,Myles Harden,CB,Questionable,QUESTIONABLE,Hamstring,2026-12-27,questionable
+2026-12-23T23:24:01+00:00,2026-12-23T23:03Z,24,Los Angeles Chargers,LAC,3123076,David Njoku,TE,Questionable,QUESTIONABLE,Foot,2026-12-27,Njoku was a limited participant in Wednesday's practice due to a foot injury.
+2026-12-23T23:24:01+00:00,2026-12-23T23:04Z,5,Cleveland Browns,CLE,4578085,Jared Verse,DE,Questionable,QUESTIONABLE,Knee,2026-12-27,questionable
+2026-12-23T23:24:01+00:00,2026-12-23T23:04Z,5,Cleveland Browns,CLE,4567242,Sam Williams,LB,Questionable,QUESTIONABLE,Knee,2026-12-27,questionable
+2026-12-23T23:24:01+00:00,2026-12-23T23:06Z,21,Philadelphia Eagles,PHI,4245185,Riq Woolen,CB,Out,OUT,Quadriceps,2027-01-03,Woolen (quadriceps) won't play in Thursday's game versus Houston.
+2026-12-23T23:24:01+00:00,2026-12-23T23:09Z,34,Houston Texans,HOU,4242227,Ed Ingram,G,Out,OUT,Ankle,2027-01-04,out
+2026-12-23T23:24:01+00:00,2026-12-23T23:09Z,24,Los Angeles Chargers,LAC,4686612,Tre' Harris,WR,Questionable,QUESTIONABLE,Back,2026-12-27,Harris (back) didn't participate in Wednesday's practice.
+2026-12-23T23:24:01+00:00,2026-12-23T23:12Z,34,Houston Texans,HOU,4426350,Henry To'oTo'o,LB,Out,OUT,Shoulder,2027-01-04,out
+2026-12-23T23:24:01+00:00,2026-12-23T23:12Z,34,Houston Texans,HOU,4361366,Tommy Togiai,DT,Out,OUT,Hip,2027-01-04,out
+2026-12-23T23:24:01+00:00,2026-12-23T23:13Z,34,Houston Texans,HOU,4360189,Logan Hall,DE,Active,,,,
+2026-12-23T23:24:01+00:00,2026-12-23T23:14Z,33,Baltimore Ravens,BAL,4876132,Josh Cuevas,TE,Questionable,QUESTIONABLE,Concussion,2026-12-27,"Cuevas (concussion) was limited during Wednesday's practice, Brian Wacker of The Baltimore Sun reports."
