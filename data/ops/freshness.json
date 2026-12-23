@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-23T01:56:19.835481+00:00",
+      "detail": "market in 26s",
+      "mode": "NHL Tuesday night",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-23T01:56:19.652805+00:00",
+      "detail": "19 cards, 16 NFL cards, 38 NHL cards, 38 teams, 32 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-23T01:41:11.706883+00:00",
       "detail": "market in 26s",
       "mode": "NHL Tuesday night",
@@ -1280,24 +1293,11 @@
       "detail": "16 cards, 17 NFL cards, 38 NHL cards, 32 teams, 31 NFL teams",
       "name": "build",
       "ok": true
-    },
-    {
-      "at": "2026-12-20T23:40:56.274181+00:00",
-      "detail": "market in 18s",
-      "mode": "NFL Sunday",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-12-20T23:40:56.122022+00:00",
-      "detail": "16 cards, 17 NFL cards, 38 NHL cards, 32 teams, 31 NFL teams",
-      "name": "build",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-23T01:41:11.494851+00:00",
+      "at": "2026-12-23T01:56:19.652805+00:00",
       "detail": "19 cards, 16 NFL cards, 38 NHL cards, 38 teams, 32 NFL teams",
       "name": "build",
       "ok": true
@@ -1309,7 +1309,7 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-23T01:41:11.706883+00:00",
+      "at": "2026-12-23T01:56:19.835481+00:00",
       "detail": "market in 26s",
       "mode": "NHL Tuesday night",
       "name": "poll",
@@ -1324,7 +1324,7 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-23T01:41:11.494851+00:00",
+      "at": "2026-12-23T01:56:19.652805+00:00",
       "detail": "19 cards, 16 NFL cards, 38 NHL cards, 38 teams, 32 NFL teams",
       "name": "build",
       "ok": true
@@ -1336,7 +1336,7 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-23T01:41:11.706883+00:00",
+      "at": "2026-12-23T01:56:19.835481+00:00",
       "detail": "market in 26s",
       "mode": "NHL Tuesday night",
       "name": "poll",
