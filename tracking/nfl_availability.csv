@@ -19290,6 +19290,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-23T23:10:20+00:00,2026-12-23T22:31Z,23,Pittsburgh Steelers,PIT,4361411,Pat Freiermuth,TE,Questionable,QUESTIONABLE,Knee,2026-12-27,Freiermuth didn't participate in Wednesday's practice due to a knee injury.
 2026-12-23T23:10:20+00:00,2026-12-23T22:32Z,21,Philadelphia Eagles,PHI,4239934,AJ Dillon,RB,Active,,,,The Eagles signed Dillon from the practice squad to the active roster Wednesday.
 2026-12-23T23:10:20+00:00,2026-12-23T22:34Z,13,Las Vegas Raiders,LV,4432665,Brock Bowers,TE,Questionable,QUESTIONABLE,Ankle,2026-12-27,"Bowers (ankle) was a limited participant in Wednesday's practice, Sam Warren of The Athletic reports."
+2026-12-24T22:09:28+00:00,2026-12-23T22:34Z,13,Las Vegas Raiders,LV,4432665,Brock Bowers,TE,Active,,,,"Bowers (ankle) was a limited participant in Wednesday's practice, Sam Warren of The Athletic reports."
 2026-12-23T23:10:20+00:00,2026-12-23T22:34Z,23,Pittsburgh Steelers,PIT,17372,Chris Boswell,PK,Questionable,QUESTIONABLE,Back,2026-12-27,The Steelers listed Boswell (back) as a limited participant in Wednesday's practice.
 2026-12-23T23:10:20+00:00,2026-12-23T22:36Z,14,Los Angeles Rams,LAR,16800,Davante Adams,WR,Injured Reserve,IR-R,Left Hamstring Surgery,2027-01-03,"Adams (hamstring) had been ruled out for Friday's game at Seattle, Sarah Barshop of ESPN.com reports."
 2026-12-23T23:10:20+00:00,2026-12-23T22:38Z,13,Las Vegas Raiders,LV,4603186,Jack Bech,WR,Active,,,,"Bech is listed on the Raiders' Week 16 injury report with a neck issue but was a full participant in Wednesday's practice, Ryan McFadden of ESPN.com reports."
@@ -19479,7 +19480,51 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-24T21:09:28+00:00,2026-12-24T20:47Z,23,Pittsburgh Steelers,PIT,4361411,Pat Freiermuth,TE,Questionable,QUESTIONABLE,Knee,2026-12-27,"Freiermuth (knee/hamstring) did not participate in Thursday's practice, Brooke Pryor of ESPN.com reports."
 2026-12-24T21:09:28+00:00,2026-12-24T20:52Z,11,Indianapolis Colts,IND,4429684,Anthony Gould,WR,Active,,,,Gould (knee) does not have an injury designation for Saturday's game against the Bengals.
 2026-12-24T21:09:28+00:00,2026-12-24T20:54Z,16,Minnesota Vikings,MIN,3042519,Aaron Jones Sr.,RB,Active,,,,
+2026-12-24T22:09:28+00:00,2026-12-24T20:57Z,16,Minnesota Vikings,MIN,3042519,Aaron Jones Sr.,RB,Active,,,,Jones (knee) doesn't have a designation for Saturday's game against the Commanders.
 2026-12-24T21:09:28+00:00,2026-12-24T20:58Z,33,Baltimore Ravens,BAL,11284,Calais Campbell,DE,Active,,,,
 2026-12-24T21:09:28+00:00,2026-12-24T20:58Z,33,Baltimore Ravens,BAL,4908867,Ethan Burke,LB,Active,,,,
 2026-12-24T21:09:28+00:00,2026-12-24T20:59Z,23,Pittsburgh Steelers,PIT,4431590,Jack Sawyer,LB,Active,,,,"Sawyer (knee) was a full participant in Thursday's practice, Mike DeFabo of The Athletic reports."
 2026-12-24T21:09:28+00:00,2026-12-24T21:01Z,33,Baltimore Ravens,BAL,4876132,Josh Cuevas,TE,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-27,Cuevas (concussion) was a full participant in Thursday's practice.
+2026-12-24T22:09:28+00:00,2026-12-24T21:03Z,26,Seattle Seahawks,SEA,4426385,Zach Charbonnet,RB,Out,OUT,Concussion Concussion,2027-01-03,"Charbonnet (concussion) has been ruled out for Friday's game against the Rams, Bob Condotta of The Seattle Times reports."
+2026-12-24T22:09:28+00:00,2026-12-24T21:07Z,5,Cleveland Browns,CLE,4685702,Quinshon Judkins,RB,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-27,Judkins (concussion) practiced fully Thursday.
+2026-12-24T22:09:28+00:00,2026-12-24T21:10Z,21,Philadelphia Eagles,PHI,4714365,Carson Steele,RB,Active,,,,The Eagles elevated Steele from the practice squad to the active roster ahead of Thursday's game against the Texans.
+2026-12-24T22:09:28+00:00,2026-12-24T21:11Z,28,Washington Commanders,WSH,2976212,Stefon Diggs,WR,Active,,,,Diggs (knee) doesn't have a designation for Sunday's contest in Minnesota.
+2026-12-24T22:09:28+00:00,2026-12-24T21:13Z,21,Philadelphia Eagles,PHI,4362186,Erik Ezukanma,WR,Active,,,,The Eagles elevated Ezukanma from the practice squad to the active roster ahead of Thursday's game against the Texans.
+2026-12-24T22:09:28+00:00,2026-12-24T21:15Z,28,Washington Commanders,WSH,5081432,Antonio Williams,WR,Active,,,,Williams (knee) doesn't have a designation for Saturday's game at Minnesota.
+2026-12-24T22:09:28+00:00,2026-12-24T21:17Z,30,Jacksonville Jaguars,JAX,4362619,Chris Rodriguez Jr.,RB,Active,,,,Rodriguez (neck) was a full participant in Thursday's practice.
+2026-12-24T22:09:28+00:00,2026-12-24T21:19Z,25,San Francisco 49ers,SF,16737,Mike Evans,WR,Questionable,QUESTIONABLE,Achilles Tendinitis,2026-12-27,"Evans (Achilles) didn't practice Thursday, Matt Maiocco of NBC Sports Bay Area reports."
+2026-12-24T22:09:28+00:00,2026-12-24T21:21Z,17,New England Patriots,NE,4427095,DeMario Douglas,WR,Active,,,,Douglas (ankle/hip) was a full participant in Thursday's practice.
+2026-12-24T22:09:28+00:00,2026-12-24T21:23Z,17,New England Patriots,NE,4569173,Rhamondre Stevenson,RB,Questionable,QUESTIONABLE,Knee,2026-12-27,Stevenson (knee) was listed as a limited practice participant Thursday.
+2026-12-24T22:09:28+00:00,2026-12-24T21:23Z,25,San Francisco 49ers,SF,3126486,Deebo Samuel Sr.,WR,Questionable,QUESTIONABLE,Right Shoulder,2026-12-27,"Samuel (shoulder) didn't take part in Thursday's practice, Matt Maiocco of NBC Sports Bay Area reports."
+2026-12-24T22:09:28+00:00,2026-12-24T21:28Z,19,New York Giants,NYG,4040655,Darnell Mooney,WR,Questionable,QUESTIONABLE,Knee,2026-12-28,"Mooney (knee) did not participate in Thursday's practice, Matt Citak of the Giants' official site reports."
+2026-12-24T22:09:28+00:00,2026-12-24T21:31Z,24,Los Angeles Chargers,LAC,3123076,David Njoku,TE,Active,,,,Njoku (foot) was a full participant in Thursday's practice.
+2026-12-24T22:09:28+00:00,2026-12-24T21:33Z,3,Chicago Bears,CHI,4239094,Coby Bryant,S,Injured Reserve,IR-R,Left Knee Surgery,2027-01-03,Bryant (knee) has been ruled out for Friday's game against the Packers.
+2026-12-24T22:09:28+00:00,2026-12-24T21:35Z,3,Chicago Bears,CHI,4242402,Elijah Hicks,S,Injured Reserve,IR,Toe,2027-01-23,The Bears placed Hicks (toe) on injured reserve Thursday.
+2026-12-24T22:09:28+00:00,2026-12-24T21:35Z,16,Minnesota Vikings,MIN,4431520,Chaz Chambliss,LB,Active,,,,
+2026-12-24T22:09:28+00:00,2026-12-24T21:37Z,30,Jacksonville Jaguars,JAX,4882093,Bhayshul Tuten,RB,Questionable,QUESTIONABLE,Ankle,2026-12-27,Tuten (ankle/foot) remained a limited participant in practice Thursday.
+2026-12-24T22:09:28+00:00,2026-12-24T21:38Z,3,Chicago Bears,CHI,4034953,C.J. Gardner-Johnson,S,Active,,,,The Bears elevated Gardner-Johnson from the practice squad to the active roster Thursday.
+2026-12-24T22:09:28+00:00,2026-12-24T21:41Z,7,Denver Broncos,DEN,3894915,D.J. Jones,DT,Active,,,,
+2026-12-24T22:09:28+00:00,2026-12-24T21:41Z,7,Denver Broncos,DEN,4040608,Jonathon Cooper,LB,Out,OUT,Ankle,2027-01-03,out
+2026-12-24T22:09:28+00:00,2026-12-24T21:41Z,7,Denver Broncos,DEN,4683535,Tyler Onyedim,DT,Active,,,,
+2026-12-24T22:09:28+00:00,2026-12-24T21:43Z,2,Buffalo Bills,BUF,3127294,Greg Gaines,DT,Injured Reserve,IR,Ankle,2027-01-23,ir
+2026-12-24T22:09:28+00:00,2026-12-24T21:43Z,3,Chicago Bears,CHI,4257364,Zavier Scott,RB,Injured Reserve,IR-R,Thumb,2027-01-03,Scott (thumb) has been ruled out for Friday's game against the Packers.
+2026-12-24T22:09:28+00:00,2026-12-24T21:43Z,8,Detroit Lions,DET,4374302,Amon-Ra St. Brown,WR,Questionable,QUESTIONABLE,Ribs Fracture,2026-12-28,"St. Brown said Thursday that he has a broken rib, and his status for Monday's game versus the Giants will be dependent on ""pain tolerance,"" Tim Twentyman of the"
+2026-12-24T22:09:28+00:00,2026-12-24T21:44Z,2,Buffalo Bills,BUF,4688552,Keleki Latu,TE,Out,OUT,Thumb,2027-01-03,out
+2026-12-24T22:09:28+00:00,2026-12-24T21:44Z,2,Buffalo Bills,BUF,4432715,Landon Jackson,DE,Out,OUT,Concussion Concussion,2027-01-03,out
+2026-12-24T22:09:28+00:00,2026-12-24T21:46Z,16,Minnesota Vikings,MIN,3921690,Josh Oliver,TE,Injured Reserve,IR-R,Biceps Surgery,2027-01-03,"Oliver (biceps) has been ruled out for Saturday's game against the Commanders, Craig Peters of the Vikings' official site reports."
+2026-12-24T22:09:28+00:00,2026-12-24T21:47Z,20,New York Jets,NYJ,3117255,Harrison Phillips,DT,Active,,,,
+2026-12-24T22:09:28+00:00,2026-12-24T21:48Z,16,Minnesota Vikings,MIN,4259252,James Pierre,CB,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-26,"Pierre (concussion) is listed as questionable for Saturday's game against the Commanders, Craig Peters of the Vikings' official site reports."
+2026-12-24T22:09:28+00:00,2026-12-24T21:50Z,16,Minnesota Vikings,MIN,16772,Kyle Van Noy,LB,Out,OUT,Hamstring,2027-01-03,"Van Noy (hamstring) has been ruled out for Saturday's game against the Commanders, Craig Peters of the Vikings' official site reports."
+2026-12-24T22:09:28+00:00,2026-12-24T21:53Z,13,Las Vegas Raiders,LV,2972342,Adam Butler,DT,Questionable,QUESTIONABLE,Illness,2026-12-27,questionable
+2026-12-24T22:09:28+00:00,2026-12-24T21:54Z,26,Seattle Seahawks,SEA,4372020,Josh Jobe,CB,Out,OUT,Knee - MCL Sprain,2027-01-03,out
+2026-12-24T22:09:28+00:00,2026-12-24T21:54Z,26,Seattle Seahawks,SEA,3129308,Quenton Nelson,G,Active,,,,
+2026-12-24T22:09:28+00:00,2026-12-24T21:55Z,26,Seattle Seahawks,SEA,4887558,Emanuel Wilson,RB,Active,,,,"Wilson is expected to operate as the Seahawks' RB1 against the Rams on Friday due to the absence of Zach Charbonnet (concussion), Bob Condotta of The Seattle Ti"
+2026-12-24T22:09:28+00:00,2026-12-24T21:59Z,19,New York Giants,NYG,2531358,Chris Manhertz,TE,Questionable,QUESTIONABLE,Knee,2026-12-28,questionable
+2026-12-24T22:09:28+00:00,2026-12-24T21:59Z,19,New York Giants,NYG,4870914,Francis Mauigoa,OT,Active,,,,
+2026-12-24T22:09:28+00:00,2026-12-24T22:00Z,8,Detroit Lions,DET,4361529,Isiah Pacheco,RB,Questionable,QUESTIONABLE,Ankle Sprain,2026-12-28,"Pacheco (ankle) was a limited participant in Thursday's practice, Tim Twentyman of the Lions' official site reports."
+2026-12-24T22:09:28+00:00,2026-12-24T22:00Z,19,New York Giants,NYG,4426326,Kayvon Thibodeaux,LB,Questionable,QUESTIONABLE,Jaw,2026-12-28,questionable
+2026-12-24T22:09:28+00:00,2026-12-24T22:02Z,28,Washington Commanders,WSH,4568617,Jordan Magee,LB,Active,,,,
+2026-12-24T22:09:28+00:00,2026-12-24T22:02Z,28,Washington Commanders,WSH,4242205,K'Lavon Chaisson,LB,Active,,,,
+2026-12-24T22:09:28+00:00,2026-12-24T22:02Z,28,Washington Commanders,WSH,4262199,Sam Cosmi,G,Active,,,,
+2026-12-24T22:09:28+00:00,2026-12-24T22:03Z,28,Washington Commanders,WSH,4239694,Amik Robertson,CB,Active,,,,
+2026-12-24T22:09:28+00:00,2026-12-24T22:03Z,28,Washington Commanders,WSH,2980080,Deatrich Wise Jr.,DE,Active,,,,
