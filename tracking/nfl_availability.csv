@@ -19229,6 +19229,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-23T21:24:50+00:00,2026-12-23T20:48Z,14,Los Angeles Rams,LAR,16800,Davante Adams,WR,Injured Reserve,IR-R,Left Hamstring Surgery,2026-12-25,"Adams (hamstring) will be listed as a limited participant in Wednesday's practice, Nate Atkins of The Athletic reports."
 2026-12-23T21:24:50+00:00,2026-12-23T20:48Z,27,Tampa Bay Buccaneers,TB,4034790,Antoine Winfield Jr.,S,Questionable,QUESTIONABLE,Ankle,2026-12-27,"Winfield (ankle) returned to practice Wednesday as a limited participant, Brianna Dix of the Buccaneers' official site reports."
 2026-12-23T21:24:50+00:00,2026-12-23T20:50Z,9,Green Bay Packers,GB,4047365,Josh Jacobs,RB,Questionable,QUESTIONABLE,Illness,2026-12-25,"Jacobs (finger/illness) was a limited practice participant Wednesday, Matt Schneidman of The Athletic reports."
+2026-12-24T19:09:28+00:00,2026-12-23T20:50Z,9,Green Bay Packers,GB,4047365,Josh Jacobs,RB,Active,,,,"Jacobs (finger/illness) was a limited practice participant Wednesday, Matt Schneidman of The Athletic reports."
 2026-12-23T21:24:50+00:00,2026-12-23T20:52Z,29,Carolina Panthers,CAR,2576925,Darren Waller,TE,Questionable,QUESTIONABLE,Knee Soreness,2026-12-27,Carolina listed Waller (knee) as a non-participant in Wednesday's practice.
 2026-12-23T21:24:50+00:00,2026-12-23T20:52Z,11,Indianapolis Colts,IND,4240896,Micheal Clemons,DE,Active,,,,
 2026-12-23T21:24:50+00:00,2026-12-23T20:55Z,1,Atlanta Falcons,ATL,4595343,Kendal Daniels,LB,Questionable,QUESTIONABLE,Achilles,2026-12-27,questionable
@@ -19417,3 +19418,22 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-24T18:09:31+00:00,2026-12-24T17:50Z,28,Washington Commanders,WSH,3929865,Charles Omenihu,DE,Out,OUT,Calf,2027-01-02,"Omenihu (calf) has been ruled out for Saturday's Week 16 battle versus the Vikings, Tashan Reed of The Washington Post reports."
 2026-12-24T18:09:31+00:00,2026-12-24T17:55Z,23,Pittsburgh Steelers,PIT,4361411,Pat Freiermuth,TE,Questionable,QUESTIONABLE,Knee,2026-12-27,"Freiermuth (knee) didn't participate in team practice Thursday but did work off to the side, Nick Farabaugh of PennLive.com reports."
 2026-12-24T18:09:31+00:00,2026-12-24T18:01Z,28,Washington Commanders,WSH,4360378,Quan Martin,S,Out,OUT,Groin,2027-01-02,"Commanders head coach Dan Quinn said Thursday that Martin (groin) won't play Saturday versus the Vikings, Tashan Reed of The Washington Post reports."
+2026-12-24T19:09:28+00:00,2026-12-24T18:08Z,1,Atlanta Falcons,ATL,3672833,Chris Lindstrom,G,Active,,,,
+2026-12-24T19:09:28+00:00,2026-12-24T18:08Z,1,Atlanta Falcons,ATL,4429014,Gervon Dexter Sr.,DT,Active,,,,
+2026-12-24T19:09:28+00:00,2026-12-24T18:08Z,1,Atlanta Falcons,ATL,3917914,Olamide Zaccheaus,WR,Active,,,,
+2026-12-24T19:09:28+00:00,2026-12-24T18:09Z,1,Atlanta Falcons,ATL,4361510,Cameron Thomas,DE,Questionable,QUESTIONABLE,Groin,2026-12-27,questionable
+2026-12-24T19:09:28+00:00,2026-12-24T18:09Z,11,Indianapolis Colts,IND,4682909,Justin Walley,CB,Out,OUT,Concussion Concussion,2027-01-03,"Walley (concussion) has been ruled out for Saturday's matchup against Cincinnati, Mike Chappell of Fox 59 News Indianapolis reports."
+2026-12-24T19:09:28+00:00,2026-12-24T18:10Z,1,Atlanta Falcons,ATL,4240596,C.J. Henderson,CB,Questionable,QUESTIONABLE,Ankle,2026-12-27,questionable
+2026-12-24T19:09:28+00:00,2026-12-24T18:12Z,1,Atlanta Falcons,ATL,4360248,Kyle Pitts Sr.,TE,Questionable,QUESTIONABLE,Foot,2026-12-27,"Pitts (foot) was listed as a limited participant on Thursday's injury report, Daniel Flick of The Atlanta Journal-Constitution reports."
+2026-12-24T19:09:28+00:00,2026-12-24T18:14Z,4,Cincinnati Bengals,CIN,4401811,Kyle Dugger,S,Out,OUT,Ankle,2026-12-31,"Dugger (ankle) has been ruled out for Saturday's clash against the Colts, Charlie Goldsmith of Fox 19 Now Cincinnati reports."
+2026-12-24T19:09:28+00:00,2026-12-24T18:15Z,1,Atlanta Falcons,ATL,4426502,Drake London,WR,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-27,"London (concussion) practiced in a limited capacity Thursday, Daniel Flick of The Atlanta Journal-Constitution reports."
+2026-12-24T19:09:28+00:00,2026-12-24T18:22Z,1,Atlanta Falcons,ATL,4430807,Bijan Robinson,RB,Questionable,QUESTIONABLE,Knee,2026-12-27,"Robinson (knee) was a non-participant in Thursday's practice, per Daniel Flick of The Atlanta Journal-Constitution, but he is ""improving"" and could still play S"
+2026-12-24T19:09:28+00:00,2026-12-24T18:32Z,1,Atlanta Falcons,ATL,4595343,Kendal Daniels,LB,Questionable,QUESTIONABLE,Achilles,2026-12-27,"Daniles (Achilles) was a limited practice participant Thursday, Tori McElhaney of the Falcons' official site reports."
+2026-12-24T19:09:28+00:00,2026-12-24T18:41Z,3,Chicago Bears,CHI,4361093,Kyler Gordon,CB,Out,OUT,Hamstring Strain,2027-01-03,out
+2026-12-24T19:09:28+00:00,2026-12-24T18:42Z,3,Chicago Bears,CHI,4240900,Buddy Johnson,LB,Out,OUT,Hamstring,2027-01-03,out
+2026-12-24T19:09:28+00:00,2026-12-24T18:42Z,3,Chicago Bears,CHI,4429067,Clark Phillips III,CB,Out,OUT,Knee,2027-01-03,out
+2026-12-24T19:09:28+00:00,2026-12-24T18:42Z,3,Chicago Bears,CHI,4242402,Elijah Hicks,S,Out,OUT,Toe,2027-01-03,out
+2026-12-24T19:09:28+00:00,2026-12-24T18:45Z,3,Chicago Bears,CHI,4723086,Colston Loveland,TE,Active,,,,Loveland (knee) doesn't have a designation for Friday's game against the Packers.
+2026-12-24T19:09:28+00:00,2026-12-24T18:55Z,17,New England Patriots,NE,4432710,TreVeyon Henderson,RB,Injured Reserve,IR-R,Illness,2026-12-27,"Henderson (illness, IR) isn't present at practice Thursday, Evan Lazar of the Patriots' official site reports."
+2026-12-24T19:09:28+00:00,2026-12-24T19:00Z,9,Green Bay Packers,GB,4248528,Christian Watson,WR,Active,,,,"Watson (quadricep) doesn't have a designation for Friday's game at Chicago, Adam Schefter of ESPN reports."
+2026-12-24T19:09:28+00:00,2026-12-24T19:01Z,17,New England Patriots,NE,4569173,Rhamondre Stevenson,RB,Questionable,QUESTIONABLE,Knee,2026-12-27,"Stevenson (knee) was absent from Thursday's practice, Evan Lazar of Patriots.com reports."
