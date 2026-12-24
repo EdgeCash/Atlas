@@ -19365,11 +19365,13 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-24T00:39:55+00:00,2026-12-24T00:24Z,22,Arizona Cardinals,ARI,4566198,Lake McRee,TE,Active,,,,McRee was signed to the Cardinals' active roster Wednesday.
 2026-12-24T00:54:05+00:00,2026-12-24T00:28Z,16,Minnesota Vikings,MIN,2573079,Carson Wentz,QB,Active,,,,Wentz (back) was a full participant in Wednesday's practice.
 2026-12-24T00:54:05+00:00,2026-12-24T00:28Z,18,New Orleans Saints,NO,3124890,Kaden Elliss,LB,Questionable,QUESTIONABLE,Knee,2026-12-27,Elliss (knee) was a limited participant at practice Wednesday.
+2026-12-24T20:09:30+00:00,2026-12-24T00:28Z,18,New Orleans Saints,NO,3124890,Kaden Elliss,LB,Active,,,,Elliss (knee) was a limited participant at practice Wednesday.
 2026-12-24T00:39:55+00:00,2026-12-24T00:31Z,25,San Francisco 49ers,SF,4372561,Isaac Guerendo,RB,Out,PUP-R,Pectoral Surgery,2026-12-27,Guerendo (pectoral) was designated to return from the reserve/PUP list Wednesday.
 2026-12-24T00:54:05+00:00,2026-12-24T00:33Z,14,Los Angeles Rams,LAR,4875196,Byron Young,LB,Active,,,,Young (thigh) was a full participant in Wednesday's practice.
 2026-12-24T00:54:05+00:00,2026-12-24T00:33Z,18,New Orleans Saints,NO,4241993,Pete Werner,LB,Questionable,QUESTIONABLE,Hamstring,2026-12-27,Werner (hamstring) was a limited participant at practice Wednesday.
 2026-12-24T00:54:05+00:00,2026-12-24T00:36Z,14,Los Angeles Rams,LAR,4572371,Josh Wallace,CB,Active,,,,Wallace (hamstring) was a full participant in Wednesday's practice.
 2026-12-24T00:54:05+00:00,2026-12-24T00:37Z,18,New Orleans Saints,NO,4683813,Jonas Sanker,S,Questionable,QUESTIONABLE,Hamstring,2026-12-27,Sanker (hamstring) was a limited participant at practice Wednesday.
+2026-12-24T20:09:30+00:00,2026-12-24T00:37Z,18,New Orleans Saints,NO,4683813,Jonas Sanker,S,Active,,,,Sanker (hamstring) was a limited participant at practice Wednesday.
 2026-12-24T01:09:29+00:00,2026-12-24T00:43Z,30,Jacksonville Jaguars,JAX,5121433,Zach Durfee,DE,Injured Reserve,IR-R,Upper Body,2026-12-27,The Jaguars opened Durfee's (upper body) 21-day practice window to return from injured reserve.
 2026-12-24T01:09:29+00:00,2026-12-24T00:45Z,24,Los Angeles Chargers,LAC,3843769,Donte Jackson,CB,Active,,,,Jackson (hamstring) wasn't listed on the Chargers' injury report Wednesday.
 2026-12-24T01:09:29+00:00,2026-12-24T00:49Z,10,Tennessee Titans,TEN,4876319,Jackson Slater,G,Injured Reserve,IR,Foot,2027-02-15,"Slater (foot) will not be activated from injured reserve this season, Jim Wyatt of the Titans' official site reports."
@@ -19435,5 +19437,21 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-24T19:09:28+00:00,2026-12-24T18:42Z,3,Chicago Bears,CHI,4242402,Elijah Hicks,S,Out,OUT,Toe,2027-01-03,out
 2026-12-24T19:09:28+00:00,2026-12-24T18:45Z,3,Chicago Bears,CHI,4723086,Colston Loveland,TE,Active,,,,Loveland (knee) doesn't have a designation for Friday's game against the Packers.
 2026-12-24T19:09:28+00:00,2026-12-24T18:55Z,17,New England Patriots,NE,4432710,TreVeyon Henderson,RB,Injured Reserve,IR-R,Illness,2026-12-27,"Henderson (illness, IR) isn't present at practice Thursday, Evan Lazar of the Patriots' official site reports."
+2026-12-24T20:09:30+00:00,2026-12-24T18:59Z,17,New England Patriots,NE,4569173,Rhamondre Stevenson,RB,Questionable,QUESTIONABLE,Knee,2026-12-27,"Stevenson (knee) wasn't spotted at practice Thursday, though he may just be getting a rest day, Mark Daniels of MassLive.com reports."
 2026-12-24T19:09:28+00:00,2026-12-24T19:00Z,9,Green Bay Packers,GB,4248528,Christian Watson,WR,Active,,,,"Watson (quadricep) doesn't have a designation for Friday's game at Chicago, Adam Schefter of ESPN reports."
 2026-12-24T19:09:28+00:00,2026-12-24T19:01Z,17,New England Patriots,NE,4569173,Rhamondre Stevenson,RB,Questionable,QUESTIONABLE,Knee,2026-12-27,"Stevenson (knee) was absent from Thursday's practice, Evan Lazar of Patriots.com reports."
+2026-12-24T20:09:30+00:00,2026-12-24T19:05Z,9,Green Bay Packers,GB,4047365,Josh Jacobs,RB,Active,,,,"Jacobs (finger/illness) doesn't have a designation for Friday's game in Chicago, Adam Schefter of ESPN reports."
+2026-12-24T20:09:30+00:00,2026-12-24T19:13Z,9,Green Bay Packers,GB,4427356,Kamal Hadden,CB,Out,OUT,Hamstring,2027-01-04,out
+2026-12-24T20:09:30+00:00,2026-12-24T19:13Z,9,Green Bay Packers,GB,4686906,Lukas Van Ness,DE,Active,,,,
+2026-12-24T20:09:30+00:00,2026-12-24T19:21Z,18,New Orleans Saints,NO,4880281,Jordyn Tyson,WR,Active,,,,Tyson (knee) practiced in full Thursday.
+2026-12-24T20:09:30+00:00,2026-12-24T19:31Z,27,Tampa Bay Buccaneers,TB,4596448,Bucky Irving,RB,Doubtful,DOUBTFUL,Personal,2026-12-27,"Irving (personal/ankle) remained a non-participant at Thursday's practice, Scott Smith of the Buccaneers' official site reports."
+2026-12-24T20:09:30+00:00,2026-12-24T19:41Z,3,Chicago Bears,CHI,4954445,Dillon Thieneman,S,Questionable,QUESTIONABLE,Concussion Concussion,2026-12-25,Thieneman (concussion) is listed as questionable for Friday's game against the Packers.
+2026-12-24T20:09:30+00:00,2026-12-24T19:44Z,3,Chicago Bears,CHI,4361093,Kyler Gordon,CB,Out,OUT,Hamstring Strain,2027-01-03,Gordon (hamstring) has been ruled out for Friday's game against the Packers.
+2026-12-24T20:09:30+00:00,2026-12-24T19:45Z,8,Detroit Lions,DET,4374302,Amon-Ra St. Brown,WR,Questionable,QUESTIONABLE,Ribs,2026-12-28,"St. Brown (ribs) was not spotted during the open portion of Thursday's practice, Justin Rogers of DetroitFootball.net reports."
+2026-12-24T20:09:30+00:00,2026-12-24T19:48Z,3,Chicago Bears,CHI,4242402,Elijah Hicks,S,Out,OUT,Toe,2027-01-03,Hicks (toe) has been ruled out for Friday's game against Green Bay.
+2026-12-24T20:09:30+00:00,2026-12-24T19:49Z,3,Chicago Bears,CHI,4239094,Coby Bryant,S,Injured Reserve,IR-R,Left Knee Surgery,2026-12-25,Bryant (knee) is questionable for Friday's game against the Packers.
+2026-12-24T20:09:30+00:00,2026-12-24T19:52Z,30,Jacksonville Jaguars,JAX,4360310,Trevor Lawrence,QB,Active,,,,The Jaguars announced Thursday that Lawrence has cleared concussion protocol and will start Sunday's contest at Dallas.
+2026-12-24T20:09:30+00:00,2026-12-24T19:53Z,9,Green Bay Packers,GB,5076652,Brandon Cisse,CB,Out,OUT,Left Ankle Sprain,2027-01-04,"Cisse (ankle) has been ruled out for Friday's game against the Bears, Wes Hodkiewicz of the Packers' official site reports."
+2026-12-24T20:09:30+00:00,2026-12-24T19:57Z,27,Tampa Bay Buccaneers,TB,3043107,Alex Anzalone,LB,Questionable,QUESTIONABLE,Ankle,2026-12-27,questionable
+2026-12-24T20:09:30+00:00,2026-12-24T19:59Z,3,Chicago Bears,CHI,4429067,Clark Phillips III,CB,Out,OUT,Knee,2027-01-03,Phillips (knee) has been ruled out for Friday's game against Green Bay.
+2026-12-24T20:09:30+00:00,2026-12-24T20:02Z,29,Carolina Panthers,CAR,4695883,Jalen Coker,WR,Questionable,QUESTIONABLE,Quadriceps,2026-12-27,questionable
