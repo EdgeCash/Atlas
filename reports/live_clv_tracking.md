@@ -1,6 +1,6 @@
 # Atlas Live CLV Tracking
 
-*Generated 2026-12-26 19:23 UTC by `python -m atlas.live report`. Updated on every run
+*Generated 2026-12-26 23:00 UTC by `python -m atlas.live report`. Updated on every run
 of the tracker. Source tables are the CSVs in `tracking/`, which are committed
 alongside this file so the record can be audited row by row.*
 
@@ -18,7 +18,7 @@ alongside this file so the record can be audited row by row.*
 | Signals recorded | 1,194 |
 | Primary signals | 11 |
 | Graded (decided) | 7 |
-| Awaiting kickoff | 44 |
+| Awaiting kickoff | 40 |
 | Seasons of tracking | 1 of 2 required |
 | Verdict possible at | 124 graded primary signals |
 
@@ -81,10 +81,10 @@ signal existed. They are checked, never tuned.
 
 | Population | Signals | Graded | Pushes | Beat rate | 95% low | 95% high | p vs 50% | Mean CLV | Median CLV | Mean CLV (prob) | Flagged |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| observed | 1,118 | 911 | 207 | 0.5631 | 0.5307 | 0.5950 | 0.0001 | 0.2965 | 0 | 0.0073 | 142 |
+| observed | 1,122 | 915 | 207 | 0.5617 | 0.5294 | 0.5936 | 0.0001 | 0.2941 | 0 | 0.0072 | 143 |
 | primary | 10 | 7 | 3 | 1.0000 | 0.6457 | 1.0000 | 0.0078 | 1.1000 | 1 | 0.0305 | 2 |
 | secondary | 22 | 18 | 4 | 0.6667 | 0.4375 | 0.8372 | 0.1189 | 0.6364 | 0.5 | 0.0156 | 5 |
-| all | 1,150 | 936 | 214 | 0.5684 | 0.5364 | 0.5998 | 0.0000 | 0.3100 | 0 | 0.0077 | 149 |
+| all | 1,154 | 940 | 214 | 0.5670 | 0.5351 | 0.5984 | 0.0000 | 0.3076 | 0 | 0.0075 | 150 |
 
 `primary` is the population the criteria are evaluated on: totals at or above
 the historical 90th percentile of disagreement. `secondary` is the same cut on
@@ -116,9 +116,9 @@ beat rate and reported separately.
 | Table | Rows | What it holds |
 |---|---|---|
 | `tracking/games.csv` | 1,909 | every game seen, with kickoff and status |
-| `tracking/snapshots.csv` | 33,679 | append-on-change line observations, timestamped |
+| `tracking/snapshots.csv` | 33,721 | append-on-change line observations, timestamped |
 | `tracking/signals.csv` | 1,194 | immutable opinions |
-| `tracking/grades.csv` | 1,150 | one row per graded signal |
+| `tracking/grades.csv` | 1,154 | one row per graded signal |
 
 ---
 

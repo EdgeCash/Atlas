@@ -19627,6 +19627,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-25T21:32:37+00:00,2026-12-25T19:51Z,33,Baltimore Ravens,BAL,4430876,Roger Rosengarten,OT,Active,,,,
 2026-12-25T21:32:37+00:00,2026-12-25T19:52Z,33,Baltimore Ravens,BAL,4683188,Mike Green,LB,Out,OUT,Foot,2026-12-31,Green (foot) has been ruled out for Sunday's game against the Browns.
 2026-12-25T21:32:37+00:00,2026-12-25T19:54Z,33,Baltimore Ravens,BAL,4601278,Nate Wiggins,CB,Doubtful,DOUBTFUL,Concussion Concussion,2026-12-27,Wiggins (concussion) is listed as doubtful for Sunday's game against Cleveland.
+2026-12-26T23:00:43+00:00,2026-12-25T19:54Z,33,Baltimore Ravens,BAL,4601278,Nate Wiggins,CB,Out,OUT,Concussion Concussion,2026-12-31,Wiggins (concussion) is listed as doubtful for Sunday's game against Cleveland.
 2026-12-25T21:32:37+00:00,2026-12-25T19:54Z,5,Cleveland Browns,CLE,3040471,Maliek Collins,DT,Active,,,,
 2026-12-25T21:32:37+00:00,2026-12-25T19:55Z,5,Cleveland Browns,CLE,3115485,Elgton Jenkins,C,Active,,,,
 2026-12-25T21:32:37+00:00,2026-12-25T19:55Z,5,Cleveland Browns,CLE,4837186,Emmanuel McNeil-Warren,S,Active,,,,
@@ -19717,6 +19718,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-26T01:39:20+00:00,2026-12-25T22:27Z,22,Arizona Cardinals,ARI,4429071,Cody Simon,LB,Active,,,,
 2026-12-26T01:39:20+00:00,2026-12-25T22:30Z,25,San Francisco 49ers,SF,3043116,Demarcus Robinson,WR,Active,,,,"Robinson could see a bump in offensive snaps against the Chiefs on Sunday due to the absences of both Mike Evans (Achilles) and Deebo Samuel (shoulder), Nick Wa"
 2026-12-26T01:39:20+00:00,2026-12-25T22:32Z,17,New England Patriots,NE,4039505,Reggie Gilliam,FB,Out,OUT,Wrist,2027-01-03,Gilliam (wrist) has been ruled out for Sunday's game against the Jets.
+2026-12-26T23:00:43+00:00,2026-12-25T22:32Z,17,New England Patriots,NE,4039505,Reggie Gilliam,FB,Injured Reserve,IR,Wrist,2027-01-23,Gilliam (wrist) has been ruled out for Sunday's game against the Jets.
 2026-12-26T01:39:20+00:00,2026-12-25T22:36Z,1,Atlanta Falcons,ATL,4595343,Kendal Daniels,LB,Active,,,,"Daniels (Achilles) does not have an injury designation for Sunday's game against the Buccaneers, Will McFadden of the Falcons' official site reports."
 2026-12-26T01:39:20+00:00,2026-12-25T22:39Z,1,Atlanta Falcons,ATL,4431194,Billy Bowman Jr.,CB,Out,OUT,Hamstring,2027-01-03,"Bowman (hamstring) has been ruled out for Sunday's game against the Buccaneers, Will McFadden of the Falcons' official site reports."
 2026-12-26T01:39:20+00:00,2026-12-25T22:48Z,15,Miami Dolphins,MIA,4431664,Dante Trader Jr.,S,Active,,,,"Trader (groin/quadriceps) does not have an injury designation for Sunday's game against the Chargers, Marcel Louis-Jacques of ESPN.com reports."
@@ -19740,6 +19742,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-26T01:39:20+00:00,2026-12-25T23:26Z,12,Kansas City Chiefs,KC,4612387,Felix Anudike-Uzomah,DE,Out,OUT,Elbow Dislocated,2027-01-02,Anudike-Uzomah (elbow) has been ruled out for Sunday's game against the 49ers.
 2026-12-26T01:39:20+00:00,2026-12-25T23:30Z,18,New Orleans Saints,NO,4241993,Pete Werner,LB,Active,,,,Werner (hamstring) does not have an injury designation for Sunday's game against the Cardinals.
 2026-12-26T01:39:20+00:00,2026-12-25T23:32Z,18,New Orleans Saints,NO,4429568,Martin Emerson Jr.,CB,Out,OUT,Shin,2027-01-03,Emerson (shin) has been ruled out for Sunday's game against the Cardinals.
+2026-12-26T23:00:43+00:00,2026-12-25T23:32Z,18,New Orleans Saints,NO,4429568,Martin Emerson Jr.,CB,Injured Reserve,IR,Shin,2027-02-15,Emerson (shin) has been ruled out for Sunday's game against the Cardinals.
 2026-12-26T01:39:20+00:00,2026-12-25T23:37Z,4,Cincinnati Bengals,CIN,4429012,Kendall Milton,RB,Active,,,,The Bengals elevated Milton from the practice squad to the active roster Friday.
 2026-12-26T01:39:20+00:00,2026-12-25T23:41Z,13,Las Vegas Raiders,LV,4043169,Jeremy Chinn,S,Out,OUT,Back,2027-01-03,out
 2026-12-26T01:39:20+00:00,2026-12-25T23:42Z,11,Indianapolis Colts,IND,3917142,Akeem Davis-Gaither,LB,Active,,,,"Davis-Gaither (knee) was activated from injured reserve Friday, and he no longer carries an injury designation for Saturday's game against the Bengals."
@@ -19794,6 +19797,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-26T07:52:26+00:00,2026-12-26T04:33Z,23,Pittsburgh Steelers,PIT,4368304,Mason McCormick,G,Injured Reserve,IR-R,Ankle Dislocated,2027-01-03,McCormick (ankle) has been ruled out for Sunday's clash against Carolina.
 2026-12-26T07:52:26+00:00,2026-12-26T04:36Z,23,Pittsburgh Steelers,PIT,4608004,Donte Kent,CB,Out,PUP-R,Knee - ACL Surgery,2027-01-03,Kent (knee) has been ruled out from facing the Panthers on Sunday.
 2026-12-26T07:52:26+00:00,2026-12-26T04:39Z,23,Pittsburgh Steelers,PIT,3932886,Sean Murphy-Bunting,CB,Out,OUT,Quadriceps,2027-01-03,Murphy-Bunting (quadriceps) has been ruled out for Sunday's game against the Panthers.
+2026-12-26T23:00:43+00:00,2026-12-26T04:39Z,23,Pittsburgh Steelers,PIT,3932886,Sean Murphy-Bunting,CB,Injured Reserve,IR,Quadriceps,2027-01-23,Murphy-Bunting (quadriceps) has been ruled out for Sunday's game against the Panthers.
 2026-12-26T07:52:26+00:00,2026-12-26T04:46Z,25,San Francisco 49ers,SF,5092959,Dominick Puni,G,Out,OUT,Knee,2027-01-03,"Puni (knee) has been ruled out for Sunday's Week 16 tilt against Kansas City, Harrison Rich of the San Francisco Chronicle reports."
 2026-12-26T07:52:26+00:00,2026-12-26T04:49Z,24,Los Angeles Chargers,LAC,5084965,Isaiah World,OT,Out,NFI-R,Left Knee - ACL Surgery,2027-01-02,World (knee) has been ruled out for Sunday's matchup against Miami.
 2026-12-26T07:52:26+00:00,2026-12-26T05:00Z,12,Kansas City Chiefs,KC,4591008,Omarr Norman-Lott,DT,Out,OUT,Knee,2027-01-02,Norman-Lott (knee/illness) has been ruled out for Sunday's Week 16 clash against the 49ers.
@@ -19845,3 +19849,42 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-26T19:23:56+00:00,2026-12-26T18:17Z,17,New England Patriots,NE,4686772,Christian Gonzalez,CB,Questionable,QUESTIONABLE,Illness,2026-12-27,Gonzalez (illness) has been added to the injury report and is questionable for Sunday's game against the Jets.
 2026-12-26T19:23:56+00:00,2026-12-26T18:51Z,29,Carolina Panthers,CAR,4427132,Ikem Ekwonu,OT,Questionable,QUESTIONABLE,Right Knee Surgery,2026-12-27,questionable
 2026-12-26T19:23:56+00:00,2026-12-26T19:10Z,4,Cincinnati Bengals,CIN,4362238,Chase Brown,RB,Questionable,QUESTIONABLE,Left Ankle Sprain,2026-12-26,"Brown (ankle) is expected to play Saturday against the Colts, Ian Rapoport of NFL Network reports."
+2026-12-26T23:00:43+00:00,2026-12-26T19:13Z,6,Dallas Cowboys,DAL,4808759,Camden Brown,WR,Injured Reserve,IR,Collarbone,2027-02-15,ir
+2026-12-26T23:00:43+00:00,2026-12-26T19:25Z,33,Baltimore Ravens,BAL,3858276,Jaylinn Hawkins,S,Out,OUT,Back,2026-12-31,out
+2026-12-26T23:00:43+00:00,2026-12-26T20:04Z,11,Indianapolis Colts,IND,4700676,C.J. Ravenell,DE,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-26T23:00:43+00:00,2026-12-26T20:04Z,11,Indianapolis Colts,IND,4696488,Easton Kilty,G,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-26T23:00:43+00:00,2026-12-26T20:04Z,11,Indianapolis Colts,IND,4682909,Justin Walley,CB,Out,INACTIVE,Concussion Concussion,2027-01-03,inactive
+2026-12-26T23:00:43+00:00,2026-12-26T20:04Z,11,Indianapolis Colts,IND,4570577,Wanya Morris,OT,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-26T23:00:43+00:00,2026-12-26T20:06Z,4,Cincinnati Bengals,CIN,4689117,Brian Parker II,OT,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-26T23:00:43+00:00,2026-12-26T20:06Z,4,Cincinnati Bengals,CIN,4430065,Cedric Johnson,DE,Out,INACTIVE,Shoulder,2026-12-31,inactive
+2026-12-26T23:00:43+00:00,2026-12-26T20:06Z,4,Cincinnati Bengals,CIN,4879478,Jacob Bayer,C,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-26T23:00:43+00:00,2026-12-26T20:06Z,4,Cincinnati Bengals,CIN,3054840,Jonathan Allen,DT,Active,,,,
+2026-12-26T23:00:43+00:00,2026-12-26T20:06Z,4,Cincinnati Bengals,CIN,5081542,Landon Robinson,DT,Out,INACTIVE,Coach's Decision,,inactive
+2026-12-26T23:00:43+00:00,2026-12-26T20:06Z,4,Cincinnati Bengals,CIN,4570546,Swayze Bozeman,LB,Out,INACTIVE,Neck,2026-12-31,inactive
+2026-12-26T23:00:43+00:00,2026-12-26T20:08Z,4,Cincinnati Bengals,CIN,4362238,Chase Brown,RB,Out,INACTIVE,Left Ankle Sprain,2026-12-31,"Brown (ankle) is inactive for Saturday's game against the Colts, Mike Petraglia of CLNSCincy.com reports."
+2026-12-26T23:00:43+00:00,2026-12-26T20:14Z,4,Cincinnati Bengals,CIN,3116389,Samaje Perine,RB,Active,,,,"Perine is on track to be the Bengals' top running back against the Colts on Saturday due to the absence of Chase Brown (ankle), Charlie Goldsmith of Fox 19 Now "
+2026-12-26T23:00:43+00:00,2026-12-26T20:17Z,4,Cincinnati Bengals,CIN,5092508,Colbie Young,WR,Out,INACTIVE,Ribs,2026-12-26,Young (ribs) is inactive for Saturday's game against the Colts.
+2026-12-26T23:00:43+00:00,2026-12-26T20:20Z,11,Indianapolis Colts,IND,4039034,Shane Buechele,QB,Out,INACTIVE,Coach's Decision,2027-01-03,Buechele (coach's decision) is inactive but will be the Colts' emergency third quarterback Saturday against the Bengals.
+2026-12-26T23:00:43+00:00,2026-12-26T20:23Z,4,Cincinnati Bengals,CIN,3051746,Oren Burks,LB,Active,,,,Burks (groin) is active for Saturday's game against Indianapolis.
+2026-12-26T23:00:43+00:00,2026-12-26T20:48Z,23,Pittsburgh Steelers,PIT,4429164,Nick Herbig,LB,Active,,,,
+2026-12-26T23:00:43+00:00,2026-12-26T20:52Z,8,Detroit Lions,DET,4374302,Amon-Ra St. Brown,WR,Questionable,QUESTIONABLE,Ribs Fracture,2026-12-28,St. Brown (ribs) is listed as questionable for Monday's game against the Giants.
+2026-12-26T23:00:43+00:00,2026-12-26T20:55Z,8,Detroit Lions,DET,4361529,Isiah Pacheco,RB,Questionable,QUESTIONABLE,Ankle Sprain,2026-12-28,Pacheco (ankle) is listed as questionable for Monday's game against the Giants.
+2026-12-26T23:00:43+00:00,2026-12-26T21:04Z,15,Miami Dolphins,MIA,4879212,Trey Moore,LB,Questionable,QUESTIONABLE,Ankle Surgery,2026-12-27,questionable
+2026-12-26T23:00:43+00:00,2026-12-26T21:05Z,1,Atlanta Falcons,ATL,3917792,Daniel Jones,QB,Active,,,,Jones was elevated from Atlanta's practice squad Saturday ahead of Sunday's game against the Buccaneers.
+2026-12-26T23:00:43+00:00,2026-12-26T21:08Z,19,New York Giants,NYG,4242547,Paulson Adebo,CB,Out,OUT,Shoulder,2027-01-03,out
+2026-12-26T23:00:43+00:00,2026-12-26T21:09Z,19,New York Giants,NYG,4428328,Deonte Banks,CB,Out,OUT,Concussion Concussion,2027-01-03,out
+2026-12-26T23:00:43+00:00,2026-12-26T21:09Z,19,New York Giants,NYG,3929936,Jon Runyan,G,Out,OUT,Left Ankle,2027-01-03,out
+2026-12-26T23:00:43+00:00,2026-12-26T21:13Z,8,Detroit Lions,DET,5144894,Trevor Nowaske,LB,Questionable,QUESTIONABLE,Illness,2026-12-28,questionable
+2026-12-26T23:00:43+00:00,2026-12-26T21:13Z,19,New York Giants,NYG,2531358,Chris Manhertz,TE,Active,,,,
+2026-12-26T23:00:43+00:00,2026-12-26T21:13Z,19,New York Giants,NYG,4426326,Kayvon Thibodeaux,LB,Active,,,,
+2026-12-26T23:00:43+00:00,2026-12-26T21:15Z,22,Arizona Cardinals,ARI,3918331,Andrew Wingard,S,Questionable,QUESTIONABLE,Wrist,2026-12-27,questionable
+2026-12-26T23:00:43+00:00,2026-12-26T21:18Z,33,Baltimore Ravens,BAL,4683188,Mike Green,LB,Injured Reserve,IR,Foot,2027-02-15,ir
+2026-12-26T23:00:43+00:00,2026-12-26T21:24Z,28,Washington Commanders,WSH,4692796,Nick DeGennaro,WR,Active,,,,The Commanders elevated DeGennaro from the practice squad to the active roster ahead of Saturday's game against the Vikings.
+2026-12-26T23:00:43+00:00,2026-12-26T21:34Z,19,New York Giants,NYG,4040655,Darnell Mooney,WR,Out,OUT,Knee,2027-01-03,"Mooney (knee) has been ruled out for Monday night's game against the Lions,  Dan Salomone of the Giants' official site reports."
+2026-12-26T23:00:43+00:00,2026-12-26T22:09Z,26,Seattle Seahawks,SEA,3116385,Joe Mixon,RB,Active,,,,"Mixon reverted to Seattle's practice squad Saturday, per the NFL's transaction log."
+2026-12-26T23:00:43+00:00,2026-12-26T22:22Z,5,Cleveland Browns,CLE,3110565,Quincy Williams,LB,Active,,,,"Williams (concussion) has passed through the NFL's five-step concussion protocol and no longer has a designation for Sunday's battle versus Baltimore, Mary Kay "
+2026-12-26T23:00:43+00:00,2026-12-26T22:32Z,29,Carolina Panthers,CAR,4212909,David Moore,WR,Active,,,,"The Panthers elevated Moore from their practice squad to their active roster Saturday, Darin Gantt of the team's official site reports."
+2026-12-26T23:00:43+00:00,2026-12-26T22:34Z,11,Indianapolis Colts,IND,4430957,Tanor Bortolini,C,Questionable,QUESTIONABLE,Ankle,2026-12-26,questionable
+2026-12-26T23:00:43+00:00,2026-12-26T22:46Z,20,New York Jets,NYJ,4243375,Dylan Parham,G,Doubtful,DOUBTFUL,Knee,2026-12-27,doubtful
+2026-12-26T23:00:43+00:00,2026-12-26T22:47Z,29,Carolina Panthers,CAR,4362847,Jaycee Horn,CB,Injured Reserve,IR-R,Quadriceps Strain,2027-01-03,"Horn (quadriceps) has been ruled out for Sunday's matchup versus Pittsburgh, Darin Gantt of the team's official site reports."
+2026-12-26T23:00:43+00:00,2026-12-26T22:54Z,6,Dallas Cowboys,DAL,4429676,Tyler Goodson,RB,Questionable,QUESTIONABLE,Knee - ACL + MCL Sprain,2026-12-27,"The Cowboys activated Goodson (knee) from injured reserve Saturday, and he remains questionable for Sunday's tilt against Jacksonville, Joe Hoyt of The Dallas M"
