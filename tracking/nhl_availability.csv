@@ -1768,3 +1768,8 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-26T23:00:43+00:00,2026-12-26T22:16Z,1,Boston Bruins,BOS,3941946,Will Borgen,D,Injured Reserve,IR,Undisclosed,2026-12-30,"Borgen (undisclosed) was placed on injured reserve Saturday, per the NHL media site."
 2026-12-26T23:00:43+00:00,2026-12-26T22:30Z,29,Columbus Blue Jackets,CBJ,4915856,Dmitri Voronkov,LW,Out,OUT,Lower Body,2027-01-02,out
 2026-12-26T23:00:43+00:00,2026-12-26T22:44Z,26,Florida Panthers,FLA,5103599,Sandis Vilmanis,LW,Out,OUT,Undisclosed,2026-12-28,out
+2026-12-27T02:27:50+00:00,2026-12-26T23:33Z,1,Boston Bruins,BOS,4712036,Jeremy Swayman,G,Out,OUT,Undisclosed,2026-12-27,out
+2026-12-27T02:27:50+00:00,2026-12-26T23:35Z,16,Pittsburgh Penguins,PIT,3124,Evgeni Malkin,C,Out,OUT,Upper Body,2026-12-29,out
+2026-12-27T02:27:50+00:00,2026-12-26T23:56Z,5,Detroit Red Wings,DET,3120307,Viktor Arvidsson,LW,Out,OUT,Upper Body,2026-12-28,out
+2026-12-27T02:27:50+00:00,2026-12-27T01:32Z,30,Minnesota Wild,MIN,4002,Zach Bogosian,D,Day-To-Day,Day-To-Day,Lower Body,2026-12-28,day-to-day
+2026-12-27T02:27:50+00:00,2026-12-27T01:35Z,10,Montreal Canadiens,MTL,4915349,Juraj Slafkovsky,LW,Day-To-Day,Day-To-Day,Lower Body,2026-12-27,day-to-day
