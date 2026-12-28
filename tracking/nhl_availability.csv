@@ -1818,3 +1818,24 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-28T00:55:57+00:00,2026-12-27T23:17Z,10,Montreal Canadiens,MTL,3114755,Dylan Larkin,C,Injured Reserve,IR-LT,Lower Body,2027-02-13,"Larkin (lower body) will be sidelined for approximately 4-6 weeks, the Canadiens announced Sunday."
 2026-12-28T00:55:57+00:00,2026-12-28T00:30Z,22,Vancouver Canucks,VAN,4894702,Cole Reinhardt,LW,Injured Reserve,IR,Abdomen,2027-01-16,ir
 2026-12-28T07:58:43+00:00,2026-12-28T03:06Z,25,Anaheim Ducks,ANA,3151137,Ville Husso,G,Out,OUT,Left Lower Body,2026-12-29,out
+2026-12-28T18:59:30+00:00,2026-12-28T14:40Z,25,Anaheim Ducks,ANA,3151137,Ville Husso,G,Day-To-Day,Day-To-Day,Left Lower Body,2026-12-29,day-to-day
+2026-12-28T18:59:30+00:00,2026-12-28T14:40Z,1,Boston Bruins,BOS,4712036,Jeremy Swayman,G,Day-To-Day,Day-To-Day,Illness,2026-12-30,day-to-day
+2026-12-28T18:59:30+00:00,2026-12-28T14:40Z,29,Columbus Blue Jackets,CBJ,5136617,Adam Fantilli,C,Day-To-Day,Day-To-Day,Illness,2026-12-29,day-to-day
+2026-12-28T18:59:30+00:00,2026-12-28T14:40Z,6,Edmonton Oilers,EDM,4697403,Shakir Mukhamadullin,D,Day-To-Day,Day-To-Day,Undisclosed,2026-12-28,day-to-day
+2026-12-28T18:59:30+00:00,2026-12-28T14:40Z,11,New Jersey Devils,NJ,4233568,Cody Glass,C,Day-To-Day,Day-To-Day,Upper Body,2026-12-29,day-to-day
+2026-12-28T18:59:30+00:00,2026-12-28T14:40Z,12,New York Islanders,NYI,3151981,Ilya Sorokin,G,Day-To-Day,Day-To-Day,Lower Body,2026-12-30,day-to-day
+2026-12-28T18:59:30+00:00,2026-12-28T16:04Z,2,Buffalo Sabres,BUF,4233889,Ukko-Pekka Luukkonen,G,Out,OUT,Lower Body,2026-12-30,out
+2026-12-28T18:59:30+00:00,2026-12-28T16:10Z,20,Tampa Bay Lightning,TB,4065019,Brandon Hagel,LW,Out,OUT,Lower Body,2026-12-29,Hagel (lower body) is set to miss Monday's game against Carolina.
+2026-12-28T18:59:30+00:00,2026-12-28T16:14Z,20,Tampa Bay Lightning,TB,5216901,Sam O'Reilly,RW,Out,OUT,Upper Body,2027-01-14,"O'Reilly (upper body) is considered week-to-week, Benjamin Pierce of the Lightning's official site reports Monday."
+2026-12-28T18:59:30+00:00,2026-12-28T16:14Z,23,Washington Capitals,WSH,4062251,Jordan Kyrou,RW,Out,OUT,Upper Body,2026-12-30,"Kyrou (upper body) will miss Monday's game against Edmonton, per Sammi Silber of The District Standard."
+2026-12-28T18:59:30+00:00,2026-12-28T16:19Z,23,Washington Capitals,WSH,3942924,Matt Roy,D,Day-To-Day,Day-To-Day,Undisclosed,2026-12-28,"Roy (undisclosed) will be a game-time decision against Edmonton on Monday, according to Sammi Silber of The District Standard."
+2026-12-28T18:59:30+00:00,2026-12-28T16:38Z,28,Winnipeg Jets,WPG,2562622,Vladislav Namestnikov,C,Day-To-Day,Day-To-Day,Illness,2026-12-28,day-to-day
+2026-12-28T18:59:30+00:00,2026-12-28T16:59Z,2,Buffalo Sabres,BUF,4378656,Mattias Samuelsson,D,Injured Reserve,IR,Lower Body,2027-01-02,"Samuelsson (lower body) won't play against Detroit on Monday, but he is getting close to returning, per Justin Alpert and Jourdon LaBarber of the Sabres' offici"
+2026-12-28T18:59:30+00:00,2026-12-28T17:48Z,5,Detroit Red Wings,DET,3120307,Viktor Arvidsson,LW,Out,OUT,Upper Body,2026-12-29,out
+2026-12-28T18:59:30+00:00,2026-12-28T17:54Z,4,Chicago Blackhawks,CHI,2592095,Teuvo Teravainen,C,Day-To-Day,Day-To-Day,Lower Body,2026-12-29,day-to-day
+2026-12-28T18:59:30+00:00,2026-12-28T17:56Z,30,Minnesota Wild,MIN,4002,Zach Bogosian,D,Out,OUT,Lower Body,2027-01-05,"Bogosian (lower body) won't play this week, Dylan Loucks of The Hockey News reports Monday."
+2026-12-28T18:59:30+00:00,2026-12-28T18:03Z,4,Chicago Blackhawks,CHI,3735,Patrick Kane,RW,Day-To-Day,Day-To-Day,Foot,2026-12-29,"Kane (foot) is questionable for Tuesday's matchup against Vegas, Charlie Roumeliotis of WGN Radio reports."
+2026-12-28T18:59:30+00:00,2026-12-28T18:28Z,18,San Jose Sharks,SJ,4874881,Zack Ostapchuk,C,Out,OUT,Lower Body,2027-01-09,out
+2026-12-28T18:59:30+00:00,2026-12-28T18:46Z,37,Vegas Golden Knights,VGK,3904186,Rasmus Andersson,D,Out,OUT,Lower Body,2026-12-29,out
+2026-12-28T18:59:30+00:00,2026-12-28T18:46Z,37,Vegas Golden Knights,VGK,3151096,Victor Olofsson,LW,Out,OUT,Undisclosed,2026-12-29,out
+2026-12-28T18:59:30+00:00,2026-12-28T18:52Z,8,Los Angeles Kings,LA,2593311,Erik Haula,LW,Day-To-Day,Day-To-Day,Undisclosed,2026-12-28,day-to-day
