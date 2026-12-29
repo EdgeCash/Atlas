@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-29T02:22:07.400475+00:00",
+      "detail": "market in 20s",
+      "mode": "Monday night",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-29T02:22:07.267340+00:00",
+      "detail": "17 cards, 16 NFL cards, 56 NHL cards, 34 teams, 32 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-28T19:01:41.589220+00:00",
       "detail": "18 cards, 17 NFL cards, 61 NHL cards, 36 teams, 32 NFL teams",
       "name": "build",
@@ -1268,25 +1281,12 @@
       "detail": "19 cards, 16 NFL cards, 36 NHL cards, 38 teams, 32 NFL teams",
       "name": "build",
       "ok": true
-    },
-    {
-      "at": "2026-12-23T06:56:01.143325+00:00",
-      "detail": "market in 20s",
-      "mode": "ordinary",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-12-23T06:56:00.958866+00:00",
-      "detail": "19 cards, 16 NFL cards, 36 NHL cards, 38 teams, 32 NFL teams",
-      "name": "build",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-28T19:01:41.589220+00:00",
-      "detail": "18 cards, 17 NFL cards, 61 NHL cards, 36 teams, 32 NFL teams",
+      "at": "2026-12-29T02:22:07.267340+00:00",
+      "detail": "17 cards, 16 NFL cards, 56 NHL cards, 34 teams, 32 NFL teams",
       "name": "build",
       "ok": true
     },
@@ -1297,8 +1297,9 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-28T19:01:32.920182+00:00",
-      "detail": "captured during the heavy refresh",
+      "at": "2026-12-29T02:22:07.400475+00:00",
+      "detail": "market in 20s",
+      "mode": "Monday night",
       "name": "poll",
       "ok": true
     },
@@ -1311,8 +1312,8 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-28T19:01:41.589220+00:00",
-      "detail": "18 cards, 17 NFL cards, 61 NHL cards, 36 teams, 32 NFL teams",
+      "at": "2026-12-29T02:22:07.267340+00:00",
+      "detail": "17 cards, 16 NFL cards, 56 NHL cards, 34 teams, 32 NFL teams",
       "name": "build",
       "ok": true
     },
@@ -1323,8 +1324,9 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-28T19:01:32.920182+00:00",
-      "detail": "captured during the heavy refresh",
+      "at": "2026-12-29T02:22:07.400475+00:00",
+      "detail": "market in 20s",
+      "mode": "Monday night",
       "name": "poll",
       "ok": true
     },
