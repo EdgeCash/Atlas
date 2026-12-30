@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2026-12-30T18:34:46.275924+00:00",
+      "detail": "market in 19s",
+      "mode": "ordinary",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2026-12-30T18:34:46.113984+00:00",
+      "detail": "13 cards, 16 NFL cards, 57 NHL cards, 26 teams, 32 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2026-12-30T11:16:45.471834+00:00",
       "detail": "14 cards, 16 NFL cards, 57 NHL cards, 28 teams, 32 NFL teams",
       "name": "build",
@@ -1265,25 +1278,12 @@
       "detail": "19 cards, 16 NFL cards, 41 NHL cards, 38 teams, 32 NFL teams",
       "name": "build",
       "ok": true
-    },
-    {
-      "at": "2026-12-23T14:25:16.963084+00:00",
-      "detail": "market in 15s",
-      "mode": "ordinary",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-12-23T14:25:16.780555+00:00",
-      "detail": "19 cards, 16 NFL cards, 41 NHL cards, 38 teams, 32 NFL teams",
-      "name": "build",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2026-12-30T11:16:45.471834+00:00",
-      "detail": "14 cards, 16 NFL cards, 57 NHL cards, 28 teams, 32 NFL teams",
+      "at": "2026-12-30T18:34:46.113984+00:00",
+      "detail": "13 cards, 16 NFL cards, 57 NHL cards, 26 teams, 32 NFL teams",
       "name": "build",
       "ok": true
     },
@@ -1294,8 +1294,9 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-30T11:16:39.079067+00:00",
-      "detail": "captured during the heavy refresh",
+      "at": "2026-12-30T18:34:46.275924+00:00",
+      "detail": "market in 19s",
+      "mode": "ordinary",
       "name": "poll",
       "ok": true
     },
@@ -1308,8 +1309,8 @@
   },
   "last_ok": {
     "build": {
-      "at": "2026-12-30T11:16:45.471834+00:00",
-      "detail": "14 cards, 16 NFL cards, 57 NHL cards, 28 teams, 32 NFL teams",
+      "at": "2026-12-30T18:34:46.113984+00:00",
+      "detail": "13 cards, 16 NFL cards, 57 NHL cards, 26 teams, 32 NFL teams",
       "name": "build",
       "ok": true
     },
@@ -1320,8 +1321,9 @@
       "ok": true
     },
     "poll": {
-      "at": "2026-12-30T11:16:39.079067+00:00",
-      "detail": "captured during the heavy refresh",
+      "at": "2026-12-30T18:34:46.275924+00:00",
+      "detail": "market in 19s",
+      "mode": "ordinary",
       "name": "poll",
       "ok": true
     },
