@@ -1871,3 +1871,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-29T22:54:42+00:00,2026-12-29T20:32Z,5,Detroit Red Wings,DET,3120307,Viktor Arvidsson,LW,Injured Reserve,IR,Upper Body,2026-12-31,ir
 2026-12-29T22:54:42+00:00,2026-12-29T21:12Z,20,Tampa Bay Lightning,TB,3094261,Yanni Gourde,C,Injured Reserve,IR,Lower Body,2027-01-09,ir
 2026-12-29T22:54:42+00:00,2026-12-29T21:24Z,20,Tampa Bay Lightning,TB,5216901,Sam O'Reilly,RW,Injured Reserve,IR,Upper Body,2027-01-14,ir
+2026-12-30T03:28:04+00:00,2026-12-29T23:10Z,18,San Jose Sharks,SJ,5291934,Michael Misa,C,Out,OUT,Upper Body,2027-01-01,out
+2026-12-30T03:28:04+00:00,2026-12-29T23:21Z,10,Montreal Canadiens,MTL,5216860,Ivan Demidov,RW,Injured Reserve,IR,Ankle,2027-01-30,ir
+2026-12-30T03:28:04+00:00,2026-12-29T23:27Z,17,Colorado Avalanche,COL,3904177,Mackenzie Blackwood,G,Injured Reserve,IR-LT,Ankle Surgery,2027-01-16,ir
+2026-12-30T03:28:04+00:00,2026-12-29T23:44Z,20,Tampa Bay Lightning,TB,4065019,Brandon Hagel,LW,Out,OUT,Lower Body,2026-12-31,"Hagel (lower body) won't play against Nashville on Tuesday, according to Benjamin Pierce of the Lightning's official site."
