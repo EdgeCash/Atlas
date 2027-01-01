@@ -21031,6 +21031,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-31T06:02:27+00:00,2026-12-31T00:16Z,29,Carolina Panthers,CAR,2576925,Darren Waller,TE,Questionable,QUESTIONABLE,Knee Soreness,2027-01-03,Waller (knee) was deemed a limited participant in Wednesday's practice walkthrough.
 2026-12-31T06:02:27+00:00,2026-12-31T00:19Z,16,Minnesota Vikings,MIN,3921690,Josh Oliver,TE,Injured Reserve,IR-R,Biceps Surgery,2027-01-03,"Oliver (biceps, IR) was a full participant in Wednesday's practice."
 2026-12-31T06:02:27+00:00,2026-12-31T00:19Z,21,Philadelphia Eagles,PHI,4685287,Jihaad Campbell,LB,Questionable,QUESTIONABLE,Neck,2027-01-03,Campbell (neck/hand) was a limited participant in Wednesday's practice.
+2027-01-01T01:53:05+00:00,2026-12-31T00:19Z,21,Philadelphia Eagles,PHI,4685287,Jihaad Campbell,LB,Active,,,,Campbell (neck/hand) was a limited participant in Wednesday's practice.
 2026-12-31T06:02:27+00:00,2026-12-31T00:21Z,21,Philadelphia Eagles,PHI,4685759,Jalen Carter,DT,Questionable,QUESTIONABLE,Neck,2027-01-03,Carter (neck/hand) did not participate in Wednesday's practice.
 2026-12-31T06:02:27+00:00,2026-12-31T00:25Z,19,New York Giants,NYG,4428328,Deonte Banks,CB,Questionable,QUESTIONABLE,Concussion Concussion,2027-01-03,"Banks (concussion) was a limited participant in Wednesday's walkthrough practice, Dan Salomone of the Giants' official site reports."
 2026-12-31T06:02:27+00:00,2026-12-31T00:26Z,16,Minnesota Vikings,MIN,4259252,James Pierre,CB,Questionable,QUESTIONABLE,Concussion Concussion,2027-01-03,Pierre (concussion) was a full participant in Wednesday's practice.
@@ -21038,6 +21039,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-31T06:02:27+00:00,2026-12-31T00:35Z,33,Baltimore Ravens,BAL,2980153,Ronnie Stanley,OT,Out,OUT,Ankle,2027-01-10,Stanley (ankle) has been ruled out for Thursday's game against the Bengals.
 2026-12-31T06:02:27+00:00,2026-12-31T00:35Z,26,Seattle Seahawks,SEA,4429835,George Holani,RB,Injured Reserve,IR-R,Knee - MCL Sprain,2027-01-03,"Holani (knee) fully participated in practice Wednesday, John Boyle of the Seahawks' official site reports."
 2026-12-31T06:02:27+00:00,2026-12-31T00:38Z,33,Baltimore Ravens,BAL,4694334,Keyon Martin,CB,Active,,,,Martin (concussion) does not have an injury designation for Thursday's game against the Bengals.
+2027-01-01T01:53:05+00:00,2026-12-31T00:38Z,33,Baltimore Ravens,BAL,4694334,Keyon Martin,CB,Out,INACTIVE,Coach's Decision,2027-01-10,Martin (concussion) does not have an injury designation for Thursday's game against the Bengals.
 2026-12-31T06:02:27+00:00,2026-12-31T00:42Z,4,Cincinnati Bengals,CIN,4570546,Swayze Bozeman,LB,Out,OUT,Neck,2027-01-10,Bozeman (neck) has been ruled out ahead of Thursday night's game against the Ravens.
 2026-12-31T06:02:27+00:00,2026-12-31T00:46Z,4,Cincinnati Bengals,CIN,4685562,Shemar Stewart,DE,Out,OUT,Knee,2027-01-10,Stewart (knee) has been ruled out for Thursday's game against the Ravens.
 2026-12-31T06:02:27+00:00,2026-12-31T00:49Z,4,Cincinnati Bengals,CIN,4430065,Cedric Johnson,DE,Out,OUT,Shoulder,2027-01-10,Johnson (shoulder) has been ruled out ahead of Thursday night's game against the Ravens.
@@ -21058,6 +21060,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-31T06:02:27+00:00,2026-12-31T01:28Z,17,New England Patriots,NE,4240042,Cory Durden,DT,Active,,,,Durden (chest) was not listed on Wednesday's injury report.
 2026-12-31T06:02:27+00:00,2026-12-31T01:31Z,19,New York Giants,NYG,4361266,Greg Newsome II,CB,Injured Reserve,IR-R,Right Ankle Surgery,2027-01-03,"The Giants opened Newsome's (ankle) 21-day practice window Wednesday, Dan Salomone of the team's official site reports."
 2026-12-31T06:02:27+00:00,2026-12-31T01:33Z,19,New York Giants,NYG,3929936,Jon Runyan,G,Active,,,,"Runyan (knee) was a full participant in Wednesday's walkthrough practice, Dan Salomone of the Giants' official site reports."
+2027-01-01T01:53:05+00:00,2026-12-31T01:33Z,19,New York Giants,NYG,3929936,Jon Runyan,G,Questionable,QUESTIONABLE,Knee,2027-01-03,"Runyan (knee) was a full participant in Wednesday's walkthrough practice, Dan Salomone of the Giants' official site reports."
 2026-12-31T06:02:27+00:00,2026-12-31T01:38Z,29,Carolina Panthers,CAR,4427132,Ikem Ekwonu,OT,Active,,,,"Ekwonu is set to move to left guard for Sunday's game against the Seahawks, Darin Gantt of the Panthers' official site reports."
 2026-12-31T06:02:27+00:00,2026-12-31T01:38Z,10,Tennessee Titans,TEN,4685617,Kevin Winston Jr.,S,Questionable,QUESTIONABLE,Hamstring,2027-01-03,questionable
 2026-12-31T06:02:27+00:00,2026-12-31T01:41Z,12,Kansas City Chiefs,KC,4362759,Nick Bolton,LB,Active,,,,Bolton posted 12 tackles (five solo) and one pass defense during the Chiefs' 20-9 win over the 49ers in Week 16.
@@ -21137,6 +21140,7 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-31T20:59:45+00:00,2026-12-31T19:41Z,21,Philadelphia Eagles,PHI,4241478,DeVonta Smith,WR,Questionable,QUESTIONABLE,Calf,2027-01-03,"Smith (calf) didn't practice Thursday, Dave Zangaro of NBC Sports Philadelphia reports."
 2026-12-31T20:59:45+00:00,2026-12-31T19:48Z,8,Detroit Lions,DET,4429795,Jahmyr Gibbs,RB,Active,,,,"Gibbs (undisclosed) was not spotted during the portion of Thursday's practice open to the media, Jeremy Reisman of PrideOfDetroit.com reports."
 2026-12-31T20:59:45+00:00,2026-12-31T19:56Z,2,Buffalo Bills,BUF,4385690,Dalton Kincaid,TE,Questionable,QUESTIONABLE,Hip,2027-01-03,"Kincaid (hip) was among the Bills not practicing Thursday, per Matt Parrino of The Syracuse Post-Standard."
+2027-01-01T01:53:05+00:00,2026-12-31T19:59Z,21,Philadelphia Eagles,PHI,4685381,Emmanuel Henderson Jr.,WR,Active,,,,The Eagles signed Henderson off the Seahawks' practice squad to the active roster Thursday.
 2026-12-31T20:59:45+00:00,2026-12-31T20:02Z,21,Philadelphia Eagles,PHI,3139368,Marcus Epps,S,Injured Reserve,IR,Shoulder,2027-02-15,The Eagles placed Epps (shoulder) on injured reserve Thursday.
 2026-12-31T20:59:45+00:00,2026-12-31T20:12Z,24,Los Angeles Chargers,LAC,4241597,Daiyan Henley,LB,Out,OUT,Knee Soreness,2027-01-10,out
 2026-12-31T20:59:45+00:00,2026-12-31T20:19Z,6,Dallas Cowboys,DAL,4372096,Luke Schoonmaker,TE,Injured Reserve,IR,Ankle Sprain,2027-02-15,ir
@@ -21155,3 +21159,99 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2026-12-31T20:59:45+00:00,2026-12-31T20:42Z,5,Cleveland Browns,CLE,4360677,Mekhi Blackmon,CB,Questionable,QUESTIONABLE,Hamstring,2027-01-03,questionable
 2026-12-31T20:59:45+00:00,2026-12-31T20:43Z,5,Cleveland Browns,CLE,3110565,Quincy Williams,LB,Active,,,,
 2026-12-31T20:59:45+00:00,2026-12-31T20:44Z,11,Indianapolis Colts,IND,4566154,Jaylahn Tuimoloau,DE,Active,,,,
+2027-01-01T01:53:05+00:00,2026-12-31T20:48Z,5,Cleveland Browns,CLE,4832800,Denzel Boston,WR,Questionable,QUESTIONABLE,Hamstring,2027-01-03,"Boston (hamstring) was listed as a limited participant in practice Thursday, Chris Easterling of the Akron Beacon Journall reports."
+2027-01-01T01:53:05+00:00,2026-12-31T20:58Z,1,Atlanta Falcons,ATL,4426502,Drake London,WR,Questionable,QUESTIONABLE,Concussion Concussion,2027-01-03,"London (concussion) was a full participant at Thursday's practice, Tori McElhaney of the Falcons' official site reports."
+2027-01-01T01:53:05+00:00,2026-12-31T21:00Z,23,Pittsburgh Steelers,PIT,4361411,Pat Freiermuth,TE,Questionable,QUESTIONABLE,Knee,2027-01-03,Freiermuth  (knee/hamstring) was limited at practice Thursday.
+2027-01-01T01:53:05+00:00,2026-12-31T21:04Z,1,Atlanta Falcons,ATL,4360248,Kyle Pitts Sr.,TE,Questionable,QUESTIONABLE,Foot,2027-01-03,"Pitts (foot) practiced in a limited capacity Thursday, Tori McElhaney of the Falcons' official site reports."
+2027-01-01T01:53:05+00:00,2026-12-31T21:09Z,28,Washington Commanders,WSH,2976212,Stefon Diggs,WR,Questionable,QUESTIONABLE,Illness,2027-01-02,Diggs (illness) is listed as questionable for Saturday's game at Jacksonville.
+2027-01-01T01:53:05+00:00,2026-12-31T21:16Z,25,San Francisco 49ers,SF,3126486,Deebo Samuel Sr.,WR,Questionable,QUESTIONABLE,Right Shoulder,2027-01-03,"Samuel (shoulder) remained sidelined at practice Thursday, Matt Maiocco of NBC Sports Bay Area reports."
+2027-01-01T01:53:05+00:00,2026-12-31T21:19Z,20,New York Jets,NYJ,4242000,Josh Myers,C,Active,,,,
+2027-01-01T01:53:05+00:00,2026-12-31T21:19Z,25,San Francisco 49ers,SF,16737,Mike Evans,WR,Questionable,QUESTIONABLE,Achilles Tendinitis,2027-01-03,"Evans (Achilles) didn't practice Thursday, Matt Maiocco of NBC Sports Bay Area reports."
+2027-01-01T01:53:05+00:00,2026-12-31T21:25Z,6,Dallas Cowboys,DAL,4241389,CeeDee Lamb,WR,Questionable,QUESTIONABLE,Concussion Concussion,2027-01-03,"Lamb (concussion) was a non-participant at Thursday's practice, Patrik Walker of the Cowboys&#39; official site reports."
+2027-01-01T01:53:05+00:00,2026-12-31T21:25Z,20,New York Jets,NYJ,15864,Geno Smith,QB,Questionable,QUESTIONABLE,Left Knee - MCL Sprain,2027-01-03,"Smith (knee) was officially limited at practice Thursday, Rich Cimini of ESPN.com reports."
+2027-01-01T01:53:05+00:00,2026-12-31T21:31Z,1,Atlanta Falcons,ATL,4361510,Cameron Thomas,DE,Questionable,QUESTIONABLE,Groin,2027-01-03,questionable
+2027-01-01T01:53:05+00:00,2026-12-31T21:31Z,1,Atlanta Falcons,ATL,3043168,Za'Darius Smith,DE,Questionable,QUESTIONABLE,Knee,2027-01-03,questionable
+2027-01-01T01:53:05+00:00,2026-12-31T21:37Z,30,Jacksonville Jaguars,JAX,4432773,Brian Thomas Jr.,WR,Out,OUT,Hamstring,2027-01-10,"Thomas (hamstring) won't play Saturday against the Commanders, Ryan O'Halloran of The Florida Times-Union reports."
+2027-01-01T01:53:05+00:00,2026-12-31T21:38Z,28,Washington Commanders,WSH,4429185,Austin Keys,LB,Active,,,,
+2027-01-01T01:53:05+00:00,2026-12-31T21:38Z,28,Washington Commanders,WSH,4262199,Sam Cosmi,G,Active,,,,
+2027-01-01T01:53:05+00:00,2026-12-31T21:38Z,28,Washington Commanders,WSH,3929956,Tim Settle,DT,Active,,,,
+2027-01-01T01:53:05+00:00,2026-12-31T21:40Z,30,Jacksonville Jaguars,JAX,4360964,Daniel Faalele,G,Active,,,,
+2027-01-01T01:53:05+00:00,2026-12-31T21:40Z,30,Jacksonville Jaguars,JAX,4431463,Wyatt Milum,G,Out,OUT,Ankle,2027-01-10,out
+2027-01-01T01:53:05+00:00,2026-12-31T21:41Z,16,Minnesota Vikings,MIN,4602019,Caleb Banks,DT,Active,,,,
+2027-01-01T01:53:05+00:00,2026-12-31T21:41Z,16,Minnesota Vikings,MIN,4361985,Christian Darrisaw,OT,Questionable,QUESTIONABLE,Ankle,2027-01-03,questionable
+2027-01-01T01:53:05+00:00,2026-12-31T21:44Z,6,Dallas Cowboys,DAL,4259546,Ameer Speed,CB,Questionable,QUESTIONABLE,Knee,2027-01-03,questionable
+2027-01-01T01:53:05+00:00,2026-12-31T21:45Z,6,Dallas Cowboys,DAL,4240608,James Houston,LB,Active,,,,
+2027-01-01T01:53:05+00:00,2026-12-31T21:45Z,6,Dallas Cowboys,DAL,4427816,Marist Liufau,LB,Active,,,,
+2027-01-01T01:53:05+00:00,2026-12-31T21:45Z,30,Jacksonville Jaguars,JAX,4686248,Nate Boerkircher,TE,Active,,,,
+2027-01-01T01:53:05+00:00,2026-12-31T21:49Z,19,New York Giants,NYG,3932901,Elijah Campbell,S,Questionable,QUESTIONABLE,Calf,2027-01-03,questionable
+2027-01-01T01:53:05+00:00,2026-12-31T21:51Z,2,Buffalo Bills,BUF,3915416,DJ Moore,WR,Questionable,QUESTIONABLE,Left Knee,2027-01-03,Moore (knee) remained listed as a non-participant in practice Thursday.
+2027-01-01T01:53:05+00:00,2026-12-31T21:52Z,18,New Orleans Saints,NO,3925350,Anfernee Jennings,LB,Active,,,,
+2027-01-01T01:53:05+00:00,2026-12-31T21:53Z,2,Buffalo Bills,BUF,4259166,Terrel Bernard,LB,Active,,,,
+2027-01-01T01:53:05+00:00,2026-12-31T21:55Z,18,New Orleans Saints,NO,4569682,Audric Estime,RB,Questionable,QUESTIONABLE,Illness,2027-01-03,Estime (illness) was a non-participant at Thursday's practice.
+2027-01-01T01:53:05+00:00,2026-12-31T21:57Z,15,Miami Dolphins,MIA,4360488,JuJu Brents,CB,Active,,,,
+2027-01-01T01:53:05+00:00,2026-12-31T21:57Z,15,Miami Dolphins,MIA,3932335,Zayne Anderson,S,Active,,,,
+2027-01-01T01:53:05+00:00,2026-12-31T21:59Z,15,Miami Dolphins,MIA,4566094,Jacob Rodriguez,LB,Active,,,,
+2027-01-01T01:53:05+00:00,2026-12-31T21:59Z,15,Miami Dolphins,MIA,4241802,Jalen Reagor,WR,Active,,,,
+2027-01-01T01:53:05+00:00,2026-12-31T21:59Z,15,Miami Dolphins,MIA,4819257,Jonah Savaiinaea,G,Active,,,,
+2027-01-01T01:53:05+00:00,2026-12-31T22:00Z,15,Miami Dolphins,MIA,4431664,Dante Trader Jr.,S,Active,,,,
+2027-01-01T01:53:05+00:00,2026-12-31T22:00Z,15,Miami Dolphins,MIA,4685637,Jackson Woodard,LB,Active,,,,
+2027-01-01T01:53:05+00:00,2026-12-31T22:08Z,24,Los Angeles Chargers,LAC,4241597,Daiyan Henley,LB,Out,OUT,Knee Soreness,2027-01-10,Henley (knee) has been ruled out for Saturday's matchup against Kansas City.
+2027-01-01T01:53:05+00:00,2026-12-31T22:10Z,8,Detroit Lions,DET,4429795,Jahmyr Gibbs,RB,Questionable,QUESTIONABLE,Ankle,2027-01-03,"Gibbs (ankle) didn't practice Thursday due to an ankle injury, Justin Rogers of DetroitFootball.net reports."
+2027-01-01T01:53:05+00:00,2026-12-31T22:13Z,15,Miami Dolphins,MIA,4711533,Ollie Gordon II,RB,Active,,,,"Gordon (ankle) was a full participant in Thursday's practice, David Furones of the South Florida Sun Sentinel reports."
+2027-01-01T01:53:05+00:00,2026-12-31T22:14Z,33,Baltimore Ravens,BAL,4877203,Gage Larvadain,WR,Active,,,,The Ravens elevated Larvadain from their practice squad to their active roster Thursday.
+2027-01-01T01:53:05+00:00,2026-12-31T22:15Z,9,Green Bay Packers,GB,4047365,Josh Jacobs,RB,Questionable,QUESTIONABLE,Quadriceps,2027-01-04,"Jacobs didn't take part in Thursday's walkthrough due to a quadriceps injury, Rob Demovsky of ESPN.com reports."
+2027-01-01T01:53:05+00:00,2026-12-31T22:20Z,30,Jacksonville Jaguars,JAX,4879194,Josh Cameron,WR,Active,,,,Cameron (neck) does not have an injury designation for Saturday's clash against the Commanders.
+2027-01-01T01:53:05+00:00,2026-12-31T22:23Z,17,New England Patriots,NE,4240042,Cory Durden,DT,Questionable,QUESTIONABLE,Illness,2027-01-03,questionable
+2027-01-01T01:53:05+00:00,2026-12-31T22:23Z,17,New England Patriots,NE,4567171,Eric Gregory,DT,Questionable,QUESTIONABLE,Ankle,2027-01-03,questionable
+2027-01-01T01:53:05+00:00,2026-12-31T22:24Z,17,New England Patriots,NE,4613202,Kyle Williams,WR,Questionable,QUESTIONABLE,Knee,2027-01-03,questionable
+2027-01-01T01:53:05+00:00,2026-12-31T22:26Z,22,Arizona Cardinals,ARI,4361307,Trey McBride,TE,Questionable,QUESTIONABLE,Knee,2027-01-03,"McBride (knee) practiced on a limited basis Thursday, Josh Weinfuss of ESPN.com reports."
+2027-01-01T01:53:05+00:00,2026-12-31T22:27Z,30,Jacksonville Jaguars,JAX,4685415,Travis Hunter,WR,Questionable,QUESTIONABLE,Thumb,2027-01-02,Hunter (thumb) is officially questionable to suit up Saturday against Washington.
+2027-01-01T01:53:05+00:00,2026-12-31T22:33Z,13,Las Vegas Raiders,LV,4686658,Mike Washington Jr.,RB,Questionable,QUESTIONABLE,Concussion Concussion,2027-01-03,"Washington (concussion) didn't practice Thursday, Ryan McFadden of ESPN.com reports."
+2027-01-01T01:53:05+00:00,2026-12-31T22:33Z,17,New England Patriots,NE,4432710,TreVeyon Henderson,RB,Injured Reserve,IR-R,Illness,2027-01-03,Henderson (illness) remained sidelined at practice Thursday.
+2027-01-01T01:53:05+00:00,2026-12-31T22:35Z,8,Detroit Lions,DET,4374302,Amon-Ra St. Brown,WR,Active,,,,"St. Brown said Thursday that he's currently playing with two broken ribs, Eric Woodyard of ESPN.com reports."
+2027-01-01T01:53:05+00:00,2026-12-31T22:40Z,13,Las Vegas Raiders,LV,4045305,Ian Thomas,TE,Questionable,QUESTIONABLE,Concussion Concussion,2027-01-03,"Thomas (concussion) didn't take part in practice Thursday, Ryan McFadden of ESPN.com reports."
+2027-01-01T01:53:05+00:00,2026-12-31T22:47Z,34,Houston Texans,HOU,4372716,Nikko Remigio,WR,Questionable,QUESTIONABLE,Concussion,2027-01-04,questionable
+2027-01-01T01:53:05+00:00,2026-12-31T22:48Z,8,Detroit Lions,DET,5081450,Blake Miller,OT,Active,,,,
+2027-01-01T01:53:05+00:00,2026-12-31T22:48Z,8,Detroit Lions,DET,4038849,DJ Wonnum,LB,Questionable,QUESTIONABLE,Back,2027-01-03,questionable
+2027-01-01T01:53:05+00:00,2026-12-31T22:48Z,8,Detroit Lions,DET,4035270,Devin Cochran,OT,Active,,,,
+2027-01-01T01:53:05+00:00,2026-12-31T22:48Z,34,Houston Texans,HOU,4372030,Christian Barmore,DT,Questionable,QUESTIONABLE,Knee,2027-01-04,questionable
+2027-01-01T01:53:05+00:00,2026-12-31T22:48Z,34,Houston Texans,HOU,4360189,Logan Hall,DE,Questionable,QUESTIONABLE,Knee,2027-01-04,questionable
+2027-01-01T01:53:05+00:00,2026-12-31T22:50Z,10,Tennessee Titans,TEN,4871023,Carnell Tate,WR,Questionable,QUESTIONABLE,Ankle Sprain,2027-01-03,"Tate (ankle) didn't practice Thursday, Jim Wyatt of the Titans' official site reports."
+2027-01-01T01:53:05+00:00,2026-12-31T22:57Z,34,Houston Texans,HOU,4366031,Tank Dell,WR,Questionable,QUESTIONABLE,Abdomen,2027-01-04,Dell (abdomen) didn't practice Thursday.
+2027-01-01T01:53:05+00:00,2026-12-31T23:04Z,6,Dallas Cowboys,DAL,4372096,Luke Schoonmaker,TE,Injured Reserve,IR,Ankle Sprain,2027-02-15,"The Cowboys placed Schoonmaker (ankle) on injured reserve Thursday, Tommy Yarrish of the Cowboys' official site reports."
+2027-01-01T01:53:05+00:00,2026-12-31T23:11Z,21,Philadelphia Eagles,PHI,4362805,Tyler Steen,G,Active,,,,
+2027-01-01T01:53:05+00:00,2026-12-31T23:12Z,21,Philadelphia Eagles,PHI,4245185,Riq Woolen,CB,Active,,,,
+2027-01-01T01:53:05+00:00,2026-12-31T23:17Z,6,Dallas Cowboys,DAL,4594749,Michael Trigg,TE,Active,,,,"The Cowboys signed Trigg from their practice squad to their active roster Thursday, Tommy Yarrish of the Cowboys' official site reports."
+2027-01-01T01:53:05+00:00,2026-12-31T23:25Z,25,San Francisco 49ers,SF,3117251,Christian McCaffrey,RB,Doubtful,DOUBTFUL,Abdomen,2027-01-03,"McCaffrey (kidney) is expected to miss Sunday's game against the Eagles, Ian Rapoport of NFL Network reports."
+2027-01-01T01:53:05+00:00,2026-12-31T23:33Z,25,San Francisco 49ers,SF,4427325,Renardo Green,CB,Questionable,QUESTIONABLE,Knee,2027-01-03,questionable
+2027-01-01T01:53:05+00:00,2026-12-31T23:40Z,6,Dallas Cowboys,DAL,5095865,Shavon Revel Jr.,CB,Injured Reserve,IR,Left Ankle Surgery,2027-02-15,"Dallas moved Revel (ankle) to injured reserve Thursday, Tommy Yarrish of the Cowboys' official site reports."
+2027-01-01T01:53:05+00:00,2026-12-31T23:41Z,25,San Francisco 49ers,SF,4696044,Kaelon Black,RB,Active,,,,"Black is poised to be the 49ers' No. 1 running back Sunday against the Eagles with Christian McCaffrey (kidney) expected to miss that contest, Ian Rapoport of N"
+2027-01-01T01:53:05+00:00,2026-12-31T23:47Z,4,Cincinnati Bengals,CIN,4689117,Brian Parker II,OT,Out,INACTIVE,Coach's Decision,2027-01-10,inactive
+2027-01-01T01:53:05+00:00,2026-12-31T23:47Z,4,Cincinnati Bengals,CIN,4426422,Dax Hill,CB,Out,INACTIVE,Concussion Concussion,2027-01-10,inactive
+2027-01-01T01:53:05+00:00,2026-12-31T23:47Z,4,Cincinnati Bengals,CIN,5081542,Landon Robinson,DT,Out,INACTIVE,Coach's Decision,2027-01-10,inactive
+2027-01-01T01:53:05+00:00,2026-12-31T23:48Z,33,Baltimore Ravens,BAL,4565311,Aeneas Peebles,DT,Out,INACTIVE,Coach's Decision,2027-01-10,inactive
+2027-01-01T01:53:05+00:00,2026-12-31T23:48Z,33,Baltimore Ravens,BAL,4575517,Kyle Hamilton,S,Out,INACTIVE,Groin,2027-01-10,inactive
+2027-01-01T01:53:05+00:00,2026-12-31T23:48Z,33,Baltimore Ravens,BAL,3126356,Marlon Humphrey,CB,Out,INACTIVE,Neck Stinger,2027-01-10,inactive
+2027-01-01T01:53:05+00:00,2026-12-31T23:48Z,33,Baltimore Ravens,BAL,4432661,Rayshaun Benny,DT,Out,INACTIVE,Coach's Decision,2027-01-10,inactive
+2027-01-01T01:53:05+00:00,2026-12-31T23:51Z,22,Arizona Cardinals,ARI,4428512,Kedon Slovis,QB,Questionable,QUESTIONABLE,Chest,2027-01-03,"Slovis (chest) didn't practice Thursday, Zach Gershman of the Cardinals' official site reports."
+2027-01-01T01:53:05+00:00,2027-01-01T00:00Z,26,Seattle Seahawks,SEA,4426385,Zach Charbonnet,RB,Questionable,QUESTIONABLE,Concussion Concussion,2027-01-03,"Charbonnet (concussion) was a full practice participant Thursday, John Boyle of the Seahawks' official site reports."
+2027-01-01T01:53:05+00:00,2027-01-01T00:03Z,14,Los Angeles Rams,LAR,4242557,Colby Parkinson,TE,Questionable,QUESTIONABLE,Hip,2027-01-03,"Parkinson (hip) didn't practice Thursday, Greg Beacham of the Associated Press reports."
+2027-01-01T01:53:05+00:00,2027-01-01T00:04Z,26,Seattle Seahawks,SEA,4887558,Emanuel Wilson,RB,Active,,,,"Wilson (shoulder) practiced fully Thursday, John Boyle of the Seahawks' official site reports."
+2027-01-01T01:53:05+00:00,2027-01-01T00:12Z,25,San Francisco 49ers,SF,4710714,De'Zhaun Stribling,WR,Injured Reserve,IR-R,Left Ankle Surgery,2027-01-03,Stribling (ankle) practiced in a limited capacity Thursday.
+2027-01-01T01:53:05+00:00,2027-01-01T00:14Z,25,San Francisco 49ers,SF,4685397,Jordan James,RB,Active,,,,James is one of two healthy running backs currently on San Francisco's active roster in the wake of Christian McCaffrey dealing with a kidney issue that is expe
+2027-01-01T01:53:05+00:00,2027-01-01T00:16Z,27,Tampa Bay Buccaneers,TB,3051942,Al-Quadin Muhammad,LB,Active,,,,
+2027-01-01T01:53:05+00:00,2027-01-01T00:16Z,27,Tampa Bay Buccaneers,TB,4248545,Cody Mauch,G,Questionable,QUESTIONABLE,Ankle,2027-01-03,questionable
+2027-01-01T01:53:05+00:00,2027-01-01T00:18Z,14,Los Angeles Rams,LAR,15946,David Quessenberry,OT,Active,,,,
+2027-01-01T01:53:05+00:00,2027-01-01T00:23Z,29,Carolina Panthers,CAR,2576925,Darren Waller,TE,Questionable,QUESTIONABLE,Knee Soreness,2027-01-03,Waller (knee) was a non-participant at Thursday's practice.
+2027-01-01T01:53:05+00:00,2027-01-01T00:23Z,3,Chicago Bears,CHI,4954445,Dillon Thieneman,S,Questionable,QUESTIONABLE,Hamstring,2027-01-03,Thieneman (hamstring) was limited in practice Thursday.
+2027-01-01T01:53:05+00:00,2027-01-01T00:27Z,26,Seattle Seahawks,SEA,4567226,Derick Hall,LB,Active,,,,
+2027-01-01T01:53:05+00:00,2027-01-01T00:30Z,12,Kansas City Chiefs,KC,4612387,Felix Anudike-Uzomah,DE,Out,OUT,Left Elbow Dislocated,2027-01-10,Anudike-Uzomah (elbow) has been ruled out for Saturday's game against the Chargers.
+2027-01-01T01:53:05+00:00,2027-01-01T00:32Z,21,Philadelphia Eagles,PHI,4431545,Will Shipley,RB,Questionable,QUESTIONABLE,Abdomen,2027-01-03,Shipley (abdomen) was a non-participant at Thursday's practice.
+2027-01-01T01:53:05+00:00,2027-01-01T00:36Z,21,Philadelphia Eagles,PHI,4715355,Darius Cooper,WR,Questionable,QUESTIONABLE,Knee,2027-01-03,Cooper (knee) practiced in a limited fashion Thursday.
+2027-01-01T01:53:05+00:00,2027-01-01T00:40Z,12,Kansas City Chiefs,KC,4912218,Cyrus Allen,WR,Active,,,,Allen may move up the Chiefs' WR pecking order with Xavier Worthy (shoulder) ruled out for Saturday's clash against the Chargers.
+2027-01-01T01:53:05+00:00,2027-01-01T00:45Z,19,New York Giants,NYG,4040655,Darnell Mooney,WR,Questionable,QUESTIONABLE,Knee,2027-01-03,Mooney (knee) was limited at practice Thursday.
+2027-01-01T01:53:05+00:00,2027-01-01T00:48Z,23,Pittsburgh Steelers,PIT,17372,Chris Boswell,PK,Questionable,QUESTIONABLE,Illness,2027-01-03,"Boswell (illness) logged a limited practice Thursday, Teresa Varley of the Steelers' official site reports."
+2027-01-01T01:53:05+00:00,2027-01-01T00:52Z,6,Dallas Cowboys,DAL,4429676,Tyler Goodson,RB,Questionable,QUESTIONABLE,Knee,2027-01-03,Goodson (knee/ankle) didn't practice Thursday due to an illness.
+2027-01-01T01:53:05+00:00,2027-01-01T00:55Z,14,Los Angeles Rams,LAR,3122132,Myles Garrett,DE,Questionable,QUESTIONABLE,Knee,2027-01-03,Garrett (knee) didn't take part in Thursday's practice.
+2027-01-01T01:53:05+00:00,2027-01-01T01:28Z,1,Atlanta Falcons,ATL,4595343,Kendal Daniels,LB,Questionable,QUESTIONABLE,Achilles,2027-01-03,"Daniels was limited in practice Thursday due to an Achilles injury, Tori McElhaney of the Falcons' official site reports."
+2027-01-01T01:53:05+00:00,2027-01-01T01:33Z,28,Washington Commanders,WSH,4239694,Amik Robertson,CB,Active,,,,Robertson (ankle) doesn't have an injury designation for Saturday's clash against Jacksonville.
