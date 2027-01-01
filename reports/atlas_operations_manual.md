@@ -1,6 +1,6 @@
 # Atlas Operations Manual
 
-*Generated 2027-01-01 01:53 UTC by `python -m atlas.live check`. Atlas research is
+*Generated 2027-01-01 09:41 UTC by `python -m atlas.live check`. Atlas research is
 complete; this document is about keeping the live tracker alive and honest for
 two seasons.*
 
@@ -17,10 +17,10 @@ two seasons.*
 |---|---|
 | Signals recorded | 1,194 |
 | Grades recorded | 1,180 |
-| Line snapshots | 34,713 |
-| Tracker runs logged | 3,969 |
+| Line snapshots | 34,735 |
+| Tracker runs logged | 3,970 |
 | Blocking data-quality exceptions | 0 |
-| Monitor alerts firing | 3 |
+| Monitor alerts firing | 4 |
 | Replays clean | 8 of 9 |
 
 ---
@@ -100,25 +100,25 @@ trace(Store.open(), "<signal_id>")   # signal, grade, full line history, run
 
 | Table | Rows | Columns | Primary key |
 |---|---|---|---|
-| runs | 3,969 | 14 | run_id |
+| runs | 3,970 | 14 | run_id |
 | numbers | 3,674 | 8 | game_id, market, model_version, refreshed_at |
-| projections | 15,565 | 49 | sport, game_id, model_version |
-| nhl_projections | 622 | 42 | game_id, model_version |
-| calibration | 50,303 | 10 | sport, game_id, market |
+| projections | 15,604 | 49 | sport, game_id, model_version |
+| nhl_projections | 627 | 42 | game_id, model_version |
+| calibration | 50,305 | 10 | sport, game_id, market |
 | card_grades | 800 | 17 | sport, game_id |
 | other_models | 1,965 | 9 | sport, game_id, model |
-| polymarket_quotes | 305,098 | 26 | token_id, captured_at |
-| polymarket_props | 21,544 | 29 | token_id, captured_at |
-| nba_availability | 4,589 | 13 | player_id, reported_at, status |
-| nfl_availability | 21,156 | 13 | player_id, reported_at, status |
-| nhl_availability | 1,909 | 13 | player_id, reported_at, status |
+| polymarket_quotes | 305,372 | 26 | token_id, captured_at |
+| polymarket_props | 21,536 | 29 | token_id, captured_at |
+| nba_availability | 4,620 | 13 | player_id, reported_at, status |
+| nfl_availability | 21,256 | 13 | player_id, reported_at, status |
+| nhl_availability | 1,912 | 13 | player_id, reported_at, status |
 | favorites | 4,339 | 30 | token_id, threshold |
 | finish | 0 | 28 | token_id |
 | metals | 267 | 28 | market_slug, side, threshold |
 | prop_record | 129,578 | 13 | token_id |
 | availability | 4,233 | 13 | conference, report_id, team, player |
-| games | 1,997 | 17 | game_id |
-| snapshots | 34,713 | 11 | game_id, book, market, captured_at |
+| games | 2,010 | 17 | game_id |
+| snapshots | 34,735 | 11 | game_id, book, market, captured_at |
 | signals | 1,194 | 17 | signal_id |
 | grades | 1,180 | 14 | signal_id |
 | market_shape | 486 | 5 | sport, market, point |
