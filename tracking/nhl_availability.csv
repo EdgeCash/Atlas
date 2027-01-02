@@ -1931,3 +1931,8 @@ captured_at,reported_at,team_id,team,team_abbr,player_id,player,position,status,
 2027-01-02T03:19:42+00:00,2027-01-01T23:11Z,15,Philadelphia Flyers,PHI,3900169,Travis Konecny,RW,Day-To-Day,Day-To-Day,Right Lower Body,2027-01-03,day-to-day
 2027-01-02T03:19:42+00:00,2027-01-01T23:17Z,3,Calgary Flames,CGY,5073306,Adam Klapka,RW,Injured Reserve,IR,Upper Body,2027-01-07,ir
 2027-01-02T03:19:42+00:00,2027-01-02T00:01Z,11,New Jersey Devils,NJ,3042037,Anthony Mantha,RW,Out,OUT,Lower Body,2027-01-09,out
+2027-01-02T17:10:41+00:00,2027-01-02T14:18Z,27,Nashville Predators,NSH,5208,Ryan O'Reilly,C,Day-To-Day,Day-To-Day,Personal,2027-01-02,day-to-day
+2027-01-02T17:10:41+00:00,2027-01-02T14:18Z,16,Pittsburgh Penguins,PIT,3124,Evgeni Malkin,C,Day-To-Day,Day-To-Day,Not Injury Related,2027-01-03,day-to-day
+2027-01-02T17:10:41+00:00,2027-01-02T15:30Z,20,Tampa Bay Lightning,TB,4065019,Brandon Hagel,LW,Out,OUT,Lower Body,2027-01-30,"Hagel (lower body) is out indefinitely, per Eduardo A. Encina of the Tampa Bay Times on Friday."
+2027-01-02T17:10:41+00:00,2027-01-02T15:36Z,11,New Jersey Devils,NJ,3042037,Anthony Mantha,RW,Out,OUT,Lower Body,2027-01-31,out
+2027-01-02T17:10:41+00:00,2027-01-02T16:08Z,13,New York Rangers,NYR,4587588,Pavel Dorofeyev,RW,Day-To-Day,Day-To-Day,Lower Body,2027-01-03,"Dorofeyev (lower body) didn't participate in Saturday's practice, Peter Baugh of The Athletic reports."

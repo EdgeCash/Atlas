@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "at": "2027-01-02T17:12:14.049386+00:00",
+      "detail": "market in 27s",
+      "mode": "NCAAF Saturday",
+      "name": "poll",
+      "ok": true
+    },
+    {
+      "at": "2027-01-02T17:12:13.879012+00:00",
+      "detail": "4 cards, 15 NFL cards, 67 NHL cards, 8 teams, 30 NFL teams",
+      "name": "build",
+      "ok": true
+    },
+    {
       "at": "2027-01-02T10:45:32.667029+00:00",
       "detail": "5 cards, 15 NFL cards, 67 NHL cards, 10 teams, 30 NFL teams",
       "name": "build",
@@ -1256,25 +1269,12 @@
       "detail": "19 cards, 17 NFL cards, 41 NHL cards, 38 teams, 32 NFL teams",
       "name": "build",
       "ok": true
-    },
-    {
-      "at": "2026-12-24T01:11:31.286790+00:00",
-      "detail": "market in 23s",
-      "mode": "NHL Wednesday night",
-      "name": "poll",
-      "ok": true
-    },
-    {
-      "at": "2026-12-24T01:11:31.111662+00:00",
-      "detail": "19 cards, 17 NFL cards, 41 NHL cards, 38 teams, 32 NFL teams",
-      "name": "build",
-      "ok": true
     }
   ],
   "last": {
     "build": {
-      "at": "2027-01-02T10:45:32.667029+00:00",
-      "detail": "5 cards, 15 NFL cards, 67 NHL cards, 10 teams, 30 NFL teams",
+      "at": "2027-01-02T17:12:13.879012+00:00",
+      "detail": "4 cards, 15 NFL cards, 67 NHL cards, 8 teams, 30 NFL teams",
       "name": "build",
       "ok": true
     },
@@ -1285,8 +1285,9 @@
       "ok": true
     },
     "poll": {
-      "at": "2027-01-02T10:45:23.955227+00:00",
-      "detail": "captured during the heavy refresh",
+      "at": "2027-01-02T17:12:14.049386+00:00",
+      "detail": "market in 27s",
+      "mode": "NCAAF Saturday",
       "name": "poll",
       "ok": true
     },
@@ -1299,8 +1300,8 @@
   },
   "last_ok": {
     "build": {
-      "at": "2027-01-02T10:45:32.667029+00:00",
-      "detail": "5 cards, 15 NFL cards, 67 NHL cards, 10 teams, 30 NFL teams",
+      "at": "2027-01-02T17:12:13.879012+00:00",
+      "detail": "4 cards, 15 NFL cards, 67 NHL cards, 8 teams, 30 NFL teams",
       "name": "build",
       "ok": true
     },
@@ -1311,8 +1312,9 @@
       "ok": true
     },
     "poll": {
-      "at": "2027-01-02T10:45:23.955227+00:00",
-      "detail": "captured during the heavy refresh",
+      "at": "2027-01-02T17:12:14.049386+00:00",
+      "detail": "market in 27s",
+      "mode": "NCAAF Saturday",
       "name": "poll",
       "ok": true
     },
