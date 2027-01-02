@@ -1,6 +1,6 @@
 # Atlas Live CLV Tracking
 
-*Generated 2027-01-02 03:19 UTC by `python -m atlas.live report`. Updated on every run
+*Generated 2027-01-02 10:43 UTC by `python -m atlas.live report`. Updated on every run
 of the tracker. Source tables are the CSVs in `tracking/`, which are committed
 alongside this file so the record can be audited row by row.*
 
@@ -116,8 +116,8 @@ beat rate and reported separately.
 
 | Table | Rows | What it holds |
 |---|---|---|
-| `tracking/games.csv` | 2,010 | every game seen, with kickoff and status |
-| `tracking/snapshots.csv` | 34,893 | append-on-change line observations, timestamped |
+| `tracking/games.csv` | 2,029 | every game seen, with kickoff and status |
+| `tracking/snapshots.csv` | 34,922 | append-on-change line observations, timestamped |
 | `tracking/signals.csv` | 1,194 | immutable opinions |
 | `tracking/grades.csv` | 1,184 | one row per graded signal |
 
